@@ -966,7 +966,7 @@
       "publish_at": null,
       "published_at": "2026-10-04T22:00:07Z",
       "upload_status": "processed",
-      "view_count": 1892,
+      "view_count": 1893,
       "duration": "PT41S"
     },
     "2026-10-06-am": {
@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1564,
+      "view_count": 1570,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -2172,7 +2172,7 @@
       "publish_at": null,
       "published_at": "2026-10-29T22:00:31Z",
       "upload_status": "processed",
-      "view_count": 1365,
+      "view_count": 1366,
       "duration": "PT36S"
     },
     "2026-11-02-tenshoku-handan": {
@@ -2463,7 +2463,7 @@
       "publish_at": null,
       "published_at": "2026-11-09T22:00:11Z",
       "upload_status": "processed",
-      "view_count": 1844,
+      "view_count": 1846,
       "duration": "PT40S"
     },
     "2026-11-11-am": {
@@ -2532,7 +2532,7 @@
       "publish_at": null,
       "published_at": "2026-11-16T09:30:24Z",
       "upload_status": "processed",
-      "view_count": 5,
+      "view_count": 6,
       "duration": "PT5M54S"
     },
     "2026-11-14-am": {
@@ -2583,7 +2583,7 @@
       "publish_at": null,
       "published_at": "2026-11-15T22:00:14Z",
       "upload_status": "processed",
-      "view_count": 1330,
+      "view_count": 1331,
       "duration": "PT38S"
     },
     "2026-11-17-am": {
@@ -2770,7 +2770,7 @@
       "publish_at": null,
       "published_at": "2026-11-24T22:00:02Z",
       "upload_status": "processed",
-      "view_count": 1438,
+      "view_count": 1440,
       "duration": "PT36S"
     },
     "2026-11-25-pm": {
@@ -2889,7 +2889,7 @@
       "publish_at": null,
       "published_at": "2026-11-28T09:00:10Z",
       "upload_status": "processed",
-      "view_count": 1088,
+      "view_count": 1091,
       "duration": "PT42S"
     },
     "2026-11-29-am": {
@@ -2923,7 +2923,7 @@
       "publish_at": null,
       "published_at": "2026-11-29T09:00:20Z",
       "upload_status": "processed",
-      "view_count": 985,
+      "view_count": 988,
       "duration": "PT41S"
     },
     "2026-11-30-am": {
@@ -2940,24 +2940,24 @@
       "publish_at": null,
       "published_at": "2026-11-29T22:00:02Z",
       "upload_status": "processed",
-      "view_count": 904,
+      "view_count": 923,
       "duration": "PT36S"
     },
     "2026-11-30-pm": {
       "youtube_video_id": "1-0a7CXlzqU",
       "url": "https://www.youtube.com/watch?v=1-0a7CXlzqU",
       "title": "【ひろゆき】小学生の偏差値は気にするべき？「小学生に偏差値とかどうでもよくない？」と考える理由【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": false,
       "sources": [
         "M7KWrHANxHs"
       ],
-      "publish_at": "2026-11-30T09:00:00Z",
-      "published_at": "2026-11-29T05:29:41Z",
+      "publish_at": null,
+      "published_at": "2026-11-30T09:00:00Z",
       "upload_status": "processed",
-      "view_count": 0,
+      "view_count": 318,
       "duration": "PT39S"
     },
     "2026-12-01-am": {
