@@ -14,3 +14,6 @@ __pycache__/
 .venv/
 .pytest_cache/
 cookies.txt
+
+# 週次レビューの作業用（生データ・集計スクリプト）
+tmp_weekly/

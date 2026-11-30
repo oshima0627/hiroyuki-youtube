@@ -53,6 +53,8 @@
 ### 朝（ビルド・予約）
 
 いつもどおり build_episode → thumbnail → `--concat-only` → upload_youtube、ショートは build_short → publish_shorts。
+
+ショートのタイトルは施策E（2026-12-1 の日次から）: `【ひろゆき】` の直後の前半に検索語を2つ（動画内で実際に話している語）。後半「〜な理由」と末尾 `【切り抜き】` は従来どおり。誇張・内容と合わないタイトルは禁止（詳細は docs/growth-ledger.md の施策E）。
 テロップ・終盤の板・概要欄1行目は自動で入る。確認:
 
 ```bash
