@@ -469,7 +469,7 @@
       "publish_at": null,
       "published_at": "2026-09-06T22:00:09Z",
       "upload_status": "processed",
-      "view_count": 1662,
+      "view_count": 1663,
       "duration": "PT1M1S"
     },
     "2026-09-08-am": {
@@ -1318,7 +1318,7 @@
       "publish_at": null,
       "published_at": "2026-09-28T09:00:01Z",
       "upload_status": "processed",
-      "view_count": 9,
+      "view_count": 10,
       "duration": "PT14M31S"
     },
     "2026-09-29-youtube": {
@@ -1701,7 +1701,7 @@
       "publish_at": null,
       "published_at": "2026-10-17T22:00:20Z",
       "upload_status": "processed",
-      "view_count": 1103,
+      "view_count": 1104,
       "duration": "PT1M6S"
     },
     "2026-10-18-mitame": {
@@ -2395,7 +2395,7 @@
       "publish_at": null,
       "published_at": "2026-11-07T22:00:14Z",
       "upload_status": "processed",
-      "view_count": 1407,
+      "view_count": 1408,
       "duration": "PT39S"
     },
     "2026-11-11-taibatsu": {
@@ -2634,7 +2634,7 @@
       "publish_at": null,
       "published_at": "2026-11-17T22:00:15Z",
       "upload_status": "processed",
-      "view_count": 1121,
+      "view_count": 1122,
       "duration": "PT38S"
     },
     "2026-11-19-am": {
@@ -2804,7 +2804,7 @@
       "publish_at": null,
       "published_at": "2026-11-25T22:00:38Z",
       "upload_status": "processed",
-      "view_count": 1371,
+      "view_count": 1372,
       "duration": "PT42S"
     },
     "2026-11-26-pm": {
@@ -2872,7 +2872,7 @@
       "publish_at": null,
       "published_at": "2026-11-27T22:00:34Z",
       "upload_status": "processed",
-      "view_count": 1077,
+      "view_count": 1079,
       "duration": "PT38S"
     },
     "2026-11-28-pm": {
@@ -2974,7 +2974,7 @@
       "publish_at": null,
       "published_at": "2026-11-30T22:00:02Z",
       "upload_status": "processed",
-      "view_count": 1106,
+      "view_count": 1109,
       "duration": "PT42S"
     },
     "2026-12-01-pm": {
@@ -3008,22 +3008,22 @@
       "publish_at": null,
       "published_at": "2026-12-01T22:00:01Z",
       "upload_status": "processed",
-      "view_count": 133,
+      "view_count": 200,
       "duration": "PT38S"
     },
     "2026-12-02-pm": {
       "youtube_video_id": "EjLtnUyJyck",
       "url": "https://www.youtube.com/watch?v=EjLtnUyJyck",
       "title": "【ひろゆき】マッチングアプリはうまくいかない？「7割は金を払うだけ」と分かった上で使うなら自己責任な理由【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": false,
       "sources": [
         "HJlwMtixqAA"
       ],
-      "publish_at": "2026-12-02T09:00:00Z",
-      "published_at": "2026-12-01T05:23:48Z",
+      "publish_at": null,
+      "published_at": "2026-12-02T09:00:22Z",
       "upload_status": "processed",
       "view_count": 0,
       "duration": "PT37S"
@@ -3038,7 +3038,12 @@
       "thumbnail_set": false,
       "sources": [
         "EXUXJaPlKmE"
-      ]
+      ],
+      "publish_at": "2026-12-02T22:00:00Z",
+      "published_at": "2026-12-02T05:28:04Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT41S"
     },
     "2026-12-03-pm": {
       "youtube_video_id": "kvPx22y6iTw",
@@ -3050,7 +3055,12 @@
       "thumbnail_set": false,
       "sources": [
         "5wwIeF3KgbU"
-      ]
+      ],
+      "publish_at": "2026-12-03T09:00:00Z",
+      "published_at": "2026-12-02T05:28:08Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT36S"
     }
   }
 }
