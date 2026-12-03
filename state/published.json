@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1587,
+      "view_count": 1588,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -3008,7 +3008,7 @@
       "publish_at": null,
       "published_at": "2026-12-01T22:00:01Z",
       "upload_status": "processed",
-      "view_count": 938,
+      "view_count": 940,
       "duration": "PT38S"
     },
     "2026-12-02-pm": {
@@ -3042,24 +3042,24 @@
       "publish_at": null,
       "published_at": "2026-12-02T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 1020,
+      "view_count": 1048,
       "duration": "PT41S"
     },
     "2026-12-03-pm": {
       "youtube_video_id": "kvPx22y6iTw",
       "url": "https://www.youtube.com/watch?v=kvPx22y6iTw",
       "title": "【ひろゆき】血圧・心拍数を下げるには？呼吸を遅くして体を動かさない「テンションを下げる」やり方【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": false,
       "sources": [
         "5wwIeF3KgbU"
       ],
-      "publish_at": "2026-12-03T09:00:00Z",
-      "published_at": "2026-12-02T05:28:08Z",
+      "publish_at": null,
+      "published_at": "2026-12-03T09:00:19Z",
       "upload_status": "processed",
-      "view_count": 0,
+      "view_count": 266,
       "duration": "PT36S"
     },
     "2026-12-04-am": {
@@ -3072,7 +3072,12 @@
       "thumbnail_set": false,
       "sources": [
         "g2N-OcbplbA"
-      ]
+      ],
+      "publish_at": "2026-12-03T22:00:00Z",
+      "published_at": "2026-12-03T05:22:44Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT39S"
     },
     "2026-12-04-pm": {
       "youtube_video_id": "J0kwCI2aGG0",
@@ -3084,7 +3089,12 @@
       "thumbnail_set": false,
       "sources": [
         "EXUXJaPlKmE"
-      ]
+      ],
+      "publish_at": "2026-12-04T09:00:00Z",
+      "published_at": "2026-12-03T05:22:47Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT39S"
     }
   }
 }
