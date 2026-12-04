@@ -639,7 +639,7 @@
       "publish_at": null,
       "published_at": "2026-09-16T22:00:19Z",
       "upload_status": "processed",
-      "view_count": 1585,
+      "view_count": 1587,
       "duration": "PT39S"
     },
     "2026-09-18-am": {
@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1596,
+      "view_count": 1597,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -2753,7 +2753,7 @@
       "publish_at": null,
       "published_at": "2026-11-24T09:00:35Z",
       "upload_status": "processed",
-      "view_count": 1190,
+      "view_count": 1191,
       "duration": "PT39S"
     },
     "2026-11-25-am": {
@@ -2957,7 +2957,7 @@
       "publish_at": null,
       "published_at": "2026-11-30T09:00:00Z",
       "upload_status": "processed",
-      "view_count": 1162,
+      "view_count": 1163,
       "duration": "PT39S"
     },
     "2026-12-01-am": {
@@ -2974,7 +2974,7 @@
       "publish_at": null,
       "published_at": "2026-11-30T22:00:02Z",
       "upload_status": "processed",
-      "view_count": 1150,
+      "view_count": 1152,
       "duration": "PT42S"
     },
     "2026-12-01-pm": {
@@ -3025,7 +3025,7 @@
       "publish_at": null,
       "published_at": "2026-12-02T09:00:22Z",
       "upload_status": "processed",
-      "view_count": 701,
+      "view_count": 734,
       "duration": "PT37S"
     },
     "2026-12-03-am": {
@@ -3076,24 +3076,24 @@
       "publish_at": null,
       "published_at": "2026-12-03T22:00:23Z",
       "upload_status": "processed",
-      "view_count": 1064,
+      "view_count": 1180,
       "duration": "PT39S"
     },
     "2026-12-04-pm": {
       "youtube_video_id": "J0kwCI2aGG0",
       "url": "https://www.youtube.com/watch?v=J0kwCI2aGG0",
       "title": "【ひろゆき】お化け・幽霊はいる？確認していないだけかもと「仮説を捨てない」理由【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": false,
       "sources": [
         "EXUXJaPlKmE"
       ],
-      "publish_at": "2026-12-04T09:00:00Z",
-      "published_at": "2026-12-03T05:22:47Z",
+      "publish_at": null,
+      "published_at": "2026-12-04T09:00:01Z",
       "upload_status": "processed",
-      "view_count": 0,
+      "view_count": 365,
       "duration": "PT39S"
     },
     "2026-12-05-am": {
