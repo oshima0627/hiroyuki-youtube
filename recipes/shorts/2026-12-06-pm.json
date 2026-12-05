@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-06-pm",
+ "parent": "2026-11-18-motenai",
+ "publish_at": "2026-12-06T09:00:00Z",
+ "title": "【ひろゆき】イライラする感情はいらない？感情に行動を決めさせない理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "イライラ",
+  "感情",
+  "怒り",
+  "メンタル",
+  "Shorts"
+ ],
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "clip": {
+  "video_id": "BUxzb5vf8yQ",
+  "video_title": "男性は最大値、女性は日常を見られる.HIKARI BEER L21",
+  "video_url": "https://www.youtube.com/watch?v=BUxzb5vf8yQ",
+  "start": 7990.0,
+  "end": 8060.0,
+  "title": "イライラという感情はいらない",
+  "note": "眠い・お腹が空いたは体に必要だから行動の理由にしていいが、イライラはなくても困らない感情で、それに動かされるのは自分ではなく遺伝子に動かされているのと同じだと説明した部分",
+  "hook": "イライラというのはいらないんですよ"
+ },
+ "short": {
+  "start": 13.0,
+  "end": 52.65,
+  "hook": "イライラというのはいらないんですよ",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から",
+  "crop": [
+   680,
+   110,
+   540
+  ]
+ },
+ "engagement": {
+  "question": "「イライラはいらない感情」この考え方、アリ？ナシ？"
+ }
+}

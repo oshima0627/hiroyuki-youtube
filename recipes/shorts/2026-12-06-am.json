@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-06-am",
+ "parent": "2026-11-18-motenai",
+ "publish_at": "2026-12-05T22:00:00Z",
+ "title": "【ひろゆき】スポーツで長生きできる？「スポーツは体に悪い」と言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "スポーツ",
+  "長生き",
+  "健康",
+  "運動",
+  "Shorts"
+ ],
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "clip": {
+  "video_id": "c2X5ZUIpRSk",
+  "video_title": "心を開いてもらうにはどうしたらいいか？ La francaise",
+  "video_url": "https://www.youtube.com/watch?v=c2X5ZUIpRSk",
+  "start": 2640.0,
+  "end": 2710.0,
+  "title": "スポーツは体に悪い",
+  "note": "ボディビルダーや相撲、格闘技の健康リスクの話の流れで、スポーツは体にいいと言われるが適度に素人がやる程度の話で、プロスポーツ出身で長生きした人はあまりいない、そもそもスポーツは30歳以上では続けにくいと説明した部分",
+  "hook": "基本的にはね、スポーツは体に悪いんですよ"
+ },
+ "short": {
+  "start": 15.2,
+  "end": 50.6,
+  "hook": "基本的にはね、スポーツは体に悪いんですよ",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から",
+  "crop": [
+   660,
+   190,
+   680
+  ],
+  "cover": 24
+ },
+ "engagement": {
+  "question": "「スポーツは体に悪い」この考え方、アリ？ナシ？"
+ }
+}
