@@ -864,7 +864,7 @@
       "publish_at": null,
       "published_at": "2026-09-28T22:00:26Z",
       "upload_status": "processed",
-      "view_count": 2103,
+      "view_count": 2104,
       "duration": "PT41S"
     },
     "2026-09-30-am": {
@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1612,
+      "view_count": 1614,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -2021,7 +2021,7 @@
       "publish_at": null,
       "published_at": "2026-10-25T22:00:38Z",
       "upload_status": "processed",
-      "view_count": 1997,
+      "view_count": 1998,
       "duration": "PT51S"
     },
     "2026-10-27-sports": {
@@ -2327,7 +2327,7 @@
       "publish_at": null,
       "published_at": "2026-11-04T22:00:35Z",
       "upload_status": "processed",
-      "view_count": 3197,
+      "view_count": 3198,
       "duration": "PT37S"
     },
     "2026-11-06-am": {
@@ -2463,7 +2463,7 @@
       "publish_at": null,
       "published_at": "2026-11-09T22:00:11Z",
       "upload_status": "processed",
-      "view_count": 1852,
+      "view_count": 1854,
       "duration": "PT40S"
     },
     "2026-11-11-am": {
@@ -2668,7 +2668,7 @@
       "publish_at": null,
       "published_at": "2026-11-19T22:00:29Z",
       "upload_status": "processed",
-      "view_count": 1349,
+      "view_count": 1350,
       "duration": "PT36S"
     },
     "2026-11-21-am": {
@@ -2923,7 +2923,7 @@
       "publish_at": null,
       "published_at": "2026-11-29T09:00:20Z",
       "upload_status": "processed",
-      "view_count": 1011,
+      "view_count": 1010,
       "duration": "PT41S"
     },
     "2026-11-30-am": {
@@ -2957,7 +2957,7 @@
       "publish_at": null,
       "published_at": "2026-11-30T09:00:00Z",
       "upload_status": "processed",
-      "view_count": 1172,
+      "view_count": 1175,
       "duration": "PT39S"
     },
     "2026-12-01-am": {
@@ -2974,7 +2974,7 @@
       "publish_at": null,
       "published_at": "2026-11-30T22:00:02Z",
       "upload_status": "processed",
-      "view_count": 1158,
+      "view_count": 1156,
       "duration": "PT42S"
     },
     "2026-12-01-pm": {
@@ -2991,7 +2991,7 @@
       "publish_at": null,
       "published_at": "2026-12-01T09:00:03Z",
       "upload_status": "processed",
-      "view_count": 957,
+      "view_count": 958,
       "duration": "PT41S"
     },
     "2026-12-02-am": {
@@ -3025,7 +3025,7 @@
       "publish_at": null,
       "published_at": "2026-12-02T09:00:22Z",
       "upload_status": "processed",
-      "view_count": 782,
+      "view_count": 783,
       "duration": "PT37S"
     },
     "2026-12-03-am": {
@@ -3059,7 +3059,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T09:00:19Z",
       "upload_status": "processed",
-      "view_count": 1014,
+      "view_count": 1016,
       "duration": "PT36S"
     },
     "2026-12-04-am": {
@@ -3076,7 +3076,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T22:00:23Z",
       "upload_status": "processed",
-      "view_count": 2312,
+      "view_count": 2314,
       "duration": "PT39S"
     },
     "2026-12-04-pm": {
@@ -3093,7 +3093,7 @@
       "publish_at": null,
       "published_at": "2026-12-04T09:00:01Z",
       "upload_status": "processed",
-      "view_count": 1545,
+      "view_count": 1548,
       "duration": "PT39S"
     },
     "2026-12-05-am": {
@@ -3110,7 +3110,7 @@
       "publish_at": null,
       "published_at": "2026-12-04T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 3224,
+      "view_count": 3377,
       "duration": "PT38S"
     },
     "2026-12-05-pm": {
@@ -3127,7 +3127,7 @@
       "publish_at": null,
       "published_at": "2026-12-05T09:00:04Z",
       "upload_status": "processed",
-      "view_count": 1645,
+      "view_count": 1651,
       "duration": "PT36S"
     },
     "2026-12-06-am": {
@@ -3144,24 +3144,24 @@
       "publish_at": null,
       "published_at": "2026-12-05T22:00:19Z",
       "upload_status": "processed",
-      "view_count": 1524,
+      "view_count": 1566,
       "duration": "PT36S"
     },
     "2026-12-06-pm": {
       "youtube_video_id": "W3Dv_a5ge30",
       "url": "https://www.youtube.com/watch?v=W3Dv_a5ge30",
       "title": "【ひろゆき】イライラする感情はいらない？感情に行動を決めさせない理由【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": false,
       "sources": [
         "BUxzb5vf8yQ"
       ],
-      "publish_at": "2026-12-06T09:00:00Z",
-      "published_at": "2026-12-05T05:22:09Z",
+      "publish_at": null,
+      "published_at": "2026-12-06T09:00:39Z",
       "upload_status": "processed",
-      "view_count": 0,
+      "view_count": 412,
       "duration": "PT40S"
     },
     "2026-12-07-evidence": {
@@ -3176,7 +3176,12 @@
         "2zED6c6zgx4",
         "ISHh67atXTI",
         "g2N-OcbplbA"
-      ]
+      ],
+      "publish_at": "2026-12-07T09:30:00Z",
+      "published_at": "2026-12-06T05:41:03Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT6M1S"
     },
     "2026-12-07-am": {
       "youtube_video_id": "9q1xPfUkK-Q",
@@ -3188,7 +3193,12 @@
       "thumbnail_set": false,
       "sources": [
         "O0YEy2NB3os"
-      ]
+      ],
+      "publish_at": "2026-12-06T22:00:00Z",
+      "published_at": "2026-12-06T05:41:21Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT36S"
     },
     "2026-12-07-pm": {
       "youtube_video_id": "k6cQ9IX050Q",
@@ -3200,7 +3210,12 @@
       "thumbnail_set": false,
       "sources": [
         "2pnqE4CFFNU"
-      ]
+      ],
+      "publish_at": "2026-12-07T09:00:00Z",
+      "published_at": "2026-12-06T05:41:23Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT36S"
     }
   }
 }
