@@ -469,7 +469,7 @@
       "publish_at": null,
       "published_at": "2026-09-06T22:00:09Z",
       "upload_status": "processed",
-      "view_count": 1670,
+      "view_count": 1671,
       "duration": "PT1M1S"
     },
     "2026-09-08-am": {
@@ -881,7 +881,7 @@
       "publish_at": null,
       "published_at": "2026-09-29T22:00:12Z",
       "upload_status": "processed",
-      "view_count": 1490,
+      "view_count": 1491,
       "duration": "PT39S"
     },
     "2026-10-01-am": {
@@ -915,7 +915,7 @@
       "publish_at": null,
       "published_at": "2026-10-01T22:00:15Z",
       "upload_status": "processed",
-      "view_count": 1382,
+      "view_count": 1385,
       "duration": "PT43S"
     },
     "2026-10-03-am": {
@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1627,
+      "view_count": 1631,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -2136,7 +2136,7 @@
       "publish_at": null,
       "published_at": "2026-10-29T09:30:21Z",
       "upload_status": "processed",
-      "view_count": 47,
+      "view_count": 48,
       "duration": "PT14M20S"
     },
     "2026-10-30-tsumerare": {
@@ -2293,7 +2293,7 @@
       "publish_at": null,
       "published_at": "2026-11-03T22:00:01Z",
       "upload_status": "processed",
-      "view_count": 1312,
+      "view_count": 1314,
       "duration": "PT39S"
     },
     "2026-11-06-gakureki": {
@@ -2327,7 +2327,7 @@
       "publish_at": null,
       "published_at": "2026-11-04T22:00:35Z",
       "upload_status": "processed",
-      "view_count": 3198,
+      "view_count": 3199,
       "duration": "PT37S"
     },
     "2026-11-06-am": {
@@ -2787,7 +2787,7 @@
       "publish_at": null,
       "published_at": "2026-11-25T09:00:32Z",
       "upload_status": "processed",
-      "view_count": 1384,
+      "view_count": 1385,
       "duration": "PT36S"
     },
     "2026-11-26-am": {
@@ -2940,7 +2940,7 @@
       "publish_at": null,
       "published_at": "2026-11-29T22:00:02Z",
       "upload_status": "processed",
-      "view_count": 943,
+      "view_count": 945,
       "duration": "PT36S"
     },
     "2026-11-30-pm": {
@@ -2957,7 +2957,7 @@
       "publish_at": null,
       "published_at": "2026-11-30T09:00:00Z",
       "upload_status": "processed",
-      "view_count": 1176,
+      "view_count": 1177,
       "duration": "PT39S"
     },
     "2026-12-01-am": {
@@ -3025,7 +3025,7 @@
       "publish_at": null,
       "published_at": "2026-12-02T09:00:22Z",
       "upload_status": "processed",
-      "view_count": 783,
+      "view_count": 784,
       "duration": "PT37S"
     },
     "2026-12-03-am": {
@@ -3110,7 +3110,7 @@
       "publish_at": null,
       "published_at": "2026-12-04T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 3926,
+      "view_count": 3930,
       "duration": "PT38S"
     },
     "2026-12-05-pm": {
@@ -3127,7 +3127,7 @@
       "publish_at": null,
       "published_at": "2026-12-05T09:00:04Z",
       "upload_status": "processed",
-      "view_count": 1675,
+      "view_count": 1676,
       "duration": "PT36S"
     },
     "2026-12-06-am": {
@@ -3168,7 +3168,7 @@
       "youtube_video_id": "s68RyBxjckU",
       "url": "https://www.youtube.com/watch?v=s68RyBxjckU",
       "title": "【ひろゆき】エビデンス・科学的根拠とは？体が違っても当てはまるのが科学な理由と、統計を自分に当てはめるときの注意点",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": true,
@@ -3177,8 +3177,8 @@
         "ISHh67atXTI",
         "g2N-OcbplbA"
       ],
-      "publish_at": "2026-12-07T09:30:00Z",
-      "published_at": "2026-12-06T05:41:03Z",
+      "publish_at": null,
+      "published_at": "2026-12-07T09:30:06Z",
       "upload_status": "processed",
       "view_count": 0,
       "duration": "PT6M1S"
@@ -3197,24 +3197,24 @@
       "publish_at": null,
       "published_at": "2026-12-06T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1535,
+      "view_count": 1590,
       "duration": "PT36S"
     },
     "2026-12-07-pm": {
       "youtube_video_id": "k6cQ9IX050Q",
       "url": "https://www.youtube.com/watch?v=k6cQ9IX050Q",
       "title": "【ひろゆき】好きじゃなくても結婚していい？お見合い結婚が普通に成立していた理由【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": false,
       "sources": [
         "2pnqE4CFFNU"
       ],
-      "publish_at": "2026-12-07T09:00:00Z",
-      "published_at": "2026-12-06T05:41:23Z",
+      "publish_at": null,
+      "published_at": "2026-12-07T09:00:27Z",
       "upload_status": "processed",
-      "view_count": 0,
+      "view_count": 290,
       "duration": "PT36S"
     },
     "2026-12-08-am": {
@@ -3264,7 +3264,7 @@
       ],
       "publish_at": "2026-12-09T09:30:00Z",
       "published_at": "2026-12-07T05:35:28Z",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "view_count": 0,
       "duration": "PT8M25S"
     }
