@@ -55,6 +55,8 @@
 いつもどおり build_episode → thumbnail → `--concat-only` → upload_youtube、ショートは build_short → publish_shorts。
 
 ショートのタイトルは施策E（2026-12-1 の日次から）: `【ひろゆき】` の直後の前半に検索語を2つ（動画内で実際に話している語）。後半「〜な理由」と末尾 `【切り抜き】` は従来どおり。誇張・内容と合わないタイトルは禁止（詳細は docs/growth-ledger.md の施策E）。
+
+ショート最後の3.5秒の下欄は施策F（2026-12-07 週次で開始）: 問いかけ＋「▶ あなたの反論をコメントで」の下に「ひろゆきの一問一答を毎日投稿しています」を1行（scripts/build_short.py の SERIES_LINE、空文字で無効）。登録・いいねのお願いは書かない（詳細は docs/growth-ledger.md の施策F）。
 テロップ・終盤の板・概要欄1行目は自動で入る。確認:
 
 ```bash
