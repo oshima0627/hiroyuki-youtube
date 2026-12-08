@@ -520,7 +520,7 @@
       "publish_at": null,
       "published_at": "2026-09-09T22:00:28Z",
       "upload_status": "processed",
-      "view_count": 1329,
+      "view_count": 1330,
       "duration": "PT1M3S"
     },
     "2026-09-11-am": {
@@ -1051,7 +1051,7 @@
       "publish_at": null,
       "published_at": "2026-10-09T22:00:23Z",
       "upload_status": "processed",
-      "view_count": 1197,
+      "view_count": 1199,
       "duration": "PT1M5S"
     },
     "2026-10-11-am": {
@@ -1456,7 +1456,7 @@
       "publish_at": null,
       "published_at": "2026-10-07T09:30:23Z",
       "upload_status": "processed",
-      "view_count": 18,
+      "view_count": 19,
       "duration": "PT13M53S"
     },
     "2026-10-08-gaman": {
@@ -1701,7 +1701,7 @@
       "publish_at": null,
       "published_at": "2026-10-17T22:00:20Z",
       "upload_status": "processed",
-      "view_count": 1104,
+      "view_count": 1105,
       "duration": "PT1M6S"
     },
     "2026-10-18-mitame": {
@@ -1830,7 +1830,7 @@
       "publish_at": null,
       "published_at": "2026-10-20T22:00:23Z",
       "upload_status": "processed",
-      "view_count": 1128,
+      "view_count": 1129,
       "duration": "PT1M11S"
     },
     "2026-10-22-am": {
@@ -2804,7 +2804,7 @@
       "publish_at": null,
       "published_at": "2026-11-25T22:00:38Z",
       "upload_status": "processed",
-      "view_count": 1383,
+      "view_count": 1385,
       "duration": "PT42S"
     },
     "2026-11-26-pm": {
@@ -2838,7 +2838,7 @@
       "publish_at": null,
       "published_at": "2026-11-26T22:00:27Z",
       "upload_status": "processed",
-      "view_count": 1548,
+      "view_count": 1549,
       "duration": "PT42S"
     },
     "2026-11-27-pm": {
@@ -3042,7 +3042,7 @@
       "publish_at": null,
       "published_at": "2026-12-02T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 1197,
+      "view_count": 1199,
       "duration": "PT41S"
     },
     "2026-12-03-pm": {
@@ -3076,7 +3076,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T22:00:23Z",
       "upload_status": "processed",
-      "view_count": 2317,
+      "view_count": 2254,
       "duration": "PT39S"
     },
     "2026-12-04-pm": {
@@ -3127,7 +3127,7 @@
       "publish_at": null,
       "published_at": "2026-12-05T09:00:04Z",
       "upload_status": "processed",
-      "view_count": 1702,
+      "view_count": 1715,
       "duration": "PT36S"
     },
     "2026-12-06-am": {
@@ -3144,7 +3144,7 @@
       "publish_at": null,
       "published_at": "2026-12-05T22:00:19Z",
       "upload_status": "processed",
-      "view_count": 1601,
+      "view_count": 1606,
       "duration": "PT36S"
     },
     "2026-12-06-pm": {
@@ -3161,7 +3161,7 @@
       "publish_at": null,
       "published_at": "2026-12-06T09:00:39Z",
       "upload_status": "processed",
-      "view_count": 1538,
+      "view_count": 1549,
       "duration": "PT40S"
     },
     "2026-12-07-evidence": {
@@ -3180,7 +3180,7 @@
       "publish_at": null,
       "published_at": "2026-12-07T09:30:06Z",
       "upload_status": "processed",
-      "view_count": 7,
+      "view_count": 9,
       "duration": "PT6M1S"
     },
     "2026-12-07-am": {
@@ -3197,7 +3197,7 @@
       "publish_at": null,
       "published_at": "2026-12-06T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1681,
+      "view_count": 1682,
       "duration": "PT36S"
     },
     "2026-12-07-pm": {
@@ -3214,7 +3214,7 @@
       "publish_at": null,
       "published_at": "2026-12-07T09:00:27Z",
       "upload_status": "processed",
-      "view_count": 1555,
+      "view_count": 1562,
       "duration": "PT36S"
     },
     "2026-12-08-am": {
@@ -3231,24 +3231,24 @@
       "publish_at": null,
       "published_at": "2026-12-07T22:00:33Z",
       "upload_status": "processed",
-      "view_count": 1581,
+      "view_count": 1607,
       "duration": "PT42S"
     },
     "2026-12-08-pm": {
       "youtube_video_id": "2lIldlIWv0c",
       "url": "https://www.youtube.com/watch?v=2lIldlIWv0c",
       "title": "【ひろゆき】大学・学歴はいらない？やりたいことが決まっていないなら大学を出た方がいい理由【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": false,
       "sources": [
         "4vmH4mejnjI"
       ],
-      "publish_at": "2026-12-08T09:00:00Z",
-      "published_at": "2026-12-07T05:26:12Z",
+      "publish_at": null,
+      "published_at": "2026-12-08T09:00:27Z",
       "upload_status": "processed",
-      "view_count": 0,
+      "view_count": 322,
       "duration": "PT38S"
     },
     "2026-12-09-konchu": {
@@ -3278,7 +3278,12 @@
       "thumbnail_set": false,
       "sources": [
         "N1Rylk50gpw"
-      ]
+      ],
+      "publish_at": "2026-12-08T22:00:00Z",
+      "published_at": "2026-12-08T05:31:11Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT40S"
     },
     "2026-12-09-pm": {
       "youtube_video_id": "clOPzNGFIQ8",
@@ -3290,7 +3295,12 @@
       "thumbnail_set": false,
       "sources": [
         "_o8W_QKNHEo"
-      ]
+      ],
+      "publish_at": "2026-12-09T09:00:00Z",
+      "published_at": "2026-12-08T05:31:14Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT37S"
     },
     "2026-12-14-alcohol": {
       "youtube_video_id": "iTaotdbfpfk",
@@ -3302,7 +3312,12 @@
       "thumbnail_set": true,
       "sources": [
         "6Pg_wE6hX7w"
-      ]
+      ],
+      "publish_at": "2026-12-14T09:30:00Z",
+      "published_at": "2026-12-08T05:39:54Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT9M25S"
     }
   }
 }
