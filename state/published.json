@@ -1017,7 +1017,7 @@
       "publish_at": null,
       "published_at": "2026-10-07T22:00:07Z",
       "upload_status": "processed",
-      "view_count": 1026,
+      "view_count": 1027,
       "duration": "PT55S"
     },
     "2026-10-09-am": {
@@ -2634,7 +2634,7 @@
       "publish_at": null,
       "published_at": "2026-11-17T22:00:15Z",
       "upload_status": "processed",
-      "view_count": 1130,
+      "view_count": 1132,
       "duration": "PT38S"
     },
     "2026-11-19-am": {
@@ -2770,7 +2770,7 @@
       "publish_at": null,
       "published_at": "2026-11-24T22:00:02Z",
       "upload_status": "processed",
-      "view_count": 1461,
+      "view_count": 1463,
       "duration": "PT36S"
     },
     "2026-11-25-pm": {
@@ -3059,7 +3059,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T09:00:19Z",
       "upload_status": "processed",
-      "view_count": 1033,
+      "view_count": 1038,
       "duration": "PT36S"
     },
     "2026-12-04-am": {
@@ -3076,7 +3076,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T22:00:23Z",
       "upload_status": "processed",
-      "view_count": 2256,
+      "view_count": 2257,
       "duration": "PT39S"
     },
     "2026-12-04-pm": {
@@ -3093,7 +3093,7 @@
       "publish_at": null,
       "published_at": "2026-12-04T09:00:01Z",
       "upload_status": "processed",
-      "view_count": 1560,
+      "view_count": 1561,
       "duration": "PT39S"
     },
     "2026-12-05-am": {
@@ -3110,7 +3110,7 @@
       "publish_at": null,
       "published_at": "2026-12-04T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 3969,
+      "view_count": 3972,
       "duration": "PT38S"
     },
     "2026-12-05-pm": {
@@ -3127,7 +3127,7 @@
       "publish_at": null,
       "published_at": "2026-12-05T09:00:04Z",
       "upload_status": "processed",
-      "view_count": 1733,
+      "view_count": 1738,
       "duration": "PT36S"
     },
     "2026-12-06-am": {
@@ -3161,7 +3161,7 @@
       "publish_at": null,
       "published_at": "2026-12-06T09:00:39Z",
       "upload_status": "processed",
-      "view_count": 1625,
+      "view_count": 1630,
       "duration": "PT40S"
     },
     "2026-12-07-evidence": {
@@ -3180,7 +3180,7 @@
       "publish_at": null,
       "published_at": "2026-12-07T09:30:06Z",
       "upload_status": "processed",
-      "view_count": 43,
+      "view_count": 44,
       "duration": "PT6M1S"
     },
     "2026-12-07-am": {
@@ -3197,7 +3197,7 @@
       "publish_at": null,
       "published_at": "2026-12-06T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1711,
+      "view_count": 1713,
       "duration": "PT36S"
     },
     "2026-12-07-pm": {
@@ -3214,7 +3214,7 @@
       "publish_at": null,
       "published_at": "2026-12-07T09:00:27Z",
       "upload_status": "processed",
-      "view_count": 1566,
+      "view_count": 1568,
       "duration": "PT36S"
     },
     "2026-12-08-am": {
@@ -3231,7 +3231,7 @@
       "publish_at": null,
       "published_at": "2026-12-07T22:00:33Z",
       "upload_status": "processed",
-      "view_count": 1626,
+      "view_count": 1627,
       "duration": "PT42S"
     },
     "2026-12-08-pm": {
@@ -3255,15 +3255,15 @@
       "youtube_video_id": "HbXbz_dTbYU",
       "url": "https://www.youtube.com/watch?v=HbXbz_dTbYU",
       "title": "【ひろゆき】昆虫食・寄生虫は危ない？人間が昆虫を食べてこなかった理由と、コオロギを主食にすると心配な痛風の話",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": true,
       "sources": [
         "_o8W_QKNHEo"
       ],
-      "publish_at": "2026-12-09T09:30:00Z",
-      "published_at": "2026-12-07T05:35:28Z",
+      "publish_at": null,
+      "published_at": "2026-12-09T09:30:07Z",
       "upload_status": "processed",
       "view_count": 0,
       "duration": "PT8M25S"
@@ -3282,22 +3282,22 @@
       "publish_at": null,
       "published_at": "2026-12-08T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 1596,
+      "view_count": 1610,
       "duration": "PT40S"
     },
     "2026-12-09-pm": {
       "youtube_video_id": "clOPzNGFIQ8",
       "url": "https://www.youtube.com/watch?v=clOPzNGFIQ8",
       "title": "【ひろゆき】宿題・成績は関係ある？宿題で頭は良くならないけど「習慣」は大事な理由【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": false,
       "sources": [
         "_o8W_QKNHEo"
       ],
-      "publish_at": "2026-12-09T09:00:00Z",
-      "published_at": "2026-12-08T05:31:14Z",
+      "publish_at": null,
+      "published_at": "2026-12-09T09:00:13Z",
       "upload_status": "processed",
       "view_count": 0,
       "duration": "PT37S"
@@ -3368,7 +3368,7 @@
       ],
       "publish_at": "2026-12-16T09:30:00Z",
       "published_at": "2026-12-09T05:42:06Z",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "view_count": 0,
       "duration": "PT7M35S"
     }
