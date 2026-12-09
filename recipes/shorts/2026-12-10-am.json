@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-10-am",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-09-konchu",
+ "publish_at": "2026-12-09T22:00:00Z",
+ "title": "【ひろゆき】自信を持ってる人と正しい人、どっちについていく？正解が分からない時に人が選ぶ方【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "自信",
+  "正しい人",
+  "正解",
+  "人間関係",
+  "考え方",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "5wwIeF3KgbU",
+  "video_title": "エチケットとマナーとルールと法律の違い。Slash Mango V22",
+  "video_url": "https://www.youtube.com/watch?v=5wwIeF3KgbU",
+  "start": 9628.0,
+  "end": 9698.0,
+  "title": "人は自信を持ってる人についていく",
+  "note": "心理学の実験の話として、答えが分からない問題では正しくても自信なさげな人より自信満々に間違える人についていく人が多く、海と山どちらが楽しいかのように正解のない場面では自信のある人が選ばれると説明した部分",
+  "hook": "実は人って、自信を持ってる人についてく"
+ },
+ "short": {
+  "start": 10.05,
+  "end": 48.6,
+  "hook": "実は人って、自信を持ってる人についてく",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "迷った時、自信満々な人と慎重な人、どっちについていく？"
+ }
+}

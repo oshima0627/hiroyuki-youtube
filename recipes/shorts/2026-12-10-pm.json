@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-10-pm",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-09-konchu",
+ "publish_at": "2026-12-10T09:00:00Z",
+ "title": "【ひろゆき】透明人間になると目が見えない？光が眼球を素通りしてピントが合わない理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "透明人間",
+  "眼球",
+  "目",
+  "光",
+  "科学",
+  "SF",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "_o8W_QKNHEo",
+  "video_title": "5月病のみんな元気ー？",
+  "video_url": "https://www.youtube.com/watch?v=_o8W_QKNHEo",
+  "start": 2030.0,
+  "end": 2100.0,
+  "title": "透明人間は目が見えない",
+  "note": "透明人間になれたら何をするかという質問に、目は入ってきた光をレンズで集めて視神経に像を結ぶ仕組みなので、目まで透明になると光が素通りして像を結べず、透明人間は目が見えないことになると説明した部分",
+  "hook": "透明人間は目が見えない"
+ },
+ "short": {
+  "start": 8.75,
+  "end": 44.5,
+  "hook": "透明人間は目が見えないという結論になった",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "透明人間になれるとしたら、なる？ならない？"
+ }
+}
