@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-11-pm",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-09-konchu",
+ "publish_at": "2026-12-11T09:00:00Z",
+ "title": "【ひろゆき】馬は他の馬と競ってる？前に馬がいないと気持ちいいと感じる「生存能力」の理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "馬",
+  "競争",
+  "動物",
+  "本能",
+  "生存能力",
+  "雑学",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "pUsi5NQQgrA",
+  "video_title": "約束の時間は守らないが約束は守る。Ega beerを飲みながら",
+  "video_url": "https://www.youtube.com/watch?v=pUsi5NQQgrA",
+  "start": 9015.0,
+  "end": 9125.0,
+  "title": "前に馬がいない状態を気持ちいいと感じる",
+  "note": "競走馬は他の馬と競っている意識があるのかという質問に、優秀な馬は前に馬がいない状態を気持ちいいと感じ、前に何かいると抜かなければと感じるのは、競争というより前に出た方が安全だと感じる生存能力だと説明した部分",
+  "hook": "前に馬がいない状態を気持ちいいと感じる"
+ },
+ "short": {
+  "start": 12.8,
+  "end": 49.5,
+  "hook": "前に馬がいない状態を気持ちいいと感じる",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "馬が前に出るのは、勝ちたいから？安全だから？"
+ }
+}
