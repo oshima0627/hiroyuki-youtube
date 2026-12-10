@@ -469,7 +469,7 @@
       "publish_at": null,
       "published_at": "2026-09-06T22:00:09Z",
       "upload_status": "processed",
-      "view_count": 1674,
+      "view_count": 1675,
       "duration": "PT1M1S"
     },
     "2026-09-08-am": {
@@ -881,7 +881,7 @@
       "publish_at": null,
       "published_at": "2026-09-29T22:00:12Z",
       "upload_status": "processed",
-      "view_count": 1493,
+      "view_count": 1495,
       "duration": "PT39S"
     },
     "2026-10-01-am": {
@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1658,
+      "view_count": 1660,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -1359,7 +1359,7 @@
       "publish_at": null,
       "published_at": "2026-09-30T09:30:16Z",
       "upload_status": "processed",
-      "view_count": 1,
+      "view_count": 2,
       "duration": "PT11M47S"
     },
     "2026-10-01-sumai": {
@@ -2651,7 +2651,7 @@
       "publish_at": null,
       "published_at": "2026-11-18T22:00:27Z",
       "upload_status": "processed",
-      "view_count": 1050,
+      "view_count": 1051,
       "duration": "PT36S"
     },
     "2026-11-20-am": {
@@ -3127,7 +3127,7 @@
       "publish_at": null,
       "published_at": "2026-12-05T09:00:04Z",
       "upload_status": "processed",
-      "view_count": 1747,
+      "view_count": 1750,
       "duration": "PT36S"
     },
     "2026-12-06-am": {
@@ -3180,7 +3180,7 @@
       "publish_at": null,
       "published_at": "2026-12-07T09:30:06Z",
       "upload_status": "processed",
-      "view_count": 136,
+      "view_count": 146,
       "duration": "PT6M1S"
     },
     "2026-12-07-am": {
@@ -3282,7 +3282,7 @@
       "publish_at": null,
       "published_at": "2026-12-08T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 1624,
+      "view_count": 1634,
       "duration": "PT40S"
     },
     "2026-12-09-pm": {
@@ -3333,24 +3333,24 @@
       "publish_at": null,
       "published_at": "2026-12-09T22:00:11Z",
       "upload_status": "processed",
-      "view_count": 1481,
+      "view_count": 1568,
       "duration": "PT39S"
     },
     "2026-12-10-pm": {
       "youtube_video_id": "od6jyrpQh-8",
       "url": "https://www.youtube.com/watch?v=od6jyrpQh-8",
       "title": "【ひろゆき】透明人間になると目が見えない？光が眼球を素通りしてピントが合わない理由【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": true,
       "sources": [
         "_o8W_QKNHEo"
       ],
-      "publish_at": "2026-12-10T09:00:00Z",
-      "published_at": "2026-12-09T05:41:56Z",
+      "publish_at": null,
+      "published_at": "2026-12-10T09:00:06Z",
       "upload_status": "processed",
-      "view_count": 0,
+      "view_count": 374,
       "duration": "PT36S"
     },
     "2026-12-16-toushi": {
@@ -3382,7 +3382,12 @@
       "thumbnail_set": false,
       "sources": [
         "0YyAgmv5_Yc"
-      ]
+      ],
+      "publish_at": "2026-12-10T22:00:00Z",
+      "published_at": "2026-12-10T05:27:59Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT42S"
     },
     "2026-12-11-pm": {
       "youtube_video_id": "hRX1nTfupW0",
@@ -3394,7 +3399,12 @@
       "thumbnail_set": false,
       "sources": [
         "pUsi5NQQgrA"
-      ]
+      ],
+      "publish_at": "2026-12-11T09:00:00Z",
+      "published_at": "2026-12-10T05:28:01Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT37S"
     }
   }
 }
