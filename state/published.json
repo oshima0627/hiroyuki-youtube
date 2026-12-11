@@ -162,7 +162,7 @@
       "publish_at": null,
       "published_at": "2026-08-19T22:00:27Z",
       "upload_status": "processed",
-      "view_count": 32,
+      "view_count": 33,
       "duration": "PT39S"
     },
     "2026-08-20-pm": {
@@ -1017,7 +1017,7 @@
       "publish_at": null,
       "published_at": "2026-10-07T22:00:07Z",
       "upload_status": "processed",
-      "view_count": 1028,
+      "view_count": 1029,
       "duration": "PT55S"
     },
     "2026-10-09-am": {
@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1660,
+      "view_count": 1665,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -1085,7 +1085,7 @@
       "publish_at": null,
       "published_at": "2026-10-11T22:00:15Z",
       "upload_status": "processed",
-      "view_count": 1289,
+      "view_count": 1290,
       "duration": "PT40S"
     },
     "2026-10-13-am": {
@@ -1684,7 +1684,7 @@
       "publish_at": null,
       "published_at": "2026-10-16T22:00:35Z",
       "upload_status": "processed",
-      "view_count": 1224,
+      "view_count": 1225,
       "duration": "PT1M17S"
     },
     "2026-10-18-am": {
@@ -1830,7 +1830,7 @@
       "publish_at": null,
       "published_at": "2026-10-20T22:00:23Z",
       "upload_status": "processed",
-      "view_count": 1129,
+      "view_count": 1130,
       "duration": "PT1M11S"
     },
     "2026-10-22-am": {
@@ -2058,7 +2058,7 @@
       "publish_at": null,
       "published_at": "2026-10-26T22:00:29Z",
       "upload_status": "processed",
-      "view_count": 1377,
+      "view_count": 1380,
       "duration": "PT41S"
     },
     "2026-10-28-kagaku": {
@@ -2136,7 +2136,7 @@
       "publish_at": null,
       "published_at": "2026-10-29T09:30:21Z",
       "upload_status": "processed",
-      "view_count": 50,
+      "view_count": 51,
       "duration": "PT14M20S"
     },
     "2026-10-30-tsumerare": {
@@ -2208,7 +2208,7 @@
       "publish_at": null,
       "published_at": "2026-10-30T22:00:21Z",
       "upload_status": "processed",
-      "view_count": 1336,
+      "view_count": 1337,
       "duration": "PT36S"
     },
     "2026-11-01-am": {
@@ -2293,7 +2293,7 @@
       "publish_at": null,
       "published_at": "2026-11-03T22:00:01Z",
       "upload_status": "processed",
-      "view_count": 1317,
+      "view_count": 1319,
       "duration": "PT39S"
     },
     "2026-11-06-gakureki": {
@@ -2327,7 +2327,7 @@
       "publish_at": null,
       "published_at": "2026-11-04T22:00:35Z",
       "upload_status": "processed",
-      "view_count": 3200,
+      "view_count": 3203,
       "duration": "PT37S"
     },
     "2026-11-06-am": {
@@ -2344,7 +2344,7 @@
       "publish_at": null,
       "published_at": "2026-11-05T22:00:09Z",
       "upload_status": "processed",
-      "view_count": 2873,
+      "view_count": 2875,
       "duration": "PT39S"
     },
     "2026-11-07-am": {
@@ -2463,7 +2463,7 @@
       "publish_at": null,
       "published_at": "2026-11-09T22:00:11Z",
       "upload_status": "processed",
-      "view_count": 1858,
+      "view_count": 1865,
       "duration": "PT40S"
     },
     "2026-11-11-am": {
@@ -2497,7 +2497,7 @@
       "publish_at": null,
       "published_at": "2026-11-11T22:00:06Z",
       "upload_status": "processed",
-      "view_count": 1321,
+      "view_count": 1322,
       "duration": "PT41S"
     },
     "2026-11-13-am": {
@@ -2549,7 +2549,7 @@
       "publish_at": null,
       "published_at": "2026-11-13T22:00:03Z",
       "upload_status": "processed",
-      "view_count": 1831,
+      "view_count": 1832,
       "duration": "PT36S"
     },
     "2026-11-15-am": {
@@ -2668,7 +2668,7 @@
       "publish_at": null,
       "published_at": "2026-11-19T22:00:29Z",
       "upload_status": "processed",
-      "view_count": 1350,
+      "view_count": 1351,
       "duration": "PT36S"
     },
     "2026-11-21-am": {
@@ -2719,7 +2719,7 @@
       "publish_at": null,
       "published_at": "2026-11-22T22:00:08Z",
       "upload_status": "processed",
-      "view_count": 1420,
+      "view_count": 1422,
       "duration": "PT41S"
     },
     "2026-11-24-am": {
@@ -2736,7 +2736,7 @@
       "publish_at": null,
       "published_at": "2026-11-23T22:00:17Z",
       "upload_status": "processed",
-      "view_count": 1335,
+      "view_count": 1337,
       "duration": "PT41S"
     },
     "2026-11-24-pm": {
@@ -2787,7 +2787,7 @@
       "publish_at": null,
       "published_at": "2026-11-25T09:00:32Z",
       "upload_status": "processed",
-      "view_count": 1390,
+      "view_count": 1392,
       "duration": "PT36S"
     },
     "2026-11-26-am": {
@@ -2872,7 +2872,7 @@
       "publish_at": null,
       "published_at": "2026-11-27T22:00:34Z",
       "upload_status": "processed",
-      "view_count": 1086,
+      "view_count": 1090,
       "duration": "PT38S"
     },
     "2026-11-28-pm": {
@@ -2923,7 +2923,7 @@
       "publish_at": null,
       "published_at": "2026-11-29T09:00:20Z",
       "upload_status": "processed",
-      "view_count": 1020,
+      "view_count": 1021,
       "duration": "PT41S"
     },
     "2026-11-30-am": {
@@ -2991,7 +2991,7 @@
       "publish_at": null,
       "published_at": "2026-12-01T09:00:03Z",
       "upload_status": "processed",
-      "view_count": 968,
+      "view_count": 970,
       "duration": "PT41S"
     },
     "2026-12-02-am": {
@@ -3008,7 +3008,7 @@
       "publish_at": null,
       "published_at": "2026-12-01T22:00:01Z",
       "upload_status": "processed",
-      "view_count": 946,
+      "view_count": 948,
       "duration": "PT38S"
     },
     "2026-12-02-pm": {
@@ -3042,7 +3042,7 @@
       "publish_at": null,
       "published_at": "2026-12-02T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 1200,
+      "view_count": 1201,
       "duration": "PT41S"
     },
     "2026-12-03-pm": {
@@ -3059,7 +3059,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T09:00:19Z",
       "upload_status": "processed",
-      "view_count": 1043,
+      "view_count": 1054,
       "duration": "PT36S"
     },
     "2026-12-04-am": {
@@ -3076,7 +3076,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T22:00:23Z",
       "upload_status": "processed",
-      "view_count": 2258,
+      "view_count": 2261,
       "duration": "PT39S"
     },
     "2026-12-04-pm": {
@@ -3093,7 +3093,7 @@
       "publish_at": null,
       "published_at": "2026-12-04T09:00:01Z",
       "upload_status": "processed",
-      "view_count": 1573,
+      "view_count": 1580,
       "duration": "PT39S"
     },
     "2026-12-05-am": {
@@ -3127,7 +3127,7 @@
       "publish_at": null,
       "published_at": "2026-12-05T09:00:04Z",
       "upload_status": "processed",
-      "view_count": 1750,
+      "view_count": 1757,
       "duration": "PT36S"
     },
     "2026-12-06-am": {
@@ -3161,7 +3161,7 @@
       "publish_at": null,
       "published_at": "2026-12-06T09:00:39Z",
       "upload_status": "processed",
-      "view_count": 1635,
+      "view_count": 1643,
       "duration": "PT40S"
     },
     "2026-12-07-evidence": {
@@ -3180,7 +3180,7 @@
       "publish_at": null,
       "published_at": "2026-12-07T09:30:06Z",
       "upload_status": "processed",
-      "view_count": 146,
+      "view_count": 197,
       "duration": "PT6M1S"
     },
     "2026-12-07-am": {
@@ -3197,7 +3197,7 @@
       "publish_at": null,
       "published_at": "2026-12-06T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1716,
+      "view_count": 1719,
       "duration": "PT36S"
     },
     "2026-12-07-pm": {
@@ -3214,7 +3214,7 @@
       "publish_at": null,
       "published_at": "2026-12-07T09:00:27Z",
       "upload_status": "processed",
-      "view_count": 1572,
+      "view_count": 1586,
       "duration": "PT36S"
     },
     "2026-12-08-am": {
@@ -3231,7 +3231,7 @@
       "publish_at": null,
       "published_at": "2026-12-07T22:00:33Z",
       "upload_status": "processed",
-      "view_count": 1633,
+      "view_count": 1637,
       "duration": "PT42S"
     },
     "2026-12-08-pm": {
@@ -3248,7 +3248,7 @@
       "publish_at": null,
       "published_at": "2026-12-08T09:00:27Z",
       "upload_status": "processed",
-      "view_count": 1510,
+      "view_count": 1528,
       "duration": "PT38S"
     },
     "2026-12-09-konchu": {
@@ -3333,7 +3333,7 @@
       "publish_at": null,
       "published_at": "2026-12-09T22:00:11Z",
       "upload_status": "processed",
-      "view_count": 1568,
+      "view_count": 1672,
       "duration": "PT39S"
     },
     "2026-12-10-pm": {
@@ -3350,7 +3350,7 @@
       "publish_at": null,
       "published_at": "2026-12-10T09:00:06Z",
       "upload_status": "processed",
-      "view_count": 374,
+      "view_count": 1482,
       "duration": "PT36S"
     },
     "2026-12-16-toushi": {
@@ -3376,17 +3376,17 @@
       "youtube_video_id": "twhVTvCwR50",
       "url": "https://www.youtube.com/watch?v=twhVTvCwR50",
       "title": "【ひろゆき】言語で性格が変わる？同じ質問でも英語と母国語で返事が違う理由【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": false,
       "sources": [
         "0YyAgmv5_Yc"
       ],
-      "publish_at": "2026-12-10T22:00:00Z",
-      "published_at": "2026-12-10T05:27:59Z",
+      "publish_at": null,
+      "published_at": "2026-12-10T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 0,
+      "view_count": 1482,
       "duration": "PT42S"
     },
     "2026-12-11-pm": {
@@ -3402,6 +3402,40 @@
       ],
       "publish_at": "2026-12-11T09:00:00Z",
       "published_at": "2026-12-10T05:28:01Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT37S"
+    },
+    "2026-12-12-am": {
+      "youtube_video_id": "acBvS2c-hSo",
+      "url": "https://www.youtube.com/watch?v=acBvS2c-hSo",
+      "title": "【ひろゆき】占い・誕生日で性格が当たる？当たって感じる理由【切り抜き】",
+      "privacy_status": "private",
+      "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+      "channel_title": "ひろゆき解説ch【切り抜き】",
+      "thumbnail_set": false,
+      "sources": [
+        "g2N-OcbplbA"
+      ],
+      "publish_at": "2026-12-11T22:00:00Z",
+      "published_at": "2026-12-11T05:28:18Z",
+      "upload_status": "uploaded",
+      "view_count": 0,
+      "duration": "PT37S"
+    },
+    "2026-12-12-pm": {
+      "youtube_video_id": "s7jetx0rucU",
+      "url": "https://www.youtube.com/watch?v=s7jetx0rucU",
+      "title": "【ひろゆき】サグラダ・ファミリアは完成しない方が有名？完成後に価値が下がる理由【切り抜き】",
+      "privacy_status": "private",
+      "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+      "channel_title": "ひろゆき解説ch【切り抜き】",
+      "thumbnail_set": false,
+      "sources": [
+        "5xJ3ZzEnyI8"
+      ],
+      "publish_at": "2026-12-12T09:00:00Z",
+      "published_at": "2026-12-11T05:28:20Z",
       "upload_status": "processed",
       "view_count": 0,
       "duration": "PT37S"

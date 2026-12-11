@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-12-am",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-09-konchu",
+ "publish_at": "2026-12-11T22:00:00Z",
+ "title": "【ひろゆき】占い・誕生日で性格が当たる？当たって感じる理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "占い",
+  "誕生日",
+  "性格",
+  "心理",
+  "雑学",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "g2N-OcbplbA",
+  "video_title": "「AI賢いのに思考経路わからんの不思議」自作ワインを飲みながら",
+  "video_url": "https://www.youtube.com/watch?v=g2N-OcbplbA",
+  "start": 4290.0,
+  "end": 4380.0,
+  "title": "占いが当たって感じる理由",
+  "note": "誕生日占いで性格が当たる理由。あなた嘘嫌いですよねと言えば大体の人がそうなると例を出し、占いはみんなに当てはまることを書いているので合って感じると説明した部分",
+  "hook": "あなた嘘嫌いですよね、と言うと大体の人はそうなる"
+ },
+ "short": {
+  "start": 25.4,
+  "end": 61.7,
+  "hook": "あなた嘘嫌いですよね、と言うと大体の人はそうなる",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "占いが当たるのは、本当？みんなに当てはまるから？"
+ }
+}

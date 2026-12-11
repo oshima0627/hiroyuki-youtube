@@ -112,7 +112,7 @@ def render_frame(hook: str, footer: str, cover: int = 0) -> Image.Image:
             y += 58
 
     fn = pick_font(28)
-    d.text((PAD, H - 90), "公式チャンネルではありません", font=fn, fill=(150, 158, 168, 255))
+    d.text((PAD, H - 90), "本人のチャンネルではありません", font=fn, fill=(150, 158, 168, 255))
     return img
 
 
