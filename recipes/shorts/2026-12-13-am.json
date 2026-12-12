@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-13-am",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-09-konchu",
+ "publish_at": "2026-12-12T22:00:00Z",
+ "title": "【ひろゆき】ウナギの養殖は完全養殖じゃない？天然の赤ちゃんが減ると養殖もダメな理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "ウナギ",
+  "養殖",
+  "完全養殖",
+  "シラスウナギ",
+  "雑学",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "jPOui7xHeOw",
+  "video_title": "一生懸命間違った事をやる人を非難するべき論.Cool Jazz",
+  "video_url": "https://www.youtube.com/watch?v=jPOui7xHeOw",
+  "start": 7130.0,
+  "end": 7215.0,
+  "title": "ウナギの養殖は完全養殖じゃない",
+  "note": "ウナギの養殖といっても完全養殖は実用化されておらず、天然のシラスウナギ（ウナギの赤ちゃん）を取ってきて育てているので、ウナギ自体が減ると養殖もダメになると説明した部分",
+  "hook": "ウナギの養殖って言っても完全養殖やってないんですよ"
+ },
+ "short": {
+  "start": 29.4,
+  "end": 65.5,
+  "hook": "ウナギの養殖って言っても完全養殖やってないんですよ",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "ウナギ、今まで通り食べる？控える？"
+ }
+}

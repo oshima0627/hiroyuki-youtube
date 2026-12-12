@@ -1,5 +1,5 @@
 # HANDOFF
-最終更新: 2026-12-11 15:20 JST（12/11 日次）
+最終更新: 2026-12-12 14:50 JST（12/12 日次）
 
 ## ▶ 最初に実行するコマンド（Linux ボックス）
 
@@ -24,39 +24,37 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 4. 長尺: `build_episode.py`（`"opening": "cold"`）→ `thumbnail.py`（thumb.at は連結後の秒。note 画面に当たらないよう parts.txt の part_* 区間を選ぶ）→ `upload_youtube.py work/<id> --schedule <UTC>` → `set_thumbnails.py --only <published.jsonのキー> --force`
 5. ショートのフルで見る変更: `PYTHONPATH=. python3 work/_update_short_full.py <ショートID> <長尺ID>`
 
-## 今回やったこと（2026-12-11 日次）— 完了
+## 今回やったこと（2026-12-12 日次）— 完了
 
-- 昇格判定: 48h超で未昇格の最大は W3Dv_a5ge30 1,643回（12/6 18:00公開）→ 1,700回超なし＝昇格なし・長尺なし（12/14週は iTaotdbfpfk・MbmP3CWIgIM で上限）。IHl0MgVtNEk 1,672 は 12/12 07:00 に48h
-- **12/12 am** recipes/shorts/2026-12-12-am.json → **acBvS2c-hSo**「【ひろゆき】占い・誕生日で性格が当たる？当たって感じる理由【切り抜き】」36.3秒、private→2026-12-11T22:00Z（12/12 07:00 JST）。g2N-OcbplbA クリップ4290〜4380（新規取得）の 25.4〜61.7秒（元動画 約4315.4秒〜）。冒頭「あなた嘘嫌いですよね、と言うと大体の人はそうなる」。どちらでもない枠。施策E「占い・誕生日」。タイトルはアップロード後に API で改題（旧題「占いが当たる理由は？…」）
-- **12/12 pm** recipes/shorts/2026-12-12-pm.json → **s7jetx0rucU**「【ひろゆき】サグラダ・ファミリアは完成しない方が有名？完成後に価値が下がる理由【切り抜き】」36.4秒、private→2026-12-12T09:00Z（18:00 JST）。5xJ3ZzEnyI8 クリップ5715〜5800（新規取得）の 29.2〜65.6秒（元動画 約5744.2秒〜）。冒頭「サグラダ・ファミリアは完成してないから有名なんすよね」。どちらでもない枠。施策E「サグラダ・ファミリア・完成」
-- フルで見る→2本とも HbXbz_dTbYU（直近公開長尺）。サムネ: work/2026-12-12-am|pm/thumb.png（0.5秒目）で set_thumbnails --force → API 例外なし、照合は差分 73.9/77.3 で「差分が大きい」（縦長→16:9 のため。12/11分と同じ）
-- **「公式チャンネルではありません」を除去**: scripts/recipe.py の CREDIT（概要欄）と build_short.py の動画下部の小文字を「本人のチャンネルではありません」に変更（今回作った2本から。過去分は未変更。ops_youtube.py の再生リスト説明・thumbnail.py・telop.py・brand_art.py の同文言は未変更）
-- docs/growth-ledger.md: 実験B 2行、施策D 1行、施策E 2行（施策C・昇格は該当なし）
-- 不採用メモ: 4vmH4mejnjI 7846〜7882（水道水がエビアン。冒頭がコメント読み上げで、ひろゆき本人の一言が0秒に来ない）、2zED6c6zgx4 9593〜9678（流行歌はアホ向け。人を見下す表現に近い）、5xJ3ZzEnyI8 3997〜（エビ生食・アレルギー。健康寄り）
+- status（14:2x JST）: 予約済み s7jetx0rucU（12/12 18:00）、iTaotdbfpfk（12/14 18:30）、MbmP3CWIgIM（12/16 18:30）。12/13 の am/pm が未予約だったので作成
+- 昇格判定: 48h超で未昇格の最大は IHl0MgVtNEk 1,695回（12/10 07:00公開、14:4x JST に API で再確認）→ 1,700回超なし＝昇格なし・長尺なし（12/14週は上限）。od6jyrpQh-8 1,480 は 12/12 18:00 に48h
+- **12/13 am** recipes/shorts/2026-12-13-am.json → **BOdrITmnvLg**「【ひろゆき】ウナギの養殖は完全養殖じゃない？天然の赤ちゃんが減ると養殖もダメな理由【切り抜き】」36.1秒、private→2026-12-12T22:00Z（12/13 07:00 JST）。jPOui7xHeOw クリップ7130〜7215（新規取得）の 29.4〜65.5秒（元動画 約7159.4秒〜）。冒頭「ウナギの養殖って言っても完全養殖やってないんですよ」。どちらでもない枠。施策E「ウナギ・完全養殖」
+- **12/13 pm** recipes/shorts/2026-12-13-pm.json → **hUV20o061FQ**「【ひろゆき】呪いは思い込み？呪われた人に被害が出るのは事実だと言う理由【切り抜き】」40.1秒、private→2026-12-13T09:00Z（18:00 JST）。2pnqE4CFFNU クリップ760〜830（新規取得、1回再試行で成功）の 13.8〜53.9秒（元動画 約773.8秒〜）。冒頭「呪われたせいであの人ビジネス失敗した…これ事実なんですよ」。どちらでもない枠。施策E「呪い・思い込み」（「祟り」は whisper で「語り」と割れたので不使用。問いかけも祟りを外して作り直し）。元動画タイトルが「ロシア、NATOと戦争するってよ…」なので概要欄の【元動画】行に戦争の語が出る（12/7 pm k6cQ9IX050Q と同じ元動画・同じ扱い。中身は政治ではない）
+- フルで見る→2本とも HbXbz_dTbYU（直近公開長尺）。サムネ: work/2026-12-13-am|pm/thumb.png（0.5秒目）で set_thumbnails --force → API 例外なし、照合は差分 76.4/79.2 で「差分が大きい」（縦長→16:9 のため。従来と同じ）
+- docs/growth-ledger.md: 実験B 2行、施策D 1行、施策E 2行（施策C・昇格は該当なし）。12/7週（〜12/13公開分）の確定: お金枠2本、C①3本、長尺2本
+- 不採用メモ: 5wwIeF3KgbU 7464〜7546（熊よけ鈴は逆効果説。80秒あり35〜42秒に切れない・安全情報で「説」）、HJlwMtixqAA 3856〜（りんごは自ら農薬を作る。質問が政党の無農薬政策）、_o8W_QKNHEo 419〜（完璧の語源。特定の人の見た目評価の話）、23vSB2fXjc8 2838〜（冷凍食品の添加物。本人が出た CM の PR）、2pnqE4CFFNU 686〜（祟りがあると思う人は本当に病気になる。35〜42秒に収まらず今回は後半を使用。前半は使用済みに近いので使うなら長尺向け）
 
 ## 検証済みの事実（API / コマンド出力）
 
-- work/tmp1211/verify.py（14:2x JST）: twhVTvCwR50 private→2026-12-10T22:00Z（processing 中で duration P0D）、hRX1nTfupW0 private→2026-12-11T09:00Z PT37S、いずれも channel UCqK3KYqEeeJiAWr4nSryJYQ、概要欄1行目は二択の問いかけ、フルで見る→HbXbz_dTbYU、タイトルに「公式」「公認」なし
-- verify_shorts.py 2026-12-11-am/pm（＋12/10 の2本）: 尺差 +0.00、1080x1920、異常0本。引数なしの実行は 9月の -v2 レシピ6本（成果物なし）を異常として出すが既知の残骸
-- 出力音声は元クリップ wav と相互相関で位置一致（am 開始 wav32.6〜73.6 r=0.93、pm 14.8〜51.5 r=1.0）。単語タイムスタンプ: work/tmp1211/w_lang.txt・w_horse.txt
-- 確認画像: work/tmp1211/four.png（0秒目と最後の板、施策F の1行あり）、sheet_am.png・sheet_pm.png
-- clOPzNGFIQ8（12/9 18:00 公開）が status で 6回のまま（同日 am の -TBJRmPESpg は 1,624回）。原因未確認
+- work/tmp1213/verify.py（14:4x JST）: BOdrITmnvLg private→2026-12-12T22:00Z PT37S、hUV20o061FQ private→2026-12-13T09:00Z PT41S、channel UCqK3KYqEeeJiAWr4nSryJYQ、概要欄1行目は二択の問いかけ、フルで見る→HbXbz_dTbYU、タイトルに「公式」「公認」なし
+- 出力音声は元クリップ wav と相互相関で位置一致（am 出力0秒=wav31.4 r=1.0、pm 出力0秒=wav15.8 r=0.93）。単語タイムスタンプ（medium）: 実行出力のみ（work/tmp1213/w_am.txt・w_pm.txt は一部区間が欠けた初回分）
+- 確認画像: work/tmp1213/sheet_am.png・sheet_pm.png・pm_end.png（0秒目の見出し帯と最後の板、施策F の1行あり）
 
 ## 未検証
 
 - 2本とも全編通し視聴はしていない（コマと音声で確認）
-- pm の「優秀な競走馬は」の語（音声認識が割れる）
+- pm の「祟り」の語（字幕と whisper で割れる。タイトル・タグには不使用）
 - ショートの custom サムネが実際に表示に使われるか
 - pytest は box に pytest が無く未実行
 
 ## 次にやること
 
-1. 夕方 12/10: IHl0MgVtNEk（am）、clOPzNGFIQ8（前日 pm）。od6jyrpQh-8（18:00）は 12/11 夕方。clOPzNGFIQ8 の再生が伸びていない理由（制限・処理状態）を Studio で見る
-2. 夕方 12/11: twhVTvCwR50（am）、od6jyrpQh-8（前日 pm）。hRX1nTfupW0（18:00）は 12/12 夕方
-3. 12/11（金）日次: 12/12 の am と pm（施策E・施策F）。12/7週の残り（12/12・12/13 公開分）: お金枠は終了扱い、C①は上限、長尺は上限 → どちらでもない枠。12/14週からはお金枠・C① とも0本から数え直し
-4. 昇格判定: -TBJRmPESpg（12/11 07:00 に48h、12/10 1,624）、IHl0MgVtNEk（12/12 07:00、12/10 1,482）、od6jyrpQh-8（12/12 18:00）、twhVTvCwR50（12/13 07:00）、hRX1nTfupW0（12/13 18:00）。W3Dv_a5ge30（1,635）・rrAV3aHjRgk（1,633）・v3xjprbUWtA（1,617）も継続観察。1,700回超えが出たら 12/21週（12/21 月 or 12/23 水 18:30）
+1. 夕方 12/12: acBvS2c-hSo（am）、hRX1nTfupW0（前日 pm）。s7jetx0rucU（18:00）は 12/13 夕方
+2. 夕方 12/13: BOdrITmnvLg（am）、s7jetx0rucU（前日 pm）。hUV20o061FQ（18:00）は 12/14 夕方
+3. 12/13（日）日次: 12/14 の am と pm。12/14週はお金枠・C① とも0本から数え直し（各2〜3本、上限3）。長尺は上限（iTaotdbfpfk・MbmP3CWIgIM）なので作らない
+4. 昇格判定: IHl0MgVtNEk（1,695・境界）、od6jyrpQh-8（12/12 18:00 に48h）、twhVTvCwR50（12/13 07:00）、hRX1nTfupW0（12/13 18:00）、acBvS2c-hSo（12/14 07:00、12/12 1,678）。1,700回超えが出たら 12/14週は上限なので次の空き枠＝12/18(金) 18:30 以降（台帳に記録）
 5. 不要な private 動画 QN24TFpO6jk の削除はユーザー確認後
-6. 題材探し: work/_kw.py "<正規表現>"、work/_peek.py <動画ID> <開始> <終了>、未使用一覧 `PYTHONPATH=. python3 work/_unused_1102.py` → work/_unused_1102.txt（行頭 R 以外が未使用）。単語タイムスタンプは `/workspace/wvenv/bin/python work/tmp1108/ww.py <wav> <開始> <終了>`（medium 版 work/tmp1211/wwm.py。wav は mp4 から作るので t=0 はクリップ開始の2秒前。short.start = wav秒 − 2）。施策Eの検索語はショートの区間内で話している語か必ず確かめる。見出し帯（short.hook）は約20字以内、問いかけ（engagement.question）は2行に収まる約24字以内（3行だと施策F の1行が押し出される）。未使用候補メモ: 仕事・お金向け 23vSB2fXjc8 約11755〜11830秒、HJlwMtixqAA 約4966〜5003秒、2zED6c6zgx4 約6967〜7015秒。どちらでもない枠: g2N-OcbplbA 約4299〜4350秒（占いが当たって見える理由。35〜42秒に収まる切り方は 4314.9〜4350.5）、pUsi5NQQgrA 約9064〜9118秒（群れの最後尾が食われる・勝ちたいより死にたくない。今回の pm と疑問が重なるので使うなら別日・長尺向け）、0YyAgmv5_Yc 約7722〜7752秒（日本語はオブラートに包む。今回の am の直後なので重ねない）
+6. 題材探し: work/_kw.py "<正規表現>"、work/_peek.py <動画ID> <開始> <終了>、未使用一覧 `PYTHONPATH=. python3 work/_unused_1102.py` → work/_unused_1102.txt（行頭 R 以外が未使用）。単語タイムスタンプは `/workspace/wvenv/bin/python work/tmp1211/wwm.py <wav> <開始> <終了>`（medium。長い区間だと途中が抜けることがあるので25秒程度に分けて回す。wav は mp4 から作るので t=0 はクリップ開始の2秒前。short.start = wav秒 − 2）。施策Eの検索語はショートの区間内で話している語か必ず確かめる。見出し帯（short.hook）は約20字以内、問いかけ（engagement.question）は2行に収まる約24字以内。未使用候補メモ: 仕事・お金向け 23vSB2fXjc8 約11755〜11830秒（質問読み上げから始まる）、EXUXJaPlKmE 1187〜1251（コンパクトシティが失敗する理由・住まい）、4vmH4mejnjI 3001〜3060（若者が旅行しなくなった経済的理由）。どちらでもない枠: Fydc3YFumow 9823〜9840（パエリアは元々ウサギ肉料理。短いので前後を足す必要）、2zED6c6zgx4 3892〜3945（飢饉の時代は何でも食べた。犬食の話を含むので要注意）
 
 ## 触ってはいけないところ
 
