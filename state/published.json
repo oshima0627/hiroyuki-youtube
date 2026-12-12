@@ -915,7 +915,7 @@
       "publish_at": null,
       "published_at": "2026-10-01T22:00:15Z",
       "upload_status": "processed",
-      "view_count": 1386,
+      "view_count": 1387,
       "duration": "PT43S"
     },
     "2026-10-03-am": {
@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1674,
+      "view_count": 1675,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -1719,7 +1719,7 @@
       "publish_at": null,
       "published_at": "2026-10-18T09:30:11Z",
       "upload_status": "processed",
-      "view_count": 6,
+      "view_count": 7,
       "duration": "PT11M21S"
     },
     "2026-10-19-suimin": {
@@ -3059,7 +3059,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T09:00:19Z",
       "upload_status": "processed",
-      "view_count": 1059,
+      "view_count": 1061,
       "duration": "PT36S"
     },
     "2026-12-04-am": {
@@ -3110,7 +3110,7 @@
       "publish_at": null,
       "published_at": "2026-12-04T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 3977,
+      "view_count": 3978,
       "duration": "PT38S"
     },
     "2026-12-05-pm": {
@@ -3127,7 +3127,7 @@
       "publish_at": null,
       "published_at": "2026-12-05T09:00:04Z",
       "upload_status": "processed",
-      "view_count": 1762,
+      "view_count": 1764,
       "duration": "PT36S"
     },
     "2026-12-06-am": {
@@ -3265,7 +3265,7 @@
       "publish_at": null,
       "published_at": "2026-12-09T09:30:07Z",
       "upload_status": "processed",
-      "view_count": 7,
+      "view_count": 11,
       "duration": "PT8M25S"
     },
     "2026-12-09-am": {
@@ -3386,7 +3386,7 @@
       "publish_at": null,
       "published_at": "2026-12-10T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 1618,
+      "view_count": 1616,
       "duration": "PT42S"
     },
     "2026-12-11-pm": {
@@ -3420,24 +3420,24 @@
       "publish_at": null,
       "published_at": "2026-12-11T22:00:12Z",
       "upload_status": "processed",
-      "view_count": 1678,
+      "view_count": 1666,
       "duration": "PT37S"
     },
     "2026-12-12-pm": {
       "youtube_video_id": "s7jetx0rucU",
       "url": "https://www.youtube.com/watch?v=s7jetx0rucU",
       "title": "【ひろゆき】サグラダ・ファミリアは完成しない方が有名？完成後に価値が下がる理由【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": false,
       "sources": [
         "5xJ3ZzEnyI8"
       ],
-      "publish_at": "2026-12-12T09:00:00Z",
-      "published_at": "2026-12-11T05:28:20Z",
+      "publish_at": null,
+      "published_at": "2026-12-12T09:00:25Z",
       "upload_status": "processed",
-      "view_count": 0,
+      "view_count": 303,
       "duration": "PT37S"
     },
     "2026-12-13-am": {
@@ -3450,7 +3450,12 @@
       "thumbnail_set": false,
       "sources": [
         "jPOui7xHeOw"
-      ]
+      ],
+      "publish_at": "2026-12-12T22:00:00Z",
+      "published_at": "2026-12-12T05:29:08Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT37S"
     },
     "2026-12-13-pm": {
       "youtube_video_id": "hUV20o061FQ",
@@ -3462,7 +3467,12 @@
       "thumbnail_set": false,
       "sources": [
         "2pnqE4CFFNU"
-      ]
+      ],
+      "publish_at": "2026-12-13T09:00:00Z",
+      "published_at": "2026-12-12T05:29:11Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT41S"
     }
   }
 }
