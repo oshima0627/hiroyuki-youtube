@@ -1,5 +1,5 @@
 # HANDOFF
-最終更新: 2026-12-12 14:50 JST（12/12 日次）
+最終更新: 2026-12-13 14:50 JST（12/13 日次）
 
 ## ▶ 最初に実行するコマンド（Linux ボックス）
 
@@ -24,21 +24,19 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 4. 長尺: `build_episode.py`（`"opening": "cold"`）→ `thumbnail.py`（thumb.at は連結後の秒。note 画面に当たらないよう parts.txt の part_* 区間を選ぶ）→ `upload_youtube.py work/<id> --schedule <UTC>` → `set_thumbnails.py --only <published.jsonのキー> --force`
 5. ショートのフルで見る変更: `PYTHONPATH=. python3 work/_update_short_full.py <ショートID> <長尺ID>`
 
-## 今回やったこと（2026-12-12 日次）— 完了
+## 今回やったこと（2026-12-13 日次）— 完了
 
-- status（14:2x JST）: 予約済み s7jetx0rucU（12/12 18:00）、iTaotdbfpfk（12/14 18:30）、MbmP3CWIgIM（12/16 18:30）。12/13 の am/pm が未予約だったので作成
-- 昇格判定: 48h超で未昇格の最大は IHl0MgVtNEk 1,695回（12/10 07:00公開、14:4x JST に API で再確認）→ 1,700回超なし＝昇格なし・長尺なし（12/14週は上限）。od6jyrpQh-8 1,480 は 12/12 18:00 に48h
-- **12/13 am** recipes/shorts/2026-12-13-am.json → **BOdrITmnvLg**「【ひろゆき】ウナギの養殖は完全養殖じゃない？天然の赤ちゃんが減ると養殖もダメな理由【切り抜き】」36.1秒、private→2026-12-12T22:00Z（12/13 07:00 JST）。jPOui7xHeOw クリップ7130〜7215（新規取得）の 29.4〜65.5秒（元動画 約7159.4秒〜）。冒頭「ウナギの養殖って言っても完全養殖やってないんですよ」。どちらでもない枠。施策E「ウナギ・完全養殖」
-- **12/13 pm** recipes/shorts/2026-12-13-pm.json → **hUV20o061FQ**「【ひろゆき】呪いは思い込み？呪われた人に被害が出るのは事実だと言う理由【切り抜き】」40.1秒、private→2026-12-13T09:00Z（18:00 JST）。2pnqE4CFFNU クリップ760〜830（新規取得、1回再試行で成功）の 13.8〜53.9秒（元動画 約773.8秒〜）。冒頭「呪われたせいであの人ビジネス失敗した…これ事実なんですよ」。どちらでもない枠。施策E「呪い・思い込み」（「祟り」は whisper で「語り」と割れたので不使用。問いかけも祟りを外して作り直し）。元動画タイトルが「ロシア、NATOと戦争するってよ…」なので概要欄の【元動画】行に戦争の語が出る（12/7 pm k6cQ9IX050Q と同じ元動画・同じ扱い。中身は政治ではない）
-- フルで見る→2本とも HbXbz_dTbYU（直近公開長尺）。サムネ: work/2026-12-13-am|pm/thumb.png（0.5秒目）で set_thumbnails --force → API 例外なし、照合は差分 76.4/79.2 で「差分が大きい」（縦長→16:9 のため。従来と同じ）
-- docs/growth-ledger.md: 実験B 2行、施策D 1行、施策E 2行（施策C・昇格は該当なし）。12/7週（〜12/13公開分）の確定: お金枠2本、C①3本、長尺2本
-- 不採用メモ: 5wwIeF3KgbU 7464〜7546（熊よけ鈴は逆効果説。80秒あり35〜42秒に切れない・安全情報で「説」）、HJlwMtixqAA 3856〜（りんごは自ら農薬を作る。質問が政党の無農薬政策）、_o8W_QKNHEo 419〜（完璧の語源。特定の人の見た目評価の話）、23vSB2fXjc8 2838〜（冷凍食品の添加物。本人が出た CM の PR）、2pnqE4CFFNU 686〜（祟りがあると思う人は本当に病気になる。35〜42秒に収まらず今回は後半を使用。前半は使用済みに近いので使うなら長尺向け）
+- status（14:2x JST）: 予約済み hUV20o061FQ（12/13 18:00）、iTaotdbfpfk（12/14 18:30）、MbmP3CWIgIM（12/16 18:30）。12/14 の am/pm は未予約だったので作成
+- 昇格判定: 未昇格（48h超）の最大は IHl0MgVtNEk 1,699回（1,700超えず）→ 昇格なし・長尺なし（12/14週は上限）
+- **12/14 am（C①）** recipes/shorts/2026-12-14-am.json → **OxR1j_BFvgY**「【ひろゆき】結婚・同棲は何が違う？書類手続きをしても日常は変わらないと言う理由【切り抜き】」41.0秒、private→2026-12-13T22:00Z（12/14 07:00 JST）。23vSB2fXjc8 クリップ11450〜11520 の 24.5〜65.5秒（元動画 約11474.5秒〜）。冒頭「同棲の延長線でしかないんですよ」（ASR は「同性」。文脈上は同棲）。概要欄1行目は API で二択に差し替え済み
+- **12/14 pm（お金枠・施策D 18:00）** recipes/shorts/2026-12-14-pm.json → **2I6uSsVNa2M**「【ひろゆき】節約・お金を使わないが先？使う時だけ判断すると勝手にお金が貯まると言う理由【切り抜き】」35.3秒、private→2026-12-14T09:00Z（18:00 JST）。2zED6c6zgx4 クリップ2110〜2175 の 16.35〜51.6秒（元動画 約2126.4秒〜）。冒頭「割とそのお金を使わないということを前提で暮らしているので」。末尾約3秒は無音（次は千代田区補選の話＝政治のため意図的に切った）
+- フルで見る→2本とも HbXbz_dTbYU。サムネ: work/2026-12-14-am|pm/thumb.png（0.5秒目）で set_thumbnails --force → API 例外なし、照合は差分 78.4/81.5（縦長→16:9 のため従来と同じ）
+- 台帳: 実験B 2行、施策C 1行（C①）、施策D 1行、施策E 2行。12/14週: C① 1本、お金枠 1本、長尺 2本（予約済み）
 
 ## 検証済みの事実（API / コマンド出力）
 
-- work/tmp1213/verify.py（14:4x JST）: BOdrITmnvLg private→2026-12-12T22:00Z PT37S、hUV20o061FQ private→2026-12-13T09:00Z PT41S、channel UCqK3KYqEeeJiAWr4nSryJYQ、概要欄1行目は二択の問いかけ、フルで見る→HbXbz_dTbYU、タイトルに「公式」「公認」なし
-- 出力音声は元クリップ wav と相互相関で位置一致（am 出力0秒=wav31.4 r=1.0、pm 出力0秒=wav15.8 r=0.93）。単語タイムスタンプ（medium）: 実行出力のみ（work/tmp1213/w_am.txt・w_pm.txt は一部区間が欠けた初回分）
-- 確認画像: work/tmp1213/sheet_am.png・sheet_pm.png・pm_end.png（0秒目の見出し帯と最後の板、施策F の1行あり）
+- work/tmp1214/verify.py: OxR1j_BFvgY private→2026-12-13T22:00Z、2I6uSsVNa2M private→2026-12-14T09:00Z、channel UCqK3KYqEeeJiAWr4nSryJYQ、フルで見る→HbXbz_dTbYU、タイトルに「公式」「公認」なし
+- 出力音声の whisper medium で冒頭の語を確認（am 0.00秒「同性の延長線でしかないんですよ」、pm 0.00秒「割と…お金を使わないということを前提で」）。確認画像 work/tmp1214/sheet_am.png・sheet_pm.png
 
 ## 未検証
 
@@ -51,7 +49,7 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 
 1. 夕方 12/12: acBvS2c-hSo（am）、hRX1nTfupW0（前日 pm）。s7jetx0rucU（18:00）は 12/13 夕方
 2. 夕方 12/13: BOdrITmnvLg（am）、s7jetx0rucU（前日 pm）。hUV20o061FQ（18:00）は 12/14 夕方
-3. 12/13（日）日次: 12/14 の am と pm。12/14週はお金枠・C① とも0本から数え直し（各2〜3本、上限3）。長尺は上限（iTaotdbfpfk・MbmP3CWIgIM）なので作らない
+3. 12/14（月）日次: 12/15 の am と pm。12/14週はお金枠1本・C①1本（各2〜3本、上限3）。長尺は上限（iTaotdbfpfk・MbmP3CWIgIM）なので作らない
 4. 昇格判定: IHl0MgVtNEk（1,695・境界）、od6jyrpQh-8（12/12 18:00 に48h）、twhVTvCwR50（12/13 07:00）、hRX1nTfupW0（12/13 18:00）、acBvS2c-hSo（12/14 07:00、12/12 1,678）。1,700回超えが出たら 12/14週は上限なので次の空き枠＝12/18(金) 18:30 以降（台帳に記録）
 5. 不要な private 動画 QN24TFpO6jk の削除はユーザー確認後
 6. 題材探し: work/_kw.py "<正規表現>"、work/_peek.py <動画ID> <開始> <終了>、未使用一覧 `PYTHONPATH=. python3 work/_unused_1102.py` → work/_unused_1102.txt（行頭 R 以外が未使用）。単語タイムスタンプは `/workspace/wvenv/bin/python work/tmp1211/wwm.py <wav> <開始> <終了>`（medium。長い区間だと途中が抜けることがあるので25秒程度に分けて回す。wav は mp4 から作るので t=0 はクリップ開始の2秒前。short.start = wav秒 − 2）。施策Eの検索語はショートの区間内で話している語か必ず確かめる。見出し帯（short.hook）は約20字以内、問いかけ（engagement.question）は2行に収まる約24字以内。未使用候補メモ: 仕事・お金向け 23vSB2fXjc8 約11755〜11830秒（質問読み上げから始まる）、EXUXJaPlKmE 1187〜1251（コンパクトシティが失敗する理由・住まい）、4vmH4mejnjI 3001〜3060（若者が旅行しなくなった経済的理由）。どちらでもない枠: Fydc3YFumow 9823〜9840（パエリアは元々ウサギ肉料理。短いので前後を足す必要）、2zED6c6zgx4 3892〜3945（飢饉の時代は何でも食べた。犬食の話を含むので要注意）

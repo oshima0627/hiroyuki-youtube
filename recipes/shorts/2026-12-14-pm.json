@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-14-pm",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-09-konchu",
+ "publish_at": "2026-12-14T09:00:00Z",
+ "title": "【ひろゆき】節約・お金を使わないが先？使う時だけ判断すると勝手にお金が貯まると言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "節約",
+  "貯金",
+  "お金",
+  "家計",
+  "雑学",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "2zED6c6zgx4",
+  "video_title": "「なぜ遅刻をするのに開始時間を設定してしまうのか？」Domaine De La Valliere Cidre",
+  "video_url": "https://www.youtube.com/watch?v=2zED6c6zgx4",
+  "start": 2110,
+  "end": 2175,
+  "title": "節約は使わないが先",
+  "note": "節約を習慣化する方法への答え。お金を使わない生活を基本にして、使う時だけ判断する方が逆で、結果として勝手にお金が溜まると説明した部分",
+  "hook": "お金を使わないということを前提で暮らしている"
+ },
+ "short": {
+  "start": 16.35,
+  "end": 51.6,
+  "hook": "お金を使わないが先、使う時だけ判断",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "節約はお金を使わない前提で暮らす派？"
+ }
+}
