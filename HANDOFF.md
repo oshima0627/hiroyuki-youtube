@@ -19,7 +19,8 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 1. `work/` は git 管理外。字幕は work/<動画ID>/subs.json（work/_cap/*.ja.json3 は一部のみ）。未使用一覧は `python3 work/_unused_1102.py` → work/_unused_1102.txt
 2. レシピを recipes/ に作る。**クリップ取得**: `PYTHONPATH=. /workspace/.ytvenv/bin/python scripts/fetch_clips.py recipes/<id>.json --browser none`
 3. ショート: `build_short.py <recipe>` → `publish_shorts.py`（予約まで）。ショートは thumb.png が無いので set_thumbnails 対象外
-   - **タイトル（施策E、12/1 の日次から）**: `【ひろゆき】` の直後、前半（`【ひろゆき】` を除いて最初の20字以内が目安）に、動画内で実際に話している内容を表す検索語を2つ入れる（例「医療保険・生命保険はいらない？」）。後半の「〜な理由」と末尾 `【切り抜き】` は従来どおり。題材・冒頭・尺・本数・フルで見るは変えない。誇張・内容と合わないタイトルは禁止。台帳 docs/growth-ledger.md の「施策E 適用ログ」に日付・動画ID・検索語2つを書く
+   - **タイトル（施策E は 12/14 週次で終了＝効果なし）**: 形は今のまま据え置く（`【ひろゆき】` の直後の前半に動画内で実際に話している内容を表す語、後半「〜な理由」、末尾 `【切り抜き】`）。誇張・内容と合わないタイトルは禁止。**施策E 適用ログへの記入は 12/14 日次からやめる**
+   - **pm の公開時刻（施策G、12/14 の日次＝12/15 公開分から）**: pm は **12:00 JST**（publishAt `YYYY-MM-DDT03:00:00Z`）。am は 07:00 のまま。plan_shorts.py の SLOTS も pm=12。施策D 適用ログの時刻は「12:00」。判定は 12/28 の週次（台帳の施策G）。戻すときは SLOTS の pm を 18 に
    - **最後のテロップ（施策F、12/7 の日次から＝12/8 07:00 公開分〜）**: build_short.py の SERIES_LINE が最後の3.5秒の下欄に「ひろゆきの一問一答を毎日投稿しています」を自動で1行足す。コンタクトシートで最後の板に入っているかだけ見る。登録のお願いは書かない。判定は 12/21 以降の週次（台帳の施策F）
 4. 長尺: `build_episode.py`（`"opening": "cold"`）→ `thumbnail.py`（thumb.at は連結後の秒。note 画面に当たらないよう parts.txt の part_* 区間を選ぶ）→ `upload_youtube.py work/<id> --schedule <UTC>` → `set_thumbnails.py --only <published.jsonのキー> --force`
 5. ショートのフルで見る変更: `PYTHONPATH=. python3 work/_update_short_full.py <ショートID> <長尺ID>`
@@ -48,8 +49,10 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 ## 次にやること
 
 1. 夕方 12/12: acBvS2c-hSo（am）、hRX1nTfupW0（前日 pm）。s7jetx0rucU（18:00）は 12/13 夕方
+2. **夕方ルーチン（施策G、12/15 から）**: pm が 12:00 公開になるので、夕方は**その日の am と pm の2本**をまとめて処理（問いかけ投稿・固定、関連動画）。12/15 夕方だけ 2I6uSsVNa2M（12/14 18:00）も含めて3本
 2. 夕方 12/13: BOdrITmnvLg（am）、s7jetx0rucU（前日 pm）。hUV20o061FQ（18:00）は 12/14 夕方
-3. 12/14（月）日次: 12/15 の am と pm。12/14週はお金枠1本・C①1本（各2〜3本、上限3）。長尺は上限（iTaotdbfpfk・MbmP3CWIgIM）なので作らない
+3. 12/14（月）日次: 12/15 の am（07:00）と pm（**12:00**、施策G）。12/14週はお金枠1本・C①1本（各2〜3本、上限3）。長尺は上限（iTaotdbfpfk・MbmP3CWIgIM）なので作らない
+4. 要確認（12/14 週次）: clOPzNGFIQ8（12/9 18:00）が4回で止まりフィードに配信されていない。削除・再アップはしない。Studio を開く機会に「制限」欄を確認
 4. 昇格判定: IHl0MgVtNEk（1,695・境界）、od6jyrpQh-8（12/12 18:00 に48h）、twhVTvCwR50（12/13 07:00）、hRX1nTfupW0（12/13 18:00）、acBvS2c-hSo（12/14 07:00、12/12 1,678）。1,700回超えが出たら 12/14週は上限なので次の空き枠＝12/18(金) 18:30 以降（台帳に記録）
 5. 不要な private 動画 QN24TFpO6jk の削除はユーザー確認後
 6. 題材探し: work/_kw.py "<正規表現>"、work/_peek.py <動画ID> <開始> <終了>、未使用一覧 `PYTHONPATH=. python3 work/_unused_1102.py` → work/_unused_1102.txt（行頭 R 以外が未使用）。単語タイムスタンプは `/workspace/wvenv/bin/python work/tmp1211/wwm.py <wav> <開始> <終了>`（medium。長い区間だと途中が抜けることがあるので25秒程度に分けて回す。wav は mp4 から作るので t=0 はクリップ開始の2秒前。short.start = wav秒 − 2）。施策Eの検索語はショートの区間内で話している語か必ず確かめる。見出し帯（short.hook）は約20字以内、問いかけ（engagement.question）は2行に収まる約24字以内。未使用候補メモ: 仕事・お金向け 23vSB2fXjc8 約11755〜11830秒（質問読み上げから始まる）、EXUXJaPlKmE 1187〜1251（コンパクトシティが失敗する理由・住まい）、4vmH4mejnjI 3001〜3060（若者が旅行しなくなった経済的理由）。どちらでもない枠: Fydc3YFumow 9823〜9840（パエリアは元々ウサギ肉料理。短いので前後を足す必要）、2zED6c6zgx4 3892〜3945（飢饉の時代は何でも食べた。犬食の話を含むので要注意）

@@ -105,7 +105,9 @@ HOOK_MIN_PX = 56                         # これ以上小さくしたら冒頭2
 W_COMMENT, W_ASSERT, W_GROUND, W_HEDGE, W_QUESTION = 0.45, 0.40, 0.10, 0.05, -0.30
 
 # 投稿枠。JST は UTC+9
-SLOTS = {"am": 7, "pm": 18}
+# pm は 2026-12-14 週次の施策G で 18:00 → 12:00（12/15 公開分から。台帳 docs/growth-ledger.md）。
+# 戻すときは 18 にする
+SLOTS = {"am": 7, "pm": 12}
 
 
 def _draw() -> ImageDraw.ImageDraw:
