@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-15-pm",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-14-alcohol",
+ "publish_at": "2026-12-15T03:00:00Z",
+ "title": "【ひろゆき】コンパクトシティは成立する？成立していない例が多く、国道沿いの町は廃墟になると言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "コンパクトシティ",
+  "人口減少",
+  "住まい",
+  "街づくり",
+  "雑学",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "EXUXJaPlKmE",
+  "video_title": "「コンパクトシティは幻想」自家製ワイン呑みながら",
+  "video_url": "https://www.youtube.com/watch?v=EXUXJaPlKmE",
+  "start": 1195,
+  "end": 1275,
+  "title": "コンパクトシティが成立しない理由",
+  "note": "人口減少でコンパクトシティが言われる一方、成立していない例の方が多い理由。アメリカの国道沿いの町が高速道路の開通後に廃墟になった例で説明した部分",
+  "hook": "これでじゃあ社会が成立するのかと言うと、成立してない例のが多い"
+ },
+ "short": {
+  "start": 27.0,
+  "end": 63.7,
+  "hook": "コンパクトシティは成立してない例の方が多い",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "人口減少、街を小さくするのは正解だと思う？"
+ }
+}

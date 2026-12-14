@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-15-am",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-14-alcohol",
+ "publish_at": "2026-12-14T22:00:00Z",
+ "title": "【ひろゆき】子育ては男女どっちも当たり前？海外経験のある男性は育児を手伝う率が高いと言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "子育て",
+  "育児",
+  "育休",
+  "結婚",
+  "雑学",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "2zED6c6zgx4",
+  "video_title": "「なぜ遅刻をするのに開始時間を設定してしまうのか？」Domaine De La Valliere Cidre",
+  "video_url": "https://www.youtube.com/watch?v=2zED6c6zgx4",
+  "start": 2590,
+  "end": 2665,
+  "title": "海外経験のある男性は子育てを手伝う率が高い",
+  "note": "結婚して子育てをしたい場合の相手選び。海外経験のある男性は男女で子育てするのが当たり前という価値観で、外資系で育休も取りやすいと説明した部分",
+  "hook": "海外経験のある男性の方が子育て手伝う率は高くなります"
+ },
+ "short": {
+  "start": 19.7,
+  "end": 59.4,
+  "hook": "海外経験のある男性は育児を手伝う率が高い",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "子育ては男女どっちもやるのが当たり前？"
+ }
+}
