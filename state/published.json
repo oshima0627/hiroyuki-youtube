@@ -915,7 +915,7 @@
       "publish_at": null,
       "published_at": "2026-10-01T22:00:15Z",
       "upload_status": "processed",
-      "view_count": 1392,
+      "view_count": 1393,
       "duration": "PT43S"
     },
     "2026-10-03-am": {
@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1696,
+      "view_count": 1700,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -2293,7 +2293,7 @@
       "publish_at": null,
       "published_at": "2026-11-03T22:00:01Z",
       "upload_status": "processed",
-      "view_count": 1329,
+      "view_count": 1334,
       "duration": "PT39S"
     },
     "2026-11-06-gakureki": {
@@ -2940,7 +2940,7 @@
       "publish_at": null,
       "published_at": "2026-11-29T22:00:02Z",
       "upload_status": "processed",
-      "view_count": 948,
+      "view_count": 949,
       "duration": "PT36S"
     },
     "2026-11-30-pm": {
@@ -3059,7 +3059,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T09:00:19Z",
       "upload_status": "processed",
-      "view_count": 1074,
+      "view_count": 1075,
       "duration": "PT36S"
     },
     "2026-12-04-am": {
@@ -3110,7 +3110,7 @@
       "publish_at": null,
       "published_at": "2026-12-04T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 3979,
+      "view_count": 3980,
       "duration": "PT38S"
     },
     "2026-12-05-pm": {
@@ -3282,7 +3282,7 @@
       "publish_at": null,
       "published_at": "2026-12-08T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 1647,
+      "view_count": 1648,
       "duration": "PT40S"
     },
     "2026-12-09-pm": {
@@ -3306,15 +3306,15 @@
       "youtube_video_id": "iTaotdbfpfk",
       "url": "https://www.youtube.com/watch?v=iTaotdbfpfk",
       "title": "【ひろゆき】アルコールは体に悪い？「酒は百薬の長」が嘘だと言う理由と、フレンチパラドックスの正体、それでも酒を飲む理由",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": true,
       "sources": [
         "6Pg_wE6hX7w"
       ],
-      "publish_at": "2026-12-14T09:30:00Z",
-      "published_at": "2026-12-08T05:39:54Z",
+      "publish_at": null,
+      "published_at": "2026-12-14T09:30:36Z",
       "upload_status": "processed",
       "view_count": 0,
       "duration": "PT9M25S"
@@ -3386,7 +3386,7 @@
       "publish_at": null,
       "published_at": "2026-12-10T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 1698,
+      "view_count": 1700,
       "duration": "PT42S"
     },
     "2026-12-11-pm": {
@@ -3403,7 +3403,7 @@
       "publish_at": null,
       "published_at": "2026-12-11T09:00:22Z",
       "upload_status": "processed",
-      "view_count": 1601,
+      "view_count": 1604,
       "duration": "PT37S"
     },
     "2026-12-12-am": {
@@ -3454,7 +3454,7 @@
       "publish_at": null,
       "published_at": "2026-12-12T22:00:17Z",
       "upload_status": "processed",
-      "view_count": 1488,
+      "view_count": 1492,
       "duration": "PT37S"
     },
     "2026-12-13-pm": {
@@ -3471,7 +3471,7 @@
       "publish_at": null,
       "published_at": "2026-12-13T09:00:37Z",
       "upload_status": "processed",
-      "view_count": 1490,
+      "view_count": 1492,
       "duration": "PT41S"
     },
     "2026-12-14-am": {
@@ -3488,24 +3488,24 @@
       "publish_at": null,
       "published_at": "2026-12-13T22:00:21Z",
       "upload_status": "processed",
-      "view_count": 1474,
+      "view_count": 1576,
       "duration": "PT42S"
     },
     "2026-12-14-pm": {
       "youtube_video_id": "2I6uSsVNa2M",
       "url": "https://www.youtube.com/watch?v=2I6uSsVNa2M",
       "title": "【ひろゆき】節約・お金を使わないが先？使う時だけ判断すると勝手にお金が貯まると言う理由【切り抜き】",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": false,
       "sources": [
         "2zED6c6zgx4"
       ],
-      "publish_at": "2026-12-14T09:00:00Z",
-      "published_at": "2026-12-13T05:21:19Z",
+      "publish_at": null,
+      "published_at": "2026-12-14T09:00:15Z",
       "upload_status": "processed",
-      "view_count": 0,
+      "view_count": 300,
       "duration": "PT36S"
     },
     "2026-12-15-am": {
@@ -3518,7 +3518,12 @@
       "thumbnail_set": false,
       "sources": [
         "2zED6c6zgx4"
-      ]
+      ],
+      "publish_at": "2026-12-14T22:00:00Z",
+      "published_at": "2026-12-14T05:21:02Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT40S"
     },
     "2026-12-15-pm": {
       "youtube_video_id": "h7oXArlh5PM",
@@ -3530,7 +3535,12 @@
       "thumbnail_set": false,
       "sources": [
         "EXUXJaPlKmE"
-      ]
+      ],
+      "publish_at": "2026-12-15T03:00:00Z",
+      "published_at": "2026-12-14T05:21:06Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT37S"
     },
     "2026-12-21-uranai": {
       "youtube_video_id": "YcAIRg5qe-0",
@@ -3544,7 +3554,12 @@
         "0YyAgmv5_Yc",
         "5xJ3ZzEnyI8",
         "g2N-OcbplbA"
-      ]
+      ],
+      "publish_at": "2026-12-21T09:30:00Z",
+      "published_at": "2026-12-14T05:30:24Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT5M57S"
     },
     "2026-12-23-jishin": {
       "youtube_video_id": "HXrNsZvFFXY",
@@ -3556,7 +3571,12 @@
       "thumbnail_set": true,
       "sources": [
         "5wwIeF3KgbU"
-      ]
+      ],
+      "publish_at": "2026-12-23T09:30:00Z",
+      "published_at": "2026-12-14T05:42:25Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT8M14S"
     }
   }
 }
