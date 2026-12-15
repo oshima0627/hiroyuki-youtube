@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-16-pm",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-16-toushi",
+ "publish_at": "2026-12-16T03:00:00Z",
+ "title": "【ひろゆき】子供の習い事・体験学習は必要？お金を払うより親が一緒にいた方がいいと言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "子育て",
+  "習い事",
+  "体験学習",
+  "教育費",
+  "親子",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "2pnqE4CFFNU",
+  "video_title": "ロシア、NATOと戦争するってよ。渋生ビールを吞みながら",
+  "video_url": "https://www.youtube.com/watch?v=2pnqE4CFFNU",
+  "start": 6470,
+  "end": 6540,
+  "title": "習い事・体験より親が一緒にいる方がいい",
+  "note": "5歳の子を持つ親から仕事・貯金・習い事のどれを大事にするか聞かれ、体験学習や習い事は役に立たない可能性もあり、子供を思う親が一緒にいた方が成果は高いと説明した部分",
+  "hook": "その体験学習とやらが本当役に立たない可能性もある"
+ },
+ "short": {
+  "start": 22.65,
+  "end": 59.7,
+  "hook": "体験学習や習い事は役に立たない可能性もある",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "習い事にお金をかける派？親子の時間を増やす派？"
+ }
+}
