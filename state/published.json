@@ -469,7 +469,7 @@
       "publish_at": null,
       "published_at": "2026-09-06T22:00:09Z",
       "upload_status": "processed",
-      "view_count": 1686,
+      "view_count": 1687,
       "duration": "PT1M1S"
     },
     "2026-09-08-am": {
@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1716,
+      "view_count": 1718,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -2634,7 +2634,7 @@
       "publish_at": null,
       "published_at": "2026-11-17T22:00:15Z",
       "upload_status": "processed",
-      "view_count": 1137,
+      "view_count": 1139,
       "duration": "PT38S"
     },
     "2026-11-19-am": {
@@ -2804,7 +2804,7 @@
       "publish_at": null,
       "published_at": "2026-11-25T22:00:38Z",
       "upload_status": "processed",
-      "view_count": 1389,
+      "view_count": 1390,
       "duration": "PT42S"
     },
     "2026-11-26-pm": {
@@ -3059,7 +3059,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T09:00:19Z",
       "upload_status": "processed",
-      "view_count": 1086,
+      "view_count": 1087,
       "duration": "PT36S"
     },
     "2026-12-04-am": {
@@ -3248,7 +3248,7 @@
       "publish_at": null,
       "published_at": "2026-12-08T09:00:27Z",
       "upload_status": "processed",
-      "view_count": 1570,
+      "view_count": 1571,
       "duration": "PT38S"
     },
     "2026-12-09-konchu": {
@@ -3316,7 +3316,7 @@
       "publish_at": null,
       "published_at": "2026-12-14T09:30:36Z",
       "upload_status": "processed",
-      "view_count": 10,
+      "view_count": 14,
       "duration": "PT9M25S"
     },
     "2026-12-10-am": {
@@ -3357,7 +3357,7 @@
       "youtube_video_id": "MbmP3CWIgIM",
       "url": "https://www.youtube.com/watch?v=MbmP3CWIgIM",
       "title": "【ひろゆき】大学生の5万円は投資か自己投資か？利回り2%と年収アップを比べた答えと、向いていなかった時の考え方",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": true,
@@ -3366,8 +3366,8 @@
         "O0YEy2NB3os",
         "jmADUo9Vcho"
       ],
-      "publish_at": "2026-12-16T09:30:00Z",
-      "published_at": "2026-12-09T05:42:06Z",
+      "publish_at": null,
+      "published_at": "2026-12-16T09:30:21Z",
       "upload_status": "processed",
       "view_count": 0,
       "duration": "PT7M35S"
@@ -3420,7 +3420,7 @@
       "publish_at": null,
       "published_at": "2026-12-11T22:00:12Z",
       "upload_status": "processed",
-      "view_count": 1781,
+      "view_count": 1782,
       "duration": "PT37S"
     },
     "2026-12-12-pm": {
@@ -3471,7 +3471,7 @@
       "publish_at": null,
       "published_at": "2026-12-13T09:00:37Z",
       "upload_status": "processed",
-      "view_count": 1505,
+      "view_count": 1511,
       "duration": "PT41S"
     },
     "2026-12-14-am": {
@@ -3522,7 +3522,7 @@
       "publish_at": null,
       "published_at": "2026-12-14T22:00:19Z",
       "upload_status": "processed",
-      "view_count": 1522,
+      "view_count": 1523,
       "duration": "PT40S"
     },
     "2026-12-15-pm": {
@@ -3539,7 +3539,7 @@
       "publish_at": null,
       "published_at": "2026-12-15T03:00:13Z",
       "upload_status": "processed",
-      "view_count": 1475,
+      "view_count": 1550,
       "duration": "PT37S"
     },
     "2026-12-21-uranai": {
@@ -3592,7 +3592,7 @@
       "publish_at": null,
       "published_at": "2026-12-15T22:00:01Z",
       "upload_status": "processed",
-      "view_count": 1139,
+      "view_count": 1152,
       "duration": "PT39S"
     },
     "2026-12-16-pm": {
@@ -3609,7 +3609,7 @@
       "publish_at": null,
       "published_at": "2026-12-16T03:00:05Z",
       "upload_status": "processed",
-      "view_count": 459,
+      "view_count": 927,
       "duration": "PT38S"
     },
     "2026-12-28-gengo": {
@@ -3640,7 +3640,12 @@
       "thumbnail_set": false,
       "sources": [
         "jmADUo9Vcho"
-      ]
+      ],
+      "publish_at": "2026-12-16T22:00:00Z",
+      "published_at": "2026-12-16T05:23:21Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT41S"
     },
     "2026-12-17-pm": {
       "youtube_video_id": "2MFXOkqFLv0",
@@ -3652,7 +3657,12 @@
       "thumbnail_set": false,
       "sources": [
         "9hfmiItOm8w"
-      ]
+      ],
+      "publish_at": "2026-12-17T03:00:00Z",
+      "published_at": "2026-12-16T05:23:23Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT36S"
     }
   }
 }
