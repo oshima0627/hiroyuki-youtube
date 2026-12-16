@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-17-am",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-16-toushi",
+ "publish_at": "2026-12-16T22:00:00Z",
+ "title": "【ひろゆき】AI・ChatGPTの答えは正しい？「タツノオトシゴの絵文字」があると堂々と嘘をつく理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "AI",
+  "ChatGPT",
+  "生成AI",
+  "ハルシネーション",
+  "タツノオトシゴ",
+  "絵文字",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "jmADUo9Vcho",
+  "video_title": "蒔かぬ種は生えぬ PanameIPA S00",
+  "video_url": "https://www.youtube.com/watch?v=jmADUo9Vcho",
+  "start": 430,
+  "end": 500,
+  "title": "AIは多くの人が誤解していることをそのまま答える",
+  "note": "答えを知らないことをAIに聞くのはやめた方がいいという話で、タツノオトシゴの絵文字は実は存在しないのにChatGPTはあると断言する、ネット上の言葉を集めているので多くの人の誤解をそのまま出してくると説明した部分",
+  "hook": "タツノオトシゴの絵文字って見たことあるような気がみんなしてるんですけど実は存在しないんですよ"
+ },
+ "short": {
+  "start": 20.55,
+  "end": 60.85,
+  "hook": "タツノオトシゴの絵文字は実は存在しない",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "調べ物はAIに聞く？自分で検索する？"
+ }
+}
