@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1758,
+      "view_count": 1759,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -1830,7 +1830,7 @@
       "publish_at": null,
       "published_at": "2026-10-20T22:00:23Z",
       "upload_status": "processed",
-      "view_count": 1132,
+      "view_count": 1133,
       "duration": "PT1M11S"
     },
     "2026-10-22-am": {
@@ -2113,7 +2113,7 @@
       "publish_at": null,
       "published_at": "2026-10-28T22:00:31Z",
       "upload_status": "processed",
-      "view_count": 1351,
+      "view_count": 1352,
       "duration": "PT53S"
     },
     "2026-10-29-game": {
@@ -2583,7 +2583,7 @@
       "publish_at": null,
       "published_at": "2026-11-15T22:00:14Z",
       "upload_status": "processed",
-      "view_count": 1349,
+      "view_count": 1350,
       "duration": "PT38S"
     },
     "2026-11-17-am": {
@@ -2634,7 +2634,7 @@
       "publish_at": null,
       "published_at": "2026-11-17T22:00:15Z",
       "upload_status": "processed",
-      "view_count": 1140,
+      "view_count": 1141,
       "duration": "PT38S"
     },
     "2026-11-19-am": {
@@ -2991,7 +2991,7 @@
       "publish_at": null,
       "published_at": "2026-12-01T09:00:03Z",
       "upload_status": "processed",
-      "view_count": 974,
+      "view_count": 975,
       "duration": "PT41S"
     },
     "2026-12-02-am": {
@@ -3059,7 +3059,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T09:00:19Z",
       "upload_status": "processed",
-      "view_count": 1097,
+      "view_count": 1102,
       "duration": "PT36S"
     },
     "2026-12-04-am": {
@@ -3437,7 +3437,7 @@
       "publish_at": null,
       "published_at": "2026-12-12T09:00:25Z",
       "upload_status": "processed",
-      "view_count": 683,
+      "view_count": 687,
       "duration": "PT37S"
     },
     "2026-12-13-am": {
@@ -3592,7 +3592,7 @@
       "publish_at": null,
       "published_at": "2026-12-15T22:00:01Z",
       "upload_status": "processed",
-      "view_count": 1382,
+      "view_count": 1383,
       "duration": "PT39S"
     },
     "2026-12-16-pm": {
@@ -3644,7 +3644,7 @@
       "publish_at": null,
       "published_at": "2026-12-16T22:00:10Z",
       "upload_status": "processed",
-      "view_count": 1216,
+      "view_count": 1217,
       "duration": "PT41S"
     },
     "2026-12-17-pm": {
@@ -3661,7 +3661,7 @@
       "publish_at": null,
       "published_at": "2026-12-17T03:00:05Z",
       "upload_status": "processed",
-      "view_count": 1122,
+      "view_count": 1124,
       "duration": "PT36S"
     },
     "2026-12-18-am": {
@@ -3678,7 +3678,7 @@
       "publish_at": null,
       "published_at": "2026-12-17T22:00:09Z",
       "upload_status": "processed",
-      "view_count": 1384,
+      "view_count": 1402,
       "duration": "PT36S"
     },
     "2026-12-18-pm": {
@@ -3695,7 +3695,7 @@
       "publish_at": null,
       "published_at": "2026-12-18T03:00:33Z",
       "upload_status": "processed",
-      "view_count": 1307,
+      "view_count": 1323,
       "duration": "PT39S"
     },
     "2026-12-19-am": {
@@ -3712,7 +3712,7 @@
       "publish_at": null,
       "published_at": "2026-12-18T22:00:16Z",
       "upload_status": "processed",
-      "view_count": 1,
+      "view_count": 3,
       "duration": "PT37S"
     },
     "2026-12-19-pm": {
@@ -3762,9 +3762,9 @@
       ],
       "publish_at": "2026-12-19T22:00:00Z",
       "published_at": "2026-12-19T05:46:04Z",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "view_count": 0,
-      "duration": "P0D"
+      "duration": "PT40S"
     },
     "2026-12-20-pm": {
       "youtube_video_id": "GifmAtQbNlQ",
@@ -3779,9 +3779,9 @@
       ],
       "publish_at": "2026-12-20T03:00:00Z",
       "published_at": "2026-12-19T05:46:07Z",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "view_count": 0,
-      "duration": "P0D"
+      "duration": "PT39S"
     }
   }
 }
