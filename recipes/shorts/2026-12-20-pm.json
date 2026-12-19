@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-20-pm",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-16-toushi",
+ "publish_at": "2026-12-20T03:00:00Z",
+ "title": "【ひろゆき】周りと好みが違うのは損？大衆が見ないものを見るから「情報量の格差」で得する理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "趣味",
+  "好み",
+  "アニメ",
+  "ドラマ",
+  "考え方",
+  "雑学",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "EXUXJaPlKmE",
+  "video_title": "「コンパクトシティは幻想」自家製ワイン呑みながら",
+  "video_url": "https://www.youtube.com/watch?v=EXUXJaPlKmE",
+  "start": 6675,
+  "end": 6745,
+  "title": "周りと好みが違う方がだいぶ得する",
+  "note": "世間の評価と自分の好みが違う悩みに対し、大衆が好きなものは大衆に任せ、他の人が興味を持たないものを見ることで情報量の格差が生まれて得をすると説明した部分",
+  "hook": "僕周りと好みが違うのでだいぶ得したなと思ってます"
+ },
+ "short": {
+  "start": 13.6,
+  "end": 52.5,
+  "hook": "周りと好みが違うのでだいぶ得したと思ってる",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から",
+  "crop": [
+   660,
+   40,
+   650
+  ],
+  "cover": 0
+ },
+ "engagement": {
+  "question": "流行りの作品、みんなと見る派？好み優先派？"
+ }
+}
