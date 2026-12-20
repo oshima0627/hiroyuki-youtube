@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-21-pm",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-16-toushi",
+ "publish_at": "2026-12-21T03:00:00Z",
+ "title": "【ひろゆき】相続税の支払い期限10ヶ月で不動産を売ると損？広い土地ほど「大体買い叩かれる」理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "相続税",
+  "不動産",
+  "土地",
+  "売却",
+  "お金",
+  "税金",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "pUsi5NQQgrA",
+  "video_title": "約束の時間は守らないが約束は守る。Ega beerを飲みながら",
+  "video_url": "https://www.youtube.com/watch?v=pUsi5NQQgrA",
+  "start": 2625,
+  "end": 2695,
+  "title": "不動産を10ヶ月以内に売ると大体買い叩かれる",
+  "note": "相続税を10ヶ月以内に払うため不動産を売却せざるを得ない場合、広い土地ほど買える人が限られ調査事項も多いため買い叩かれやすいと説明した部分",
+  "hook": "不動産を10ヶ月以内に売るって大体買い叩かれるんですよ"
+ },
+ "short": {
+  "start": 7.9,
+  "end": 48.6,
+  "hook": "不動産を10ヶ月以内に売ると大体買い叩かれる",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "相続税10ヶ月期限、短いと思う？妥当だと思う？"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-21-am",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-16-toushi",
+ "publish_at": "2026-12-20T22:00:00Z",
+ "title": "【ひろゆき】恋人いない歴＝年齢が増えている原因は？リスク管理ができるほど「頭が良くなった」からと言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "恋愛",
+  "結婚",
+  "恋人",
+  "出会い",
+  "価値観",
+  "リスク管理",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "0YyAgmv5_Yc",
+  "video_title": "「政治家の不祥事で総理はどこまで責任を取るか？」",
+  "video_url": "https://www.youtube.com/watch?v=0YyAgmv5_Yc",
+  "start": 4460,
+  "end": 4525,
+  "title": "人類は年々IQが高くなってるんですよね",
+  "note": "恋人いない歴＝年齢の割合が増えている原因について、人類のIQが上がり告白して失敗するリスクを避けるほど頭が良くなったからだと説明した部分",
+  "hook": "人類って年々IQ高くなってるんですよね"
+ },
+ "short": {
+  "start": 18.8,
+  "end": 57.9,
+  "hook": "人類は年々IQが高くなってるんですよね",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "恋愛はリスクを考えて慎重になる派？まず動く派？"
+ }
+}
