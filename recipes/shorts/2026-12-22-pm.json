@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-22-pm",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-16-toushi",
+ "publish_at": "2026-12-22T03:00:00Z",
+ "title": "【ひろゆき】賃貸の退去費用でカビの修繕費は払うべき？生活で起きるカビは「金払う必要ない」と言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "退去費用",
+  "原状回復",
+  "カビ",
+  "賃貸",
+  "不動産",
+  "お金",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "EXUXJaPlKmE",
+  "video_title": "「コンパクトシティは幻想」自家製ワイン呑みながら",
+  "video_url": "https://www.youtube.com/watch?v=EXUXJaPlKmE",
+  "start": 4840,
+  "end": 4885,
+  "title": "引っ越しの場合は生活によって起こり得ること",
+  "note": "賃貸の退去時にカビ取りや壁紙の張り替えを請求された相談に、生活によって起こるカビや汚れは費用を払わなくていいと説明した部分",
+  "hook": "引っ越しの場合って基本的に生活によって起こり得ること"
+ },
+ "short": {
+  "start": 11.05,
+  "end": 36.9,
+  "hook": "引っ越しのカビは生活で起こり得ること",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "退去時のカビ、借主が払うべき？払わなくていい？"
+ }
+}

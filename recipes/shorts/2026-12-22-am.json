@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-22-am",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-16-toushi",
+ "publish_at": "2026-12-21T22:00:00Z",
+ "title": "【ひろゆき】結婚相手との会話がつまらないのは自分のせい？「相手は自分を楽しませるもの」だと理想の相手は見つからないと言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "結婚",
+  "恋愛",
+  "結婚相手",
+  "会話",
+  "価値観",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "g2N-OcbplbA",
+  "video_title": "「AI賢いのに思考経路わからんの不思議」自作ワインを飲みながら",
+  "video_url": "https://www.youtube.com/watch?v=g2N-OcbplbA",
+  "start": 7025,
+  "end": 7070,
+  "title": "それはあなたに問題があります",
+  "note": "結婚相手との会話が楽しくない・無言が気まずいのは、相手を自分を楽しませるものと考えるからで、自分が相手を楽しませる側に回った方がいいと答えた部分",
+  "hook": "それはあなたに問題があります"
+ },
+ "short": {
+  "start": 13.05,
+  "end": 35.35,
+  "hook": "会話がつまらないのは「あなたに問題があります」",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "会話が楽しい相手がいい？無言でも平気な相手がいい？"
+ }
+}
