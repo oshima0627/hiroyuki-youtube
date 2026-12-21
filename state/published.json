@@ -707,7 +707,7 @@
       "publish_at": null,
       "published_at": "2026-09-20T22:00:35Z",
       "upload_status": "processed",
-      "view_count": 1538,
+      "view_count": 1539,
       "duration": "PT55S"
     },
     "2026-09-22-am": {
@@ -1775,7 +1775,7 @@
       "publish_at": null,
       "published_at": "2026-10-19T22:00:00Z",
       "upload_status": "processed",
-      "view_count": 1321,
+      "view_count": 1322,
       "duration": "PT1M7S"
     },
     "2026-10-20-uchu": {
@@ -2058,7 +2058,7 @@
       "publish_at": null,
       "published_at": "2026-10-26T22:00:29Z",
       "upload_status": "processed",
-      "view_count": 1384,
+      "view_count": 1385,
       "duration": "PT41S"
     },
     "2026-10-28-kagaku": {
@@ -2787,7 +2787,7 @@
       "publish_at": null,
       "published_at": "2026-11-25T09:00:32Z",
       "upload_status": "processed",
-      "view_count": 1404,
+      "view_count": 1406,
       "duration": "PT36S"
     },
     "2026-11-26-am": {
@@ -3161,7 +3161,7 @@
       "publish_at": null,
       "published_at": "2026-12-06T09:00:39Z",
       "upload_status": "processed",
-      "view_count": 1653,
+      "view_count": 1654,
       "duration": "PT40S"
     },
     "2026-12-07-evidence": {
@@ -3403,7 +3403,7 @@
       "publish_at": null,
       "published_at": "2026-12-11T09:00:22Z",
       "upload_status": "processed",
-      "view_count": 1608,
+      "view_count": 1610,
       "duration": "PT37S"
     },
     "2026-12-12-am": {
@@ -3546,7 +3546,7 @@
       "youtube_video_id": "YcAIRg5qe-0",
       "url": "https://www.youtube.com/watch?v=YcAIRg5qe-0",
       "title": "【ひろゆき】占い・誕生日の性格診断は当たる？当たって感じる理由と、占いは完全に嘘なのか、信じていいのか",
-      "privacy_status": "private",
+      "privacy_status": "public",
       "channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
       "channel_title": "ひろゆき解説ch【切り抜き】",
       "thumbnail_set": true,
@@ -3555,8 +3555,8 @@
         "5xJ3ZzEnyI8",
         "g2N-OcbplbA"
       ],
-      "publish_at": "2026-12-21T09:30:00Z",
-      "published_at": "2026-12-14T05:30:24Z",
+      "publish_at": null,
+      "published_at": "2026-12-21T09:30:13Z",
       "upload_status": "processed",
       "view_count": 0,
       "duration": "PT5M57S"
@@ -3592,7 +3592,7 @@
       "publish_at": null,
       "published_at": "2026-12-15T22:00:01Z",
       "upload_status": "processed",
-      "view_count": 1392,
+      "view_count": 1393,
       "duration": "PT39S"
     },
     "2026-12-16-pm": {
@@ -3678,7 +3678,7 @@
       "publish_at": null,
       "published_at": "2026-12-17T22:00:09Z",
       "upload_status": "processed",
-      "view_count": 1451,
+      "view_count": 1454,
       "duration": "PT36S"
     },
     "2026-12-18-pm": {
@@ -3695,7 +3695,7 @@
       "publish_at": null,
       "published_at": "2026-12-18T03:00:33Z",
       "upload_status": "processed",
-      "view_count": 1402,
+      "view_count": 1404,
       "duration": "PT39S"
     },
     "2026-12-19-am": {
@@ -3729,7 +3729,7 @@
       "publish_at": null,
       "published_at": "2026-12-19T03:00:02Z",
       "upload_status": "processed",
-      "view_count": 13,
+      "view_count": 14,
       "duration": "PT41S"
     },
     "2026-12-30-compactcity": {
@@ -3797,7 +3797,7 @@
       "publish_at": null,
       "published_at": "2026-12-20T22:00:37Z",
       "upload_status": "processed",
-      "view_count": 1,
+      "view_count": 3,
       "duration": "PT40S"
     },
     "2026-12-21-pm": {
@@ -3814,7 +3814,7 @@
       "publish_at": null,
       "published_at": "2026-12-21T03:00:04Z",
       "upload_status": "processed",
-      "view_count": 0,
+      "view_count": 2,
       "duration": "PT41S"
     },
     "2026-12-22-am": {
@@ -3827,7 +3827,12 @@
       "thumbnail_set": false,
       "sources": [
         "g2N-OcbplbA"
-      ]
+      ],
+      "publish_at": "2026-12-21T22:00:00Z",
+      "published_at": "2026-12-21T05:58:41Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT23S"
     },
     "2026-12-22-pm": {
       "youtube_video_id": "2RMSa_2OlGk",
@@ -3839,7 +3844,12 @@
       "thumbnail_set": false,
       "sources": [
         "EXUXJaPlKmE"
-      ]
+      ],
+      "publish_at": "2026-12-22T03:00:00Z",
+      "published_at": "2026-12-21T05:58:44Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT26S"
     }
   }
 }
