@@ -107,9 +107,9 @@ def validate_engagement(recipe: dict) -> None:
 
 
 SHORT_MAX_SEC = 180.0
-# tora-kirinuki の実測（2026-08-13）。伸びている競合は22〜73秒で、
-# 103秒・132秒のものは0〜2再生だった
-SHORT_RECOMMENDED_SEC = 75.0
+# 施策H（2026-12-21〜）: ショートの目標尺 22〜30秒（最大32秒まで許容、超えたら警告）。
+# 従来は 75.0（tora-kirinuki 実測 22〜73秒）
+SHORT_RECOMMENDED_SEC = 32.0
 
 
 def validate_short(recipe: dict) -> list[str]:
@@ -129,7 +129,7 @@ def validate_short(recipe: dict) -> list[str]:
     warnings = []
     if end - start > SHORT_RECOMMENDED_SEC:
         warnings.append(
-            f"short が {end - start:.0f}秒。伸びている競合は22〜73秒")
+            f"short が {end - start:.0f}秒。施策H の目標は22〜30秒（最大32秒）")
     return warnings
 
 
