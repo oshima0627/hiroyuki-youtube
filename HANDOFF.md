@@ -1,5 +1,5 @@
 # HANDOFF
-最終更新: 2026-12-21 15:10 JST（12/21 日次・14:22 停止分の再開）
+最終更新: 2026-12-22 14:35 JST（12/22 日次）
 
 ## ▶ 最初に実行するコマンド（Linux ボックス）
 
@@ -25,7 +25,18 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 4. 長尺: `build_episode.py`（`"opening": "cold"`）→ `thumbnail.py`（thumb.at は連結後の秒。note 画面に当たらないよう parts.txt の part_* 区間を選ぶ）→ `upload_youtube.py work/<id> --schedule <UTC>` → `set_thumbnails.py --only <published.jsonのキー> --force`
 5. ショートのフルで見る変更: `PYTHONPATH=. python3 work/_update_short_full.py <ショートID> <長尺ID>`
 
-## 今回やったこと（2026-12-21 日次・再開分）— 完了
+## 今回やったこと（2026-12-22 日次）— 完了
+
+- status 確認: 12/22 am DDu75K9EnnU・12/22 pm 2RMSa_2OlGk・長尺 YcAIRg5qe-0（12/21 18:30）は公開済み。12/23 の am/pm は未予約 → 2枠とも新規作成
+- 昇格判定（公開48h以上で1,700回超・未昇格）: なし（1,700回超はすべて昇格済み。未昇格の最大は 2026-12-06-pm の 1,654回）→ 長尺なし
+- **施策H 2日目（尺 22〜30秒、最大32秒）**
+- **12/23 am（施策D・施策C① 子育て/教育観 12/21週3本目＝上限）** recipes/shorts/2026-12-23-am.json → **qztrT-7ns8Q**「【ひろゆき】子供からゲームを取り上げれば勉強する？「別のことをするだけ」で効果がないと言う理由【切り抜き】」24.1秒（API PT25S）、private→2026-12-22T22:00:00Z（12/23 07:00 JST）。g2N-OcbplbA クリップ 4685〜4735、レシピ short.start=14.05 / end=38.15（元動画 約4699.2秒〜）。冒頭「ゲームを取り上げたら別のことをするだけです」
+- **12/23 pm（施策D/G 12:00・どちらでもない枠）** recipes/shorts/2026-12-23-pm.json → **WQN4B_RApD0**「【ひろゆき】勉強と漫画・創作はどっちが厳しい？「勉強の世界には二番煎じがない」と言う理由【切り抜き】」28.9秒（API PT29S）、private→2026-12-23T03:00:00Z（12/23 12:00 JST）。2zED6c6zgx4 クリップ 3510〜3558、レシピ short.start=10.65 / end=39.50（元動画 約3520.8秒〜）。冒頭「勉強の世界って二番煎じとかなくて」
+- 2本とも概要欄1行目は二択＋「あなたの反論をコメントで👇」、フルで見る→YcAIRg5qe-0（parent 2026-12-21-uranai）。コンタクトシートで顔位置・最後の問いかけ＋SERIES_LINE、出力音声の faster-whisper medium で冒頭・末尾を確認済み（work/tmp1222/）
+- クリップ取得メモ: PATH に /home/box/.deno/bin を通した /workspace/tora-kirinuki/.venv/bin/yt-dlp --js-runtimes deno --remote-components ejs:github --extractor-args "youtube:player_client=web_embedded" で 1080p 取得成功
+- 台帳: 実験B 2行、施策C 1行（C① qztrT-7ns8Q）、施策D 1行（12:00 WQN4B_RApD0）
+
+## 前回（2026-12-21 日次・再開分）
 
 - 14:13 の日次が 14:22 に使用量上限で停止。再開時に git pull（87758be 週次まで）・status・API（uploads 全件と search）を確認し、12/22 の am/pm・長尺のアップロードや予約、work/ の作業途中ファイルは無し → 2枠とも新規作成
 - 昇格判定（公開48h以上で1,700回超・未昇格）: なし（1,700回超はすべて昇格済み。未昇格の最大は rrAV3aHjRgk・W3Dv_a5ge30 の 1,653回）→ 長尺なし
@@ -59,8 +70,8 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 
 ## 次にやること
 
-1. **夕方ルーチン 12/21（今日）**: 7lHSiHihzmc（am）・6JWfp2Pzj3c（pm）＋長尺 YcAIRg5qe-0（18:30公開、終了画面・固定コメント等）
-2. 12/22（火）日次: 12/23 の am（07:00）と pm（12:00、publishAt 2026-12-22T22:00:00Z / 2026-12-23T03:00:00Z）。施策H の尺 22〜30秒（最大32秒）。12/21週は現在 C① 2本・お金枠 2本（目標は各2〜3本）。フルで見るは 12/21 18:30 以降に公開された YcAIRg5qe-0 へ（12/23 18:30 に HXrNsZvFFXY 公開）
+1. **夕方ルーチン 12/22（今日）**: DDu75K9EnnU（am）・2RMSa_2OlGk（pm）の関連動画・問いかけコメント投稿/固定等（※12/21 夕方に Studio セッション切れ記録あり、要確認）
+2. 12/23（水）日次: 12/24 の am（07:00）と pm（12:00、publishAt 2026-12-23T22:00:00Z / 2026-12-24T03:00:00Z）。施策H の尺 22〜30秒（最大32秒）。12/21週は現在 C① 3本（上限到達）・お金枠 2本（残り0〜1本）。フルで見るは 12/23 18:30 前なら YcAIRg5qe-0、18:30 以降なら HXrNsZvFFXY へ
 3. 長尺の予定: HXrNsZvFFXY 12/23、PuRFKQjK4vQ 12/28、sfYP9_gL5Fk 12/30（12/21週・12/28週とも2本上限到達）。次の新しい昇格が出たら **2027-01-04(月) 18:30 JST**
 4. 要確認: 12/19 07:00 -lyWtPW3Cko 以降のショートがフィードに配信されていない件（12/21 週次で記録）。削除・再アップはしない
 5. 不要な private 動画 QN24TFpO6jk の削除はユーザー確認後

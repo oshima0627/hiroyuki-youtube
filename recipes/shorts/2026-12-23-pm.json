@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-23-pm",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-21-uranai",
+ "publish_at": "2026-12-23T03:00:00Z",
+ "title": "【ひろゆき】勉強と漫画・創作はどっちが厳しい？「勉強の世界には二番煎じがない」と言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "勉強",
+  "漫画",
+  "クリエイティブ",
+  "努力",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "2zED6c6zgx4",
+  "video_title": "「なぜ遅刻をするのに開始時間を設定してしまうのか？」Domaine De La Valliere Cidre",
+  "video_url": "https://www.youtube.com/watch?v=2zED6c6zgx4",
+  "start": 3510,
+  "end": 3558,
+  "title": "勉強の世界って二番煎じとかなくて",
+  "note": "勉強は同じやり方を辿れば間違いなくうまくいくが、漫画などの創作の世界は先に似た作品が出ると二番煎じ扱いされてゼロまで下がるシビアな世界だと比較した部分",
+  "hook": "勉強の世界って二番煎じとかなくて"
+ },
+ "short": {
+  "start": 10.65,
+  "end": 39.5,
+  "hook": "勉強の世界って二番煎じとかなくて",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "勉強と創作、厳しいのは勉強？それとも創作？"
+ }
+}
