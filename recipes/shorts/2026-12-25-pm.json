@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-25-pm",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-23-jishin",
+ "publish_at": "2026-12-25T03:00:00Z",
+ "title": "【ひろゆき】二次関数がわからない時はどうする？無理にやらせるより置いておく方がうまくいくと言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "二次関数",
+  "数学",
+  "勉強法",
+  "高校生",
+  "受験",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "5xJ3ZzEnyI8",
+  "video_title": "「暇は人生最高のスパイス」La Raoul",
+  "video_url": "https://www.youtube.com/watch?v=5xJ3ZzEnyI8",
+  "start": 7210,
+  "end": 7260,
+  "title": "2年、3年だったら突然分かる場合がある",
+  "note": "高校1年の息子が数学の二次関数でつまずいているという相談。抽象的な概念は分かる時に突然分かるので、分からない時期に無理にやらせず、置いておいて他のことをする方がうまくいくと説明した部分",
+  "hook": "2年、3年だったら突然分かる場合がある"
+ },
+ "short": {
+  "start": 10.65,
+  "end": 32.65,
+  "hook": "2年、3年だったら突然分かる場合がある",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から",
+  "crop": [
+   470,
+   5,
+   790
+  ],
+  "cover": 0
+ },
+ "engagement": {
+  "question": "わからない単元、粘って解く？後回しにする？"
+ }
+}

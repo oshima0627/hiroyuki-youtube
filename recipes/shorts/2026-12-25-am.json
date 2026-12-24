@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-25-am",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-23-jishin",
+ "publish_at": "2026-12-24T22:00:00Z",
+ "title": "【ひろゆき】優しそうな人は本当に優しい？「優しいと優しそうは違う」、優しそうは演技力だと言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "優しい人",
+  "人間関係",
+  "見分け方",
+  "性格",
+  "人の見抜き方",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "0YyAgmv5_Yc",
+  "video_title": "「政治家の不祥事で総理はどこまで責任を取るか？」",
+  "video_url": "https://www.youtube.com/watch?v=0YyAgmv5_Yc",
+  "start": 7490,
+  "end": 7540,
+  "title": "優しいと優しそうは違います",
+  "note": "視聴者から「優しそう、声もいい」と言われての返答。優しそうに見えるのは演技力で、優しいこととは別。優しそうにしていると人は結構引っかかると説明した部分",
+  "hook": "優しいと優しそうは違います"
+ },
+ "short": {
+  "start": 12.95,
+  "end": 37.0,
+  "hook": "優しいと優しそうは違います",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から"
+ },
+ "engagement": {
+  "question": "優しそうな人、信じる？疑う？"
+ }
+}
