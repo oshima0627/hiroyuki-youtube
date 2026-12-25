@@ -1,5 +1,5 @@
 # HANDOFF
-最終更新: 2026-12-24 日次
+最終更新: 2026-12-25 日次
 
 ## ▶ 最初に実行するコマンド（Linux ボックス）
 
@@ -25,7 +25,16 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 4. 長尺: `build_episode.py`（`"opening": "cold"`）→ `thumbnail.py`（thumb.at は連結後の秒。note 画面に当たらないよう parts.txt の part_* 区間を選ぶ）→ `upload_youtube.py work/<id> --schedule <UTC>` → `set_thumbnails.py --only <published.jsonのキー> --force`
 5. ショートのフルで見る変更: `PYTHONPATH=. python3 work/_update_short_full.py <ショートID> <長尺ID>`
 
-## 今回やったこと（2026-12-24 日次）— 完了
+## 今回やったこと（2026-12-25 日次）— 完了
+
+- 昇格判定（公開48h以上で1,700回超・未昇格）: 台帳のある期間では新しい候補なし → 新規長尺なし
+- **12/26 am（どちらでもない枠）** recipes/shorts/2026-12-26-am.json → **Gr_QlAYFvx8**「テレビのワイプはいらない？」26.2秒、private→2026-12-25T22:00:00Z。short.crop=[680,0,802]
+- **12/26 pm（どちらでもない枠）** recipes/shorts/2026-12-26-pm.json → **xoa6KRc130U**「AI時代は人間力が大事？」24.4秒、private→2026-12-26T03:00:00Z。short.crop=[715,0,706]
+- どちらも自動の切り出しだと横を向いた時に顔が左端にかかるため crop を手動指定。2本ともフルで見る→HXrNsZvFFXY（parent 2026-12-23-jishin）
+- ビルド結果の場所は work/shorts/<id>/video.mp4。確認画像と音声は work/tmp1225/
+- フィード未配信: 12/19 07:00 -lyWtPW3Cko 以降に公開されたショート14本が 12/25 14:30 前後の API で 0〜38回のまま（継続中）
+
+## 前回（2026-12-24 日次）
 
 - 昇格判定（公開48h以上で1,700回超・未昇格）: 台帳のある期間では新しい候補なし → 新規長尺なし
 - **12/25 am（どちらでもない枠）** recipes/shorts/2026-12-25-am.json → **3eRnDforIWw**「優しそうな人は本当に優しい？」24.1秒、private→2026-12-24T22:00:00Z
@@ -89,8 +98,8 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 
 ## 次にやること
 
-1. **夕方ルーチン 12/24（今日）**: 5NYHVNIfr04（am）・XJLBZRhH5rw（pm）の関連動画（→HXrNsZvFFXY）・コメント固定。長尺なしの日
-2. 12/25（金）日次: 12/26 の am（2026-12-25T22:00:00Z）と pm（2026-12-26T03:00:00Z）。施策H の尺 22〜30秒（最大32秒）。12/21週は C① 3本・お金/仕事枠 3本でどちらも上限到達 → 12/26・12/27 公開分もどちらでもない枠。フルで見るは HXrNsZvFFXY へ
+1. **夕方ルーチン 12/25（今日）**: 3eRnDforIWw（am）・SnfWLRIo-O4（pm）の関連動画（→HXrNsZvFFXY）・コメント固定。長尺なしの日
+2. 12/26（土）日次: 12/27 の am（2026-12-26T22:00:00Z）と pm（2026-12-27T03:00:00Z）。施策H の尺 22〜30秒（最大32秒）。12/21週は C① 3本・お金/仕事枠 3本で上限到達 → 12/27 公開分もどちらでもない枠。フルで見るは HXrNsZvFFXY へ。12/28 公開分から新しい週
 3. 長尺の予定: HXrNsZvFFXY 12/23、PuRFKQjK4vQ 12/28、sfYP9_gL5Fk 12/30（12/21週・12/28週とも2本上限到達）。次の新しい昇格が出たら **2027-01-04(月) 18:30 JST**
 4. 要確認: 12/19 07:00 -lyWtPW3Cko 以降のショートがフィードに配信されていない件（12/21 週次で記録）。削除・再アップはしない
 5. 不要な private 動画 QN24TFpO6jk の削除はユーザー確認後

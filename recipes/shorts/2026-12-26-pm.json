@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-26-pm",
+ "category_id": "22",
+ "privacy_status": "private",
+ "expected_channel_id": "UCqK3KYqEeeJiAWr4nSryJYQ",
+ "parent": "2026-12-23-jishin",
+ "publish_at": "2026-12-26T03:00:00Z",
+ "title": "【ひろゆき】AI時代は人間力が大事？「イケメンと美人が得する」を言い換えただけと言う理由【切り抜き】",
+ "tags": [
+  "ひろゆき",
+  "切り抜き",
+  "解説",
+  "AI時代",
+  "人間力",
+  "イケメン",
+  "美人",
+  "EQ",
+  "Shorts"
+ ],
+ "clip": {
+  "video_id": "M7KWrHANxHs",
+  "video_title": "パリは燃えていたよ。AUBRAC",
+  "video_url": "https://www.youtube.com/watch?v=M7KWrHANxHs",
+  "start": 3073,
+  "end": 3118,
+  "title": "イケメンと美人が得するって言ってるだけ",
+  "note": "AI時代には人間力がより大事になるという見解への返答。人間力は言い方を変えているだけで、イケメンと美人は得という話だと説明した部分",
+  "hook": "イケメンと美人が得するって言ってるだけ"
+ },
+ "short": {
+  "start": 15.38,
+  "end": 39.75,
+  "hook": "イケメンと美人が得するって言ってるだけ",
+  "hook_px": 52,
+  "footer": "長尺の解説動画は概要欄から",
+  "crop": [
+   715,
+   0,
+   706
+  ]
+ },
+ "engagement": {
+  "question": "AI時代に得するのは、人間力？見た目？"
+ }
+}
