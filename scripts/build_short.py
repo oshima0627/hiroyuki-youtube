@@ -528,7 +528,13 @@ def build(recipe_path: Path, dry_run: bool = False, pad: float = 2.0) -> Path:
     from scripts.captions import build_captions
     from scripts.fetch_source import source_dir
     caps = []
-    if os.environ.get("HIROYUKI_NO_CAPTIONS") != "1":
+    manual = (recipe.get("short") or {}).get("captions")
+    if manual:
+        # 自動字幕は窓の先頭の文字が落ちたり誤変換が混ざることがある。
+        # レシピの short.captions（[[開始, 終了, 文], ...]、秒は short.start 基準）を優先する
+        caps = [(float(a), min(float(b), dur), str(x)) for a, b, x in manual if float(a) < dur]
+        print(f"  字幕 {len(caps)}枚（レシピ指定）")
+    elif os.environ.get("HIROYUKI_NO_CAPTIONS") != "1":
         try:
             caps = build_captions(src, offset + s, dur, out,
                                   source_dir(clip["video_id"]) / "subs.json",
