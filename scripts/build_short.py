@@ -40,9 +40,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from PIL import Image, ImageDraw  # noqa: E402
+from scripts.glass import blur_mask  # noqa: E402
 
 from scripts.build_episode import resolve_source  # noqa: E402
 from scripts.draw import GOLD, INK, RED, WHITE, fit_font, pick_font, wrap  # noqa: E402
+from scripts.glass import ACCENT, SOFT, draw_tracked, glass_panel, serif  # noqa: E402
 from scripts.engagement import CTA  # noqa: E402
 from scripts.engagement import short_question  # noqa: E402
 from scripts.telop import layout_question  # noqa: E402
@@ -53,7 +55,8 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[1]
-WORK = ROOT / "work"
+import os
+WORK = Path(os.environ.get("HIROYUKI_WORK", ROOT / "work"))
 
 W, H, FPS = 1080, 1920, 30
 VIDEO_H = 1080           # 中央に置く映像の高さ（正方形に切る）
@@ -73,82 +76,191 @@ def probe_duration(path: Path) -> float:
     return float(out.stdout.strip())
 
 
-def render_frame(hook: str, footer: str, cover: int = 0) -> Image.Image:
-    """上にフック、下に補足を置いた透過PNG。映像の上下に重なる。
+# ── 案B（シネマティック・グラスモーフィズム型）2026-12-26 ─────────────────
+# 上下の黒帯をやめ、映像を画面いっぱいに使う。上は元の切り出しのまま鮮明に置き、
+# 下は同じ映像をぼかして暗く敷く。文字は半透明のガラスカードに載せる。
+#
+# YouTube Shorts の UI セーフゾーン（参照モックの点線: 356x632 の画面で
+# 左14・右66・上50・下110）を 1080x1920 に直した値。文字はすべてこの内側に置く。
+SAFE_L, SAFE_R, SAFE_T, SAFE_B = 48, 876, 156, 1584
+CARD_L, CARD_R = 56, 868
+PROGRESS_Y = 160
+HOOK_Y = 186
+CAP_BOTTOM = 1330          # 同期字幕カードの下端
+FOOT_TOP = 1356            # 長尺誘導・問いかけカードの上端
+RADIUS = 36
+FG_MAX_Y = 420          # 鮮明部を下げる上限
 
-    `cover` は映像の下端をさらに何px黒帯で潰すか。スパチャのカードは尺の中で
-    上端が動くので（実測で1本の窓の中を 650〜794px）、クロップの幾何だけでは
-    毎フレーム外し切れない。**残った侵入ぶんをここで確実に潰す。**
+
+def _hook_lines(d: ImageDraw.ImageDraw, hook: str, max_w: int):
+    # 1行に収まればそのまま。収まらなければ2行まで許し、それでも無理なら縮める
+    for size in range(72, 43, -2):
+        f = pick_font(size)
+        if d.textbbox((0, 0), hook, font=f)[2] <= max_w:
+            return f, [hook]
+    for size in range(64, 39, -2):
+        f = pick_font(size)
+        lines = wrap(d, hook, f, max_w)
+        if len(lines) <= 2:
+            return f, lines
+    f = pick_font(40)
+    return f, wrap(d, hook, f, max_w)[:2]
+
+
+def render_frame(hook: str, footer: str, cover: int = 0) -> tuple[Image.Image, list]:
+    """常時出す重ね画（進捗バーの下地・フックのガラスカード・下の誘導カード）。
+
+    戻り値は (透過PNG, ぼかすカードの一覧)。cover は互換のため受け取るだけで使わない
+    （カードの写り込みは切り出しの下端で外す）。
     """
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    bottom = VIDEO_Y + VIDEO_H - cover
+    cards = []
 
-    d.rectangle([0, 0, W, VIDEO_Y], fill=(*INK, 255))
-    d.rectangle([0, bottom, W, H], fill=(*INK, 255))
-    d.rectangle([0, VIDEO_Y - 6, W, VIDEO_Y], fill=(*RED, 255))
-    d.rectangle([0, bottom, W, bottom + 6], fill=(*RED, 255))
+    # 進捗バーの下地（3分割の極細バー）。進み具合は ffmpeg の drawbox で描く
+    for i in range(3):
+        x0, x1 = _seg_bounds(i)
+        d.rounded_rectangle([x0, PROGRESS_Y, x1, PROGRESS_Y + 6], radius=3,
+                            fill=(255, 255, 255, 90))
 
-    f_label = pick_font(34)
-    d.text((PAD, 44), "ひろゆき切り抜き＋解説", font=f_label, fill=(*RED, 255))
-
-    # フックは冒頭2秒で読ませる。1行に収まらないなら折る
-    # **フックは1行に収める。** 76pxのまま折ったら「ません」だけが2行目に
-    # 残った（2026-08-14）。冒頭2秒で読ませる文字が割れては意味がない
-    fh = fit_font(d, hook, W - PAD * 2, 76)
-    lines = wrap(d, hook, fh, W - PAD * 2)[:2]
-    y = VIDEO_Y - 40 - len(lines) * int(fh.size * 1.3)
+    # フックのガラスカード
+    inner_w = CARD_R - CARD_L - 44 * 2
+    fh, lines = _hook_lines(d, hook, inner_w)
+    lh = int(fh.size * 1.32)
+    label_h = 44
+    card_h = 30 + label_h + len(lines) * lh + 26
+    box = (CARD_L, HOOK_Y, CARD_R, HOOK_Y + card_h)
+    glass_panel(img, box, RADIUS)
+    cards.append((box, RADIUS))
+    d = ImageDraw.Draw(img)
+    # ラベル: 赤の点＋チャンネル表記
+    ly = HOOK_Y + 30
+    d.ellipse([CARD_L + 44, ly + 10, CARD_L + 44 + 16, ly + 26], fill=(*ACCENT, 255))
+    fl = pick_font(30)
+    draw_tracked(d, (CARD_L + 74, ly), "ひろゆき切り抜き＋解説", fl, (*SOFT, 235), 0.10)
+    y = ly + label_h
     for ln in lines:
-        d.text((PAD + 3, y + 3), ln, font=fh, fill=(0, 0, 0, 255))
-        d.text((PAD, y), ln, font=fh, fill=(*WHITE, 255))
-        y += int(fh.size * 1.3)
+        d.text((CARD_L + 44, y), ln, font=fh, fill=(*WHITE, 255))
+        y += lh
 
+    # 下の誘導カード（長尺の解説動画は概要欄から）
     if footer:
-        ff = pick_font(44)
-        fl = wrap(d, footer, ff, W - PAD * 2)[:2]
-        y = bottom + 60
-        for ln in fl:
-            d.text((PAD, y), ln, font=ff, fill=(*GOLD, 255))
-            y += 58
+        ff = pick_font(42)
+        fb = (CARD_L, FOOT_TOP, CARD_R, FOOT_TOP + 104)
+        glass_panel(img, fb, 30)
+        cards.append((fb, 30))
+        d = ImageDraw.Draw(img)
+        tw = d.textbbox((0, 0), footer, font=ff)[2]
+        tx = (CARD_L + CARD_R) // 2 - tw // 2 + 16
+        d.text((tx, FOOT_TOP + 26), footer, font=ff, fill=(*WHITE, 255))
+        # 赤の小さな三角（再生の印）
+        cx = tx - 40
+        cy = FOOT_TOP + 52
+        d.polygon([(cx - 12, cy - 16), (cx - 12, cy + 16), (cx + 14, cy)], fill=(*ACCENT, 255))
 
-    fn = pick_font(28)
-    d.text((PAD, H - 90), "本人のチャンネルではありません", font=fn, fill=(150, 158, 168, 255))
-    return img
+    fn = pick_font(26)
+    note = "本人のチャンネルではありません"
+    nw = d.textbbox((0, 0), note, font=fn)[2]
+    d.text(((CARD_L + CARD_R) // 2 - nw // 2, SAFE_B - 44), note, font=fn, fill=(214, 220, 230, 210))
+    return img, cards
+
+
+def _seg_bounds(i: int) -> tuple[int, int]:
+    gap = 10
+    total = CARD_R - CARD_L
+    w = (total - gap * 2) / 3
+    x0 = CARD_L + i * (w + gap)
+    return int(x0), int(x0 + w)
 
 
 END_SEC = 3.5            # 最後の一言テロップを出す秒数
 SERIES_LINE = "ひろゆきの一問一答を毎日投稿しています"  # 施策F（12/7〜）。空文字で無効
 
 
-def render_end_line(question: str, cover: int = 0, end_cover: int = 0) -> Image.Image:
-    """最後の数秒だけ下の補足欄を問いかけに差し替える透過PNG。
+def render_end_line(question: str, cover: int = 0, end_cover: int = 0) -> tuple[Image.Image, list]:
+    """最後の数秒だけ、下の誘導カードを問いかけのガラスカードに差し替える透過PNG。
 
-    映像の上には重ねない（下の黒帯の中だけ）。切り抜きの中身は変えない。
-    `end_cover`（short.end_cover）は最後の数秒だけ黒帯を広げる量。終盤に次の
-    スパチャのカードが下から出てくる回で、そこだけ潰す（2026-11-18 追加）。
+    問いかけは案Bの方針どおりセリフ体で静かに出す。
     """
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    bottom = VIDEO_Y + VIDEO_H - max(cover, end_cover)
-    d.rectangle([0, bottom + 6, W, H - 110], fill=(*INK, 255))
-    if end_cover > cover:
-        d.rectangle([0, bottom, W, bottom + 6], fill=(*RED, 255))
+    inner_w = CARD_R - CARD_L - 44 * 2
     # **全文を出す。** 2行で切ったら「イエス？ノー？」の「ノー？」が落ちた（2026-10-15）
-    fq, lines = layout_question(d, question, W - PAD * 2, 52, 3, 36)
-    y = bottom + 30
+    fq, lines = layout_question(d, question, inner_w, 56, 3, 36)
+    # layout_question はゴシックで幅を測る。セリフ体は幅が少し違うので測り直す
+    fq = serif(fq.size)
+    while fq.size > 32 and any(d.textbbox((0, 0), ln, font=fq)[2] > inner_w for ln in lines):
+        fq = serif(fq.size - 2)
+    lh = int(fq.size * 1.3)
+    fc = pick_font(38)
+    fs = pick_font(32)
+    extra = 12 + 48 + ((10 + 42) if SERIES_LINE else 0)
+    card_h = 30 + len(lines) * lh + extra + 26
+    top = min(FOOT_TOP, CAP_BOTTOM + 26)
+    box = (CARD_L, top, CARD_R, top + card_h)
+    if box[3] > SAFE_B - 56:
+        box = (CARD_L, SAFE_B - 56 - card_h, CARD_R, SAFE_B - 56)
+    # 下の誘導カードを隠すため、同じ場所を少し濃いガラスで置き換える
+    glass_panel(img, box, 32, alpha=250)
+    d = ImageDraw.Draw(img)
+    y = box[1] + 30
     for ln in lines:
-        d.text((PAD, y), ln, font=fq, fill=(*WHITE, 255))
-        y += int(fq.size * 1.22)
-    fc = pick_font(44)
-    d.text((PAD, y + 10), f"▶ {CTA}", font=fc, fill=(*GOLD, 255))
+        tw = d.textbbox((0, 0), ln, font=fq)[2]
+        d.text(((CARD_L + CARD_R) // 2 - tw // 2, y), ln, font=fq, fill=(*WHITE, 255))
+        y += lh
+    y += 12
+    cta = f"▶ {CTA}"
+    tw = d.textbbox((0, 0), cta, font=fc)[2]
+    d.text(((CARD_L + CARD_R) // 2 - tw // 2, y), cta, font=fc, fill=(*SOFT, 255))
     # 施策F（2026-12-07 週次）: チャンネルの中身を1行だけ添える。登録のお願いはしない
-    # （engagement.SPAMMY_OWN の「登録お願いします」系は使わない）。入らない時は出さない。
     if SERIES_LINE:
-        fs = pick_font(34)
-        ys = y + 10 + 44 + 18
-        if ys + 40 <= H - 110:
-            d.text((PAD, ys), SERIES_LINE, font=fs, fill=(*WHITE, 255))
-    return img
+        y += 48 + 10
+        tw = d.textbbox((0, 0), SERIES_LINE, font=fs)[2]
+        d.text(((CARD_L + CARD_R) // 2 - tw // 2, y), SERIES_LINE, font=fs, fill=(*SOFT, 235))
+    return img, [(box, 32)]
+
+
+def render_caption(text: str) -> tuple[Image.Image, tuple[int, int, int, int]]:
+    """同期字幕1枚ぶんのガラスカード。下端 CAP_BOTTOM に揃える。"""
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    inner_w = CARD_R - CARD_L - 36 * 2
+    size = 58
+    while True:
+        f = pick_font(size)
+        lines = wrap(d, text, f, inner_w)
+        if len(lines) <= 2 or size <= 40:
+            break
+        size -= 2
+    lines = lines[:3]
+    # 2行目が1〜2文字だけになるときは、フォントを少し縮めて1行にするか、行を均す
+    if len(lines) >= 2 and len(lines[-1].strip("。、？！?! ")) <= 2:
+        for s2 in range(f.size - 2, 39, -2):
+            f2 = pick_font(s2)
+            l2 = wrap(d, text, f2, inner_w)
+            if len(l2) == 1 or (len(l2) <= 2 and len(l2[-1].strip("。、？！?! ")) > 2):
+                f, lines = f2, l2
+                break
+        else:
+            if len(lines) == 2:
+                t = lines[0] + lines[1]
+                h = len(t) // 2
+                lines = [t[:h], t[h:]]
+    lh = int(f.size * 1.34)
+    tw = max(d.textbbox((0, 0), ln, font=f)[2] for ln in lines)
+    bw = min(CARD_R - CARD_L, tw + 72)
+    bh = len(lines) * lh + 36
+    x0 = (CARD_L + CARD_R) // 2 - bw // 2
+    box = (x0, CAP_BOTTOM - bh, x0 + bw, CAP_BOTTOM)
+    glass_panel(img, box, 28, alpha=150)
+    d = ImageDraw.Draw(img)
+    y = box[1] + 18
+    for ln in lines:
+        lw = d.textbbox((0, 0), ln, font=f)[2]
+        d.text(((CARD_L + CARD_R) // 2 - lw // 2, y), ln, font=f, fill=(*WHITE, 255),
+               stroke_width=1, stroke_fill=(0, 0, 0, 120))
+        y += lh
+    return img, box
 
 
 # **1フレームで決めてはいけない。** 当初は開始3秒地点の1枚だけを測って
@@ -213,6 +325,47 @@ def scan_head(src: Path, at: float, length: float,
     return (size[0], size[1],
             (min(xs0), max(xs1), _pct(ys0, P_TOP), _pct(ys1, P_CHIN)),
             max(0, _pct(cards, P_CARD) - CARD_PAD), min(cards))
+
+
+
+def dark_card_top(src: Path, at: float, length: float, out: Path) -> int | None:
+    """暗いスパチャカードの上端。無ければ None。
+
+    thumbnail.card_top は画面全体の彩度で見るので、左端にしか色が無い暗いカードを
+    見落とす（2026-12-25 am は上端 816 なのに 994 と判定され、従来の黒帯の上に
+    カードの左端が少し出ていた）。カード左の水色の縦線は x=20〜45 付近にあり、
+    彩度が高く縦に長く続くので、その上端を探す。
+    """
+    scan = out / "_cardscan"
+    scan.mkdir(parents=True, exist_ok=True)
+    _run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{at}", "-t", f"{length}",
+          "-i", str(src), "-vf", "fps=0.5", str(scan / "f%03d.png")])
+    tops = []
+    for png in sorted(scan.glob("*.png")):
+        hsv = Image.open(png).convert("HSV")
+        w, h = hsv.size
+        px = hsv.load()
+        rows = []
+        for y in range(int(h * 0.35), h):
+            cnt = 0
+            for x in range(0, int(w * 0.06)):
+                hh, ss, vv = px[x, y]
+                if ss > 110 and vv > 110 and 120 <= hh <= 150:   # 水色〜青
+                    cnt += 1
+            rows.append(cnt >= 4)
+        # 縦に 60px 以上続く最初の位置
+        run = 0
+        top = None
+        for i, v in enumerate(rows):
+            run = run + 1 if v else 0
+            if run >= 8:
+                top = int(h * 0.35) + i - run + 1
+                break
+        if top is not None:
+            tops.append(top)
+        png.unlink()
+    scan.rmdir()
+    return min(tops) if tops else None
 
 
 def resolve_recipe(recipe: dict) -> tuple[dict, dict, str, str | None, Path]:
@@ -305,31 +458,179 @@ def build(recipe_path: Path, dry_run: bool = False, pad: float = 2.0) -> Path:
           f" / 黒帯 {cover}px")
 
     png = out / "frame.png"
-    render_frame(short.get("hook", ""), short.get("footer", ""), cover).save(png)
+    frame_img, cards = render_frame(short.get("hook", ""), short.get("footer", ""))
+    frame_img.save(png)
 
+    # ── 切り出し（案B）────────────────────────────────────────────
+    # 横は従来の正方形の切り出し（顔が左右に切れない範囲）をそのまま使う。
+    # 縦は上端 0 から、従来の正方形の下端まで。従来の下端はスパチャのカードを
+    # 外すように決めてあるので、それを越えなければカードは入らない。
+    safe_bottom = bottom
+    if cover:
+        safe_bottom = min(safe_bottom, bottom - int(round(cover * side / VIDEO_H)))
+    end_cover = int(short.get("end_cover", 0))
+    if end_cover > cover:
+        safe_bottom = min(safe_bottom, bottom - int(round(end_cover * side / VIDEO_H)))
+    # カード検出が効いている回は、カードの最小上端も越えない
+    if card_min and "cover" not in short:
+        safe_bottom = min(safe_bottom, max(card_min, int(fh_ * 0.45)))
+    dark = dark_card_top(src, offset + s, e - s, out)
+    if dark:
+        print(f"  暗いスパチャカードの上端 {dark}")
+        safe_bottom = min(safe_bottom, dark - CARD_PAD)
+    src_bottom = max(int(fh_ * 0.45), min(fh_, safe_bottom))
+    fg_h = int(round(src_bottom * W / side))
+    fg_h -= fg_h % 2
+    # 鮮明部を少し下げる。上のフックのガラスカードが頭にかぶらないように、
+    # 走査で得た頭の上端がフックカードの下に来る位置まで下げる（最大 FG_MAX_Y）
+    hook_bottom = HOOK_Y + 30 + 44 + 2 * int(72 * 1.32) + 26
+    head_top_px = max(0, hy0) * W / side
+    fg_y = int(max(0, min(FG_MAX_Y, hook_bottom + 24 - head_top_px)))
+    fg_y -= fg_y % 2
+    print(f"  案B 鮮明部の上端 {fg_y}px（頭の上端 {head_top_px:.0f}px / フック下端 {hook_bottom}px）")
+    print(f"  案B 切り出し x{x0}+{side} / 下端 {src_bottom} → 鮮明部の高さ {fg_h}px")
+
+    # 鮮明部の下端をぼかし背景へ溶かすマスク
+    mask = Image.new("L", (W, fg_h), 255)
+    md = ImageDraw.Draw(mask)
+    fade = min(240, fg_h // 3)
+    for i in range(fade):
+        v = int(255 * (1 - (i / fade) ** 1.4))
+        md.line([(0, fg_h - fade + i), (W, fg_h - fade + i)], fill=v)
+    if fg_y > 0:
+        # 上端も少しだけ溶かす
+        tf = min(120, fg_y)
+        for i in range(tf):
+            md.line([(0, i), (W, i)], fill=int(255 * (i / tf) ** 1.2))
+    mask_png = out / "fade_mask.png"
+    mask.save(mask_png)
+
+    # 上下のビネット（上はフック、下は字幕を読みやすくする）
+    vig = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    vd = ImageDraw.Draw(vig)
+    for yy in range(H):
+        if yy < 620:
+            al = int(140 * (1 - yy / 620))
+        elif yy > 1040:
+            al = int(175 * min(1.0, (yy - 1040) / 640))
+        else:
+            al = 0
+        vd.line([(0, yy), (W, yy)], fill=(8, 10, 16, al))
+    vig_png = out / "vignette.png"
+    vig.save(vig_png)
+
+    dur = e - s
     question = short_question(recipe)
-    end_in, end_fc = [], "[v][1:v]overlay=0:0[o]"
-    if question and e - s > END_SEC * 2:
-        endpng = out / "endline.png"
-        render_end_line(question, cover, int(short.get("end_cover", 0))).save(endpng)
-        end_in = ["-i", str(endpng)]
-        end_fc = ("[v][1:v]overlay=0:0[f];"
-                  f"[f][2:v]overlay=0:0:enable='gte(t,{e - s - END_SEC:.2f})'[o]")
+    has_end = bool(question and dur > END_SEC * 2)
+    end_t = dur - END_SEC
 
+    # 同期字幕
+    from scripts.captions import build_captions
+    from scripts.fetch_source import source_dir
+    caps = []
+    if os.environ.get("HIROYUKI_NO_CAPTIONS") != "1":
+        try:
+            caps = build_captions(src, offset + s, dur, out,
+                                  source_dir(clip["video_id"]) / "subs.json",
+                                  float(clip["start"]) + s)
+        except Exception as ex:  # noqa: BLE001
+            print(f"  ! 字幕を作れなかったので字幕なしで続行: {ex}")
+            caps = []
+
+    inputs = ["-ss", f"{offset + s}", "-i", str(src),
+              "-loop", "1", "-i", str(mask_png),
+              "-loop", "1", "-i", str(vig_png),
+              "-loop", "1", "-i", str(png)]
+    n_in = 4
+    fc = [
+        f"[0:v]fps={FPS},split=2[bgs][fgs]",
+        f"[bgs]crop={side}:{src_bottom}:{x0}:0,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},gblur=sigma=36,"
+        f"eq=brightness=-0.16:saturation=0.85[bg]",
+        f"[fgs]crop={side}:{src_bottom}:{x0}:0,scale={W}:{fg_h}[fg]",
+        f"[fg][1:v]alphamerge[fga]",
+        f"[bg][fga]overlay=0:{fg_y}:shortest=1[base0]",
+        f"[base0][2:v]overlay=0:0:shortest=1[base1]",
+    ]
+    # ガラスの下をすりガラスにする。
+    # **字幕ごとにぼかしてはいけない。** 字幕1枚ごとに split＋gblur＋maskedmerge を
+    # 足したら、1080x1920 のフレームを何枚も抱えてメモリ不足で ffmpeg が落ちた
+    # （2026-12-26 実測）。ぼかしは1回だけにし、カードになりうる場所を全部
+    # 1枚のマスクにまとめる。字幕の無い間もその場所は少しぼけているが、
+    # 下のほうの暗い背景なので目立たない。
+    blur_cards = list(cards)
+    cap_dir = out / "captions"
+    cap_dir.mkdir(exist_ok=True)
+    for old in cap_dir.glob("*.png"):
+        old.unlink()
+    cap_items = []
+    for ci, (cs, ce, ct) in enumerate(caps):
+        if has_end and cs >= end_t:
+            continue
+        if has_end:
+            ce = min(ce, end_t)
+        cimg, cbox = render_caption(ct)
+        cp = cap_dir / f"cap_{ci:02d}.png"
+        cimg.save(cp)
+        cap_items.append((cs, ce, cp))
+        blur_cards.append((cbox, 28))
+    end_cards = []
+    if has_end:
+        endpng = out / "endline.png"
+        end_img, end_cards = render_end_line(question)
+        end_img.save(endpng)
+        blur_cards += end_cards
+    # 字幕が出る範囲（最大幅）も入れておく
+    m = blur_mask((W, H), blur_cards)
+    mp = out / "glass_mask.png"
+    m.save(mp)
+    inputs += ["-loop", "1", "-i", str(mp)]
+    idx_mask = n_in
+    n_in += 1
+    last = "base1"
+    fc.append(f"[{last}]split[g0][g1]")
+    fc.append(f"[g1]gblur=sigma=22[g1b]")
+    fc.append(f"[g0][g1b][{idx_mask}:v]maskedmerge[gl]")
+    fc.append(f"[gl][3:v]overlay=0:0:shortest=1[txt]")
+    last = "txt"
+
+    # 進捗バー（極細・3分割）。赤の一点で再生位置を示す
+    prog = []
+    for i in range(3):
+        x0s, x1s = _seg_bounds(i)
+        t0 = dur * i / 3
+        t1 = dur * (i + 1) / 3
+        prog.append(
+            f"drawbox=x={x0s}:y={PROGRESS_Y}:w='{x1s - x0s}*min(1,max(0,(t-{t0:.3f})/{(t1 - t0):.3f}))'"
+            f":h=6:color=0xE23C3C@1:t=fill:enable='gte(t,{t0:.3f})'")
+    fc.append(f"[{last}]" + ",".join(prog) + "[pg]")
+    last = "pg"
+
+    for ci, (cs, ce, cp) in enumerate(cap_items):
+        inputs += ["-loop", "1", "-i", str(cp)]
+        fc.append(f"[{last}][{n_in}:v]overlay=0:0:enable='between(t,{cs:.3f},{ce:.3f})':shortest=1[c{ci}]")
+        n_in += 1
+        last = f"c{ci}"
+
+    if has_end:
+        inputs += ["-loop", "1", "-i", str(endpng)]
+        fc.append(f"[{last}][{n_in}:v]overlay=0:0:enable='gte(t,{end_t:.2f})':shortest=1[eo]")
+        n_in += 1
+        last = "eo"
+
+    fc.append(f"[{last}]format=yuv420p[o]")
     video = out / "video.mp4"
-    _run(["ffmpeg", "-y", "-loglevel", "error",
-          "-ss", f"{offset + s}", "-i", str(src),
-          "-i", str(png), *end_in,
-          "-t", f"{e - s}",
-          "-filter_complex",
-          f"[0:v]crop={cw}:{ch}:{x0}:{y0},scale={W}:{VIDEO_H},"
-          f"pad={W}:{H}:0:{VIDEO_Y}:color=0x0E1116,fps={FPS}[v];"
-          f"{end_fc}",
+    import time as _time
+    t_start = _time.time()
+    _run(["ffmpeg", "-y", "-loglevel", "error", *inputs,
+          "-t", f"{dur}",
+          "-filter_complex", ";".join(fc),
           "-map", "[o]", "-map", "0:a",
           "-c:v", "libx264", "-preset", "medium", "-crf", "20",
           "-pix_fmt", "yuv420p",
           "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+          "-shortest",
           str(video)])
+    print(f"  レンダリング {_time.time() - t_start:.0f}秒")
 
     actual = probe_duration(video)
     # plan_shorts.py は既に Shorts を付けて出す。順序を保ったまま重複だけ落とす

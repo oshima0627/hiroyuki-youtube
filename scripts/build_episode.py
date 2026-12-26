@@ -20,6 +20,8 @@ tora で学んだことは持ち込んである。
 from __future__ import annotations
 
 import argparse
+
+from PIL import Image  # noqa: E402
 import json
 import subprocess
 import sys
@@ -34,6 +36,7 @@ from scripts.narration import synth  # noqa: E402
 from scripts.recipe import build_description, validate  # noqa: E402
 from scripts.engagement import enabled as engagement_enabled  # noqa: E402
 from scripts.engagement import question_for  # noqa: E402
+from scripts import design_b_long  # noqa: E402
 from scripts.telop import (  # noqa: E402
     QBAND_Y,
     render_lower_third, render_note, render_outro, render_question_band,
@@ -43,7 +46,8 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parents[1]
-WORK = ROOT / "work"
+import os
+WORK = Path(os.environ.get("HIROYUKI_WORK", ROOT / "work"))
 
 W, H, FPS = 1920, 1080, 30
 TELOP_SEC = 6.0          # 見出し帯を出しておく秒数
@@ -98,7 +102,8 @@ def preflight(recipe: dict, pad: float) -> list[str]:
     return missing
 
 
-def build_clip(clip: dict, index: int, out_dir: Path, pad: float) -> Path:
+def build_clip(clip: dict, index: int, out_dir: Path, pad: float,
+               chapters: int = 1) -> Path:
     """1クリップを切り出して見出し帯を焼き込む。"""
     resolved = resolve_source(clip, pad)
     if resolved is None:
@@ -109,13 +114,13 @@ def build_clip(clip: dict, index: int, out_dir: Path, pad: float) -> Path:
     # 見出し帯には**タイトルだけ**を出す。解説は直後の解説板で読み上げるので、
     # ここにも書くと同じ文が二度出て画面が重くなる
     png = out_dir / f"telop_{index:02d}.png"
-    render_lower_third(clip["title"], None, index=f"{index + 1:02d}").save(png)
+    design_b_long.render_lower_third(clip["title"], index, chapters).save(png)
 
     # 6秒を過ぎたら細い帯に差し替えて出し続ける。**カスタムサムネイルが
     # 403 で使えないので、本編のフレームがそのままサムネイルになる。**
     # 帯が冒頭だけだと、自動生成の候補に文字が入るかどうかが運になる
     slim = out_dir / f"telopslim_{index:02d}.png"
-    render_top_bar_slim(clip["title"], index=f"{index + 1:02d}").save(slim)
+    design_b_long.render_top_bar_slim(clip["title"], index, chapters).save(slim)
 
     dst = out_dir / f"part_{index:02d}.mp4"
     _run(["ffmpeg", "-y", "-loglevel", "error",
@@ -163,7 +168,11 @@ def build_outro(question: str, out_dir: Path, length: float) -> Path:
     text = f"最後にひとつ質問です。{question}あなたの反論を、コメントで教えてください。"
     wav = synth(text)
     png = out_dir / "outro.png"
-    render_outro(question).save(png)
+    still = None
+    parts_clip = sorted(out_dir.glob("part_[0-9][0-9].mp4"))
+    if parts_clip:
+        still = last_frame(parts_clip[-1], out_dir / "_outro_still.png")
+    design_b_long.render_outro(question, still).save(png)
     dst = out_dir / "outroimg.mp4"
     _run(["ffmpeg", "-y", "-loglevel", "error",
           "-loop", "1", "-i", str(png), "-i", str(wav),
@@ -191,7 +200,7 @@ def build_head(thumb: Path, out_dir: Path, question: str | None = None) -> Path:
     if question:
         # 冒頭の呼びかけ。サムネの静止画にだけ重ねる（本編には触らない）
         band = out_dir / "head_question.png"
-        render_question_band(question).save(band)
+        design_b_long.render_question_band(question).save(band)
         inputs += ["-loop", "1", "-i", str(band)]
         vf = ["-filter_complex", f"[0:v]{base}[b];[b][1:v]overlay=0:0[v]",
               "-map", "[v]", "-map", "2:a"]
@@ -234,8 +243,19 @@ def note_is_current(text: str, index: int, out_dir: Path, kind: str = "note") ->
             and src.read_text(encoding="utf-8") == text.strip())
 
 
+def last_frame(video: Path, dst: Path) -> Image.Image | None:
+    """本編パートの終わり近くのフレーム。解説板の背景に使う。"""
+    try:
+        _run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-1.5", "-i", str(video),
+              "-frames:v", "1", str(dst)])
+        return Image.open(dst).convert("RGB")
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def build_note(text: str, index: int, out_dir: Path, kind: str = "note",
-               band: Path | None = None) -> Path:
+               band: Path | None = None, still: Image.Image | None = None,
+               chapters: int = 1, current: int = 0) -> Path:
     """解説板を作る。静止画＋VOICEVOX の読み上げ。
 
     **ここが「再利用されたコンテンツ」対策の本体。** テロップだけだったときは
@@ -247,7 +267,9 @@ def build_note(text: str, index: int, out_dir: Path, kind: str = "note",
     length = wav_duration(wav) + TAIL_SEC
 
     png = out_dir / f"{kind}_{index:02d}.png"
-    render_note(text, bottom=QBAND_Y if band is not None else None).save(png)
+    label = {"summary": "まとめ"}.get(kind, "解説")
+    design_b_long.render_note(text, still, chapters, current, label=label,
+                              bottom=QBAND_Y if band is not None else None).save(png)
 
     dst = out_dir / f"{kind}img_{index:02d}.mp4"
     if band is not None:
@@ -323,12 +345,14 @@ def build(recipe_path: Path, dry_run: bool = False, pad: float = 2.0,
     if q_cold:
         out.mkdir(parents=True, exist_ok=True)
         band_png = out / "head_question.png"
-        render_question_band(q_cold).save(band_png)
+        design_b_long.render_question_band(q_cold).save(band_png)
     for i, c in enumerate(clips):
         pc = out / f"part_{i:02d}.mp4"
         clip_at.append(len(parts))
         parts.append(pc if (concat_only and pc.exists())
-                     else build_clip(c, i, out, pad))
+                     else build_clip(c, i, out, pad, chapters=len(clips)))
+        if not pc.exists():
+            build_clip(c, i, out, pad, chapters=len(clips))
         for j, text in enumerate(clip_notes(c)):
             # 解説板は1クリップに複数枚置ける。**検索語で束ねる回で必要になる。**
             # 1問あたりの素材は1分前後しかないので（2026-08-25 実測、43〜118秒）、
@@ -341,12 +365,17 @@ def build(recipe_path: Path, dry_run: bool = False, pad: float = 2.0,
             use_band = band_png if (i == 0 and j == 0) else None
             parts.append(pn if (concat_only and use_band is None
                                 and note_is_current(text, idx, out))
-                         else build_note(text, idx, out, band=use_band))
+                         else build_note(text, idx, out, band=use_band,
+                                         still=last_frame(pc, out / f"_still_{i:02d}.png"),
+                                         chapters=len(clips), current=i))
     if recipe.get("summary"):
         ps = out / "summaryimg_99.mp4"
         parts.append(
             ps if (concat_only and note_is_current(recipe["summary"], 99, out, "summary"))
-            else build_note(recipe["summary"], 99, out, kind="summary"))
+            else build_note(recipe["summary"], 99, out, kind="summary",
+                            still=last_frame(out / f"part_{len(clips) - 1:02d}.mp4",
+                                             out / "_still_last.png"),
+                            chapters=len(clips), current=len(clips) - 1))
 
     # サムネイルがあれば冒頭に置く。thumbnail.py は本編から1枚抜くので、
     # 初回ビルドの時点ではまだ無い。作ったあと --concat-only で足す
