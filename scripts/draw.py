@@ -177,7 +177,7 @@ def _break_at(s: str, limit: int) -> int:
     return cut
 
 
-def wrap(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont,
+def _wrap_legacy(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont,
          max_w: int) -> list[str]:
     """日本語として読める位置で折り返す。
 
@@ -205,3 +205,18 @@ def wrap(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont,
             lines.append(s[:cut])
             s = s[cut:].lstrip()
     return lines
+
+
+def wrap(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont,
+         max_w: int) -> list[str]:
+    """日本語を文節の境目で折り返す（2026-12-27）。
+
+    以前は読点・括弧・助詞・文字種の変わり目が戻れる範囲に無いと、幅いっぱいの
+    位置で折っていたため「分か／れる」のように語の途中で割れることがあった。
+    scripts/jp_wrap.py が文節（budoux / janome / 文字種ルール）の境目でだけ折る。
+    句点では従来どおり必ず改行する。
+    """
+    from scripts.jp_wrap import wrap_phrases
+    if not text:
+        return []
+    return wrap_phrases(text, lambda s: _w(draw, s, font), max_w, split_sentences=True)
