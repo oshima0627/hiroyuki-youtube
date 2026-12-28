@@ -174,7 +174,7 @@ def _seg_bounds(i: int) -> tuple[int, int]:
 
 
 END_SEC = 3.5            # 最後の一言テロップを出す秒数
-SERIES_LINE = "ひろゆきの一問一答を毎日投稿しています"  # 施策F（12/7〜）。空文字で無効
+SERIES_LINE = ""  # 施策F（12/7〜12/28）。12/28 週次で「やめる」判定のため空文字にして無効化（元の文言: ひろゆきの一問一答を毎日投稿しています）
 
 
 def render_end_line(question: str, cover: int = 0, end_cover: int = 0) -> tuple[Image.Image, list]:
