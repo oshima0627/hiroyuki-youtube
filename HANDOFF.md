@@ -1,5 +1,5 @@
 # HANDOFF
-最終更新: 2026-12-28 日次
+最終更新: 2026-12-29 日次
 
 ## デザイン刷新: 案B（シネマティック・グラスモーフィズム型）2026-12-26
 
@@ -38,11 +38,21 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 3. ショート: `build_short.py <recipe>` → `publish_shorts.py`（予約まで）。ショートは thumb.png が無いので set_thumbnails 対象外
    - **タイトル（施策E は 12/14 週次で終了＝効果なし）**: 形は今のまま据え置く（`【ひろゆき】` の直後の前半に動画内で実際に話している内容を表す語、後半「〜な理由」、末尾 `【切り抜き】`）。誇張・内容と合わないタイトルは禁止。**施策E 適用ログへの記入は 12/14 日次からやめる**
    - **pm の公開時刻（施策G、12/14 の日次＝12/15 公開分から）**: pm は **12:00 JST**（publishAt `YYYY-MM-DDT03:00:00Z`）。am は 07:00 のまま。plan_shorts.py の SLOTS も pm=12。施策D 適用ログの時刻は「12:00」。判定は 12/28 の週次（台帳の施策G）。戻すときは SLOTS の pm を 18 に
-   - **最後のテロップ（施策F、12/7 の日次から＝12/8 07:00 公開分〜）**: build_short.py の SERIES_LINE が最後の3.5秒の下欄に「ひろゆきの一問一答を毎日投稿しています」を自動で1行足す。コンタクトシートで最後の板に入っているかだけ見る。登録のお願いは書かない。判定は 12/21 以降の週次（台帳の施策F）
+   - **最後のテロップ（施策F は 12/28 週次で終了）**: SERIES_LINE は無効化済み。最後の問いかけ＋「あなたの反論をコメントで」が入っているかだけコンタクトシートで見る
+   - **フックと切り出し**: 冒頭テロップは2行まで（40pxで2行に収まらないと末尾が切れる）。確認は work/tmp1229/hk.py '<文言>'。カード検出が顔の下を誤って拾い切り出しの下端が浅くなるときは short.cover=0 と crop（下端をスパチャカードの上、目安 860 前後）で固定する
 4. 長尺: `build_episode.py`（`"opening": "cold"`）→ `thumbnail.py`（thumb.at は連結後の秒。note 画面に当たらないよう parts.txt の part_* 区間を選ぶ）→ `upload_youtube.py work/<id> --schedule <UTC>` → `set_thumbnails.py --only <published.jsonのキー> --force`
 5. ショートのフルで見る変更: `PYTHONPATH=. python3 work/_update_short_full.py <ショートID> <長尺ID>`
 
-## 今回やったこと（2026-12-28 日次）— 完了
+## 今回やったこと（2026-12-29 日次）— 完了
+
+- 昇格判定: **wmeJFgc2T7c（12/27 07:00・心理学）が 1,770回**で条件を満たした → 長尺 recipes/2027-01-04-shinri.json → **AIFQYlVwAYk**「大学で心理学を学ぶ意味はある？」9:42、private→2027-01-04T09:30:00Z。3問（心理学をすすめる理由 0YyAgmv5_Yc 2区間、本人が心理学科に進んだ理由 23vSB2fXjc8、残るスキル a3zM5hCv-Uo＋2pnqE4CFFNU）。opening cold、thumb.at=290、サムネ API 設定済み（差分 0.9）。wmeJFgc2T7c のフルで見るを HXrNsZvFFXY→AIFQYlVwAYk に変更。a3zM5hCv-Uo は直後に政党名が出るため 4476.2秒で切った
+- 次点の未昇格: rrAV3aHjRgk 1,662回（12/29 14:1x JST）
+- **12/30 am（C①人間関係、12/28週2本目）** recipes/shorts/2026-12-30-am.json → **c_XU3aGfHIg**「友達とは一度喧嘩した方がいい？」27.4秒、private→2026-12-29T22:00:00Z。Ngq77T-6GMU クリップ 1500〜1560、short.start=14.7 / end=42.1（元動画 約1514.7秒〜）。crop=[580,60,800] cover=0、short.captions
+- **12/30 pm（どちらでもない枠）** recipes/shorts/2026-12-30-pm.json → **26SAnooDnpE**「うどんは冷凍の方が美味しい？」27.2秒、private→2026-12-30T03:00:00Z。g2N-OcbplbA クリップ 1230〜1285、short.start=9.0 / end=36.2（元動画 約1239.0秒〜）。右端に別の人が映るため crop=[560,60,780] cover=0、short.captions
+- 2本ともフルで見る→sfYP9_gL5Fk（parent 2026-12-30-compactcity）
+- 台帳: 昇格1行、実験B 3行、施策C 2行（C①・C③）、施策D 1行
+
+## 前回（2026-12-28 日次）— 完了
 
 - 昇格判定（公開48h以上で1,700回超・未昇格）: 新しい候補なし → 新規長尺なし（12/28・12/30 の長尺は予約済み＝12/28週は上限2本。次の枠は 2027-01-04(月) 18:30 JST）
 - **12/29 am（仕事枠＝採用と見た目）** recipes/shorts/2026-12-29-am.json → **rBhSJZcYO18**「大企業に美男美女が多いのはなぜ？」27.1秒、private→2026-12-28T22:00:00Z。g2N-OcbplbA クリップ 7090〜7145、short.start=16.7 / end=43.75（元動画 約7106.7秒〜）。顔が左に寄る場面があるため short.crop=[470,0,800]。字幕は short.captions で手直し
@@ -110,46 +120,23 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 - クリップ取得メモ: PATH に /home/box/.deno/bin を通した /workspace/tora-kirinuki/.venv/bin/yt-dlp --js-runtimes deno --remote-components ejs:github --extractor-args "youtube:player_client=web_embedded" で 1080p 取得成功
 - 台帳: 実験B 2行、施策C 1行（C① qztrT-7ns8Q）、施策D 1行（12:00 WQN4B_RApD0）
 
-## 前回（2026-12-21 日次・再開分）
-
-- 14:13 の日次が 14:22 に使用量上限で停止。再開時に git pull（87758be 週次まで）・status・API（uploads 全件と search）を確認し、12/22 の am/pm・長尺のアップロードや予約、work/ の作業途中ファイルは無し → 2枠とも新規作成
-- 昇格判定（公開48h以上で1,700回超・未昇格）: なし（1,700回超はすべて昇格済み。未昇格の最大は rrAV3aHjRgk・W3Dv_a5ge30 の 1,653回）→ 長尺なし
-- **施策H 初日（尺 22〜30秒、最大32秒）**
-- **12/22 am（施策D・施策C① 結婚/恋愛観 12/21週2本目）** recipes/shorts/2026-12-22-am.json → **DDu75K9EnnU**「【ひろゆき】結婚相手との会話がつまらないのは自分のせい？「相手は自分を楽しませるもの」だと理想の相手は見つからないと言う理由【切り抜き】」22.3秒、private→2026-12-21T22:00:00Z（12/22 07:00 JST）。g2N-OcbplbA クリップ 7025〜7070、レシピ short.start=13.05 / end=35.35（元動画 約7038.3秒〜）。冒頭「それはあなたに問題があります」
-- **12/22 pm（施策D/G 12:00・お金/住まい枠＝賃貸の退去費用 12/21週2本目）** recipes/shorts/2026-12-22-pm.json → **2RMSa_2OlGk**「【ひろゆき】賃貸の退去費用でカビの修繕費は払うべき？生活で起きるカビは「金払う必要ない」と言う理由【切り抜き】」25.9秒、private→2026-12-22T03:00:00Z（12/22 12:00 JST）。EXUXJaPlKmE クリップ 4840〜4885、レシピ short.start=11.05 / end=36.9（元動画 約4851.2秒〜）。冒頭「引っ越しの場合って基本的にその生活によって起こり得ることなので」
-- 2本とも概要欄1行目は二択＋「あなたの反論をコメントで👇」、フルで見る→MbmP3CWIgIM（parent 2026-12-16-toushi。作成時点 15時前で YcAIRg5qe-0 は 18:30 公開前のため）。コンタクトシートで顔位置・最後の問いかけ＋SERIES_LINE を確認（work/tmp1221/）
-- 台帳: 実験B 2行、施策C 1行（C① DDu75K9EnnU）、施策D 1行（12:00 2RMSa_2OlGk）
-
-## 前回（2026-12-20 日次）にやったこと
-
-
-- status: 12/20 07:00 JIeZRhcNWX8・12/20 12:00 GifmAtQbNlQ は公開済み。予約済み長尺 YcAIRg5qe-0（12/21）、HXrNsZvFFXY（12/23）、PuRFKQjK4vQ（12/28）、sfYP9_gL5Fk（12/30）。12/21 の am/pm は未予約だったので作成
-- 昇格判定（公開48h以上で1,700回超・未昇格）: なし（1,700回超のショートはすべて昇格済み。直近未昇格の最大は W3Dv_a5ge30 1,653回・rrAV3aHjRgk 1,652回・-TBJRmPESpg 1,652回）→ 長尺なし
-- **12/21週（12/21〜12/27 公開）の開始日**: am=施策C①（1本目）、pm=お金・不動産枠（1本目）
-- **12/21 am（施策D・施策C① 恋愛観 12/21週1本目）** recipes/shorts/2026-12-21-am.json → **7lHSiHihzmc**「【ひろゆき】恋人いない歴＝年齢が増えている原因は？リスク管理ができるほど「頭が良くなった」からと言う理由【切り抜き】」39.1秒、private→2026-12-20T22:00:00Z（12/21 07:00 JST）。0YyAgmv5_Yc クリップ4460〜4525 の 20.80〜59.90秒（元動画 約4480.8秒〜）。冒頭「人類って年々IQ高くなってるんですよね」
-- **12/21 pm（施策D/G 12:00・お金/不動産枠 12/21週1本目）** recipes/shorts/2026-12-21-pm.json → **6JWfp2Pzj3c**「【ひろゆき】相続税の支払い期限10ヶ月で不動産を売ると損？広い土地ほど「大体買い叩かれる」理由【切り抜き】」40.7秒、private→2026-12-21T03:00:00Z（12/21 12:00 JST）。pUsi5NQQgrA クリップ2625〜2695 の 9.90〜50.60秒（元動画 約2634.9秒〜）。冒頭「不動産を10ヶ月以内に売るって、大体買い叩かれるんですよ」
-- ショート2本とも: 概要欄1行目は二択＋「あなたの反論をコメントで👇」、フルで見る→MbmP3CWIgIM（parent 2026-12-16-toushi）。コンタクトシートで顔位置・スパチャ除外・最後の問いかけ＋SERIES_LINE を確認済み（work/tmp1220/sheet_am.png・sheet_pm2.png）
-- クリップ取得メモ: /workspace/.ytvenv は 403/bot確認で落ちたため、bgutil-pot-provider（127.0.0.1:4416）対応の `/workspace/tora-kirinuki/.venv/bin/yt-dlp --js-runtimes deno --remote-components ejs:github --extractor-args "youtube:player_client=web_embedded"` で1080p取得に成功
-- 台帳: 実験B 2行（am/pm）、施策C 1行（C① 7lHSiHihzmc）、施策D 1行（12:00 6JWfp2Pzj3c）。施策E・昇格は記入なし
-
 ## 検証済みの事実（API / コマンド出力）
 
-- YouTube Data API 確認（2026-12-21 再開分）: DDu75K9EnnU private→2026-12-21T22:00:00Z、2RMSa_2OlGk private→2026-12-22T03:00:00Z、channel UCqK3KYqEeeJiAWr4nSryJYQ、処理 succeeded（API 尺 PT23S / PT26S）、タイトル・概要欄に「公式」「公認」なし、概要欄1行目は二択問いかけ、フルで見る→MbmP3CWIgIM
-- 出力音声の faster-whisper medium で冒頭・末尾を確認（am 0.00秒「それはあなたに問題があります」〜21.10秒「と思います」、pm 0.00秒「引っ越しの場合って基本的にその生活によって起こり得ることなので」〜25.18秒「と思います」）。コンタクトシートで顔位置・最後の問いかけ＋SERIES_LINE を確認済み
-- 前回（12/20）: 7lHSiHihzmc private→2026-12-20T22:00:00Z、6JWfp2Pzj3c private→2026-12-21T03:00:00Z
+- YouTube Data API 確認（2026-12-29 日次）: c_XU3aGfHIg private→2026-12-29T22:00:00Z（PT28S、succeeded）、26SAnooDnpE private→2026-12-30T03:00:00Z（PT28S、succeeded）、AIFQYlVwAYk private→2027-01-04T09:30:00Z（PT9M42S、succeeded）。channel UCqK3KYqEeeJiAWr4nSryJYQ。タイトル・概要欄・タグに「公式」「公認」なし。概要欄1行目は二択問いかけ。ショート2本のフルで見る→sfYP9_gL5Fk、wmeJFgc2T7c のフルで見る→AIFQYlVwAYk
+- 出力音声の faster-whisper small で0秒目と末尾を確認（work/tmp1229/wout.log、長尺は冒頭クリップ）。ショートはフレーム一覧（work/tmp1229/g1.png・g2.png）で顔位置・スパチャ除外・最後の問いかけを確認。長尺は冒頭帯・解説板・まとめ・終了画面余白20秒を確認（work/tmp1229/lg1〜3.png）
 
 ## 未検証
 
-- 2本とも全編通し視聴はしていない（冒頭・末尾の音声とコンタクトシートで確認）
+- 3本とも全編通し視聴はしていない（音声の冒頭・末尾とフレームで確認）
 
 ## 次にやること
 
-1. **夕方ルーチン 12/28（今日）**: RkRQq096cVs（am）・uU_lhIY7Zvk（pm）の関連動画・コメント固定。長尺 PuRFKQjK4vQ は 18:30 公開。施策I の再生リスト追加も夕方ルーチンの担当
-2. 12/29（火）日次: 12/30 の am（2026-12-29T22:00:00Z）と pm（2026-12-30T03:00:00Z）。施策H の尺 22〜30秒（最大32秒）。12/28週は C① 1本、お金/仕事枠 3本（上限2〜3本に到達）なので、12/30 分は C① を最大1本まで、お金/仕事枠は足さない。フルで見るは sfYP9_gL5Fk（parent 2026-12-30-compactcity。12/30 18:30 公開まではリンク先が非公開）
-3. 長尺の予定: PuRFKQjK4vQ 12/28、sfYP9_gL5Fk 12/30（12/28週は2本上限到達）。次の新しい昇格が出たら **2027-01-04(月) 18:30 JST**
-4. 要確認: 12/19 07:00 -lyWtPW3Cko 以降のショートがフィードに配信されていなかった件（12/26 公開分から回復）。削除・再アップはしない
-5. 不要な private 動画 QN24TFpO6jk の削除はユーザー確認後
-6. 題材探し: work/tmp1227/cand.py '<検索語の正規表現>' <件数>、work/tmp1228/unused.py [正規表現]、work/tmp1228/scan.py '<言い回しの正規表現>'、work/_peek.py <動画ID> <開始> <終了>。単語タイムスタンプは /workspace/wvenv/bin/python work/tmp1228/w2.py small <wav>（float32）
+1. **夕方ルーチン 12/29**: rBhSJZcYO18（am）・-3JjKH_eJeo（pm）の関連動画（PuRFKQjK4vQ）・コメント固定、施策I の再生リスト追加。12/29 の長尺はなし
+2. **12/30（水）日次**: 12/31 の am（2026-12-30T22:00:00Z）と pm（2026-12-31T03:00:00Z）。施策H の尺 22〜30秒（最大32秒）。12/28週は C① 2本、お金/仕事枠 3本なので、12/31 分は C① を最大1本まで（上限3本）、お金/仕事枠は足さない。フルで見るは sfYP9_gL5Fk（parent 2026-12-30-compactcity）
+3. 長尺の予定: sfYP9_gL5Fk 12/30 18:30、AIFQYlVwAYk 2027-01-04 18:30（1/4週1本目）。次の新しい昇格が出たら **2027-01-06(水) 18:30 JST**（2027-01-06T09:30:00Z）
+4. 要確認: 12/19 07:00 -lyWtPW3Cko 以降のショートがフィードに配信されていなかった件（12/26 公開分から回復）。ただし 12/29 公開の rBhSJZcYO18 は 14:44 JST で3回、-3JjKH_eJeo は0回。夕方以降に再確認する。削除・再アップはしない
+5. 不要な private 動画 QN24TFpO6jk の削除はユーザー確認後（12/29 の --status 一覧には出ていなかった）
+6. 題材探し: work/tmp1227/cand.py '<検索語の正規表現>' <件数>、work/tmp1228/unused.py [正規表現]、work/tmp1228/scan.py '<言い回しの正規表現>'、work/tmp1229/topics.py '<題名の正規表現>'、work/_peek.py <動画ID> <開始> <終了>。単語タイムスタンプは /workspace/wvenv/bin/python work/tmp1228/w2.py small <wav>（float32）。Sq1YChd0RqQ・_Qc2ZF3MLO0 は共演・他人の番組の話が多いので避ける
 
 ## 触ってはいけないところ
 
