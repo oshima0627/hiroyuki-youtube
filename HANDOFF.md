@@ -1,5 +1,5 @@
 # HANDOFF
-最終更新: 2026-12-31 日次
+最終更新: 2027-01-01 日次
 
 ## デザイン刷新: 案B（シネマティック・グラスモーフィズム型）2026-12-26
 
@@ -43,7 +43,17 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 4. 長尺: `build_episode.py`（`"opening": "cold"`）→ `thumbnail.py`（thumb.at は連結後の秒。note 画面に当たらないよう parts.txt の part_* 区間を選ぶ）→ `upload_youtube.py work/<id> --schedule <UTC>` → `set_thumbnails.py --only <published.jsonのキー> --force`
 5. ショートのフルで見る変更: `PYTHONPATH=. python3 work/_update_short_full.py <ショートID> <長尺ID>`
 
-## 今回やったこと（2026-12-31 日次）— 完了
+## 今回やったこと（2027-01-01 日次）— 完了
+
+- 昇格判定（公開48h以上で1,700回超・未昇格、2027-01-01 14時台 JST API）: 台帳のある期間では新しい候補なし → 新規長尺なし。1,700回超の未昇格は昇格施策開始前の古いショートのみ（全体最多 zM9PSQYdD50 2,493回、2026-09-24公開）。対象期間の次点 rrAV3aHjRgk 1,667回、W3Dv_a5ge30 1,657回
+- **2027-01-02 am（どちらでもない枠）** recipes/shorts/2027-01-02-am.json → **OSQ2aq95-NY**「エビアンの町ではどんな水を飲む？」28.70秒、private→2027-01-01T22:00:00Z。4vmH4mejnjI クリップ 7846〜7886、short.start=5.25 / end=33.95（元動画 約7851.25〜7879.95秒）。crop=[670,0,790] cover=0、short.captions
+- **2027-01-02 pm（どちらでもない枠）** recipes/shorts/2027-01-02-pm.json → **YpdboNSQ0z4**「昔の絵には何が込められていた？」23.90秒、private→2027-01-02T03:00:00Z。5xJ3ZzEnyI8 クリップ 812〜850、short.start=0.00 / end=23.90（元動画 約812.00〜835.90秒）。初回ビルドで冒頭の顔が左端に切れたため crop=[540,0,868] cover=0 で再ビルド。short.captions
+- 2本ともフルで見る→sfYP9_gL5Fk（parent 2026-12-30-compactcity）。サムネイルは冒頭フレームを API で設定し、2本とも API は成功を返した。処理完了後に再設定したが反映は未確認
+- 見送り: Fydc3YFumow 約6131秒（エスカルゴ）は直前の既存長尺 2026-09-07-gaishoku と同じエスカルゴの話のため使わなかった。素材取得はすべて box で成功（5xJ3ZzEnyI8 は403の後、再試行で成功）
+- 12/28週（〜1/3）: C① 3本、お金/仕事枠 3本、長尺 2本（12/28 PuRFKQjK4vQ、12/30 sfYP9_gL5Fk）
+- 台帳: 実験B 2行、施策D 1行。施策C・施策E 記入なし
+
+## 前回（2026-12-31 日次）— 完了
 
 - 昇格判定（公開48h以上で1,700回超・未昇格、12/31 14:16 JST API）: 台帳のある期間では新しい候補なし → 新規長尺なし。1,700回超の未昇格は昇格施策開始前の古いショートのみ（全体最多 zM9PSQYdD50 2,493回、2026-09-24公開）。対象期間の次点 rrAV3aHjRgk 1,667回、W3Dv_a5ge30 1,657回
 - **2027-01-01 am（どちらでもない枠）** recipes/shorts/2027-01-01-am.json → **Vq89Uj0YrTg**「バトル漫画は最初から戦えばいい？」25.94秒、private→2026-12-31T22:00:00Z。2zED6c6zgx4 クリップ 3608〜3648、short.start=5.66 / end=31.60（元動画 約3613.66〜3639.60秒）。crop=[790,40,830] cover=0、short.captions
@@ -127,21 +137,21 @@ curl -s 127.0.0.1:50021/version   # VOICEVOX（/workspace/voicevox）。返ら�
 
 ## 検証済みの事実（API / コマンド出力）
 
-- YouTube Data API 確認（2026-12-31 日次）: Vq89Uj0YrTg private→2026-12-31T22:00:00Z（PT26S、processing）、2_tmEoHJSkw private→2027-01-01T03:00:00Z（PT26S、processing）。channel UCqK3KYqEeeJiAWr4nSryJYQ。タイトル・概要欄・タグに「公式」「公認」なし。概要欄1行目は二択問いかけ。ショート2本のフルで見る→sfYP9_gL5Fk。サムネイル設定 API は2本とも成功応答
-- 出力音声の faster-whisper small float32 で0秒目と末尾を確認（work/tmp1231/wout.log）。2本とも short.captions を手動設定。コンタクトシート（work/tmp1231/final_am.png・final_pm.png）で顔位置・スパチャ除外・最後の問いかけ＋「あなたの反論をコメントで」を確認。verify_shorts.py は異常0本
+- YouTube Data API 確認（2027-01-01 日次）: OSQ2aq95-NY private→2027-01-01T22:00:00Z（PT29S、processed）、YpdboNSQ0z4 private→2027-01-02T03:00:00Z（PT24S、processed）。channel UCqK3KYqEeeJiAWr4nSryJYQ。タイトル・概要欄・タグに「公式」「公認」なし。概要欄1行目は二択問いかけ。ショート2本のフルで見る→sfYP9_gL5Fk。サムネイル設定 API は2本とも成功応答（処理完了後の再設定も成功）
+- 出力音声の faster-whisper small float32 で全編を文字起こしし、0秒目と末尾を確認。2本とも short.captions を手動設定。コンタクトシート（work/tmp0101/final_am.png・final_pm.png）で顔位置・スパチャ除外・最後の問いかけ＋「あなたの反論をコメントで」を確認。verify_shorts.py は異常0本
 
 ## 未検証
 
-- 2本とも全編通し視聴はしていない（音声の冒頭・末尾とフレームで確認）。アップロード直後は2本とも処理中で、サムネイルの反映は未確認
+- 2本とも全編通し視聴はしていない。動画は2本とも処理完了。サムネイルは2本とも反映未確認（処理完了後に再設定しても API 成功、差分 約60）。次回 work/tmp0101/recheck.py と同じ方法で確認できる
 
 ## 次にやること
 
-1. **夕方ルーチン 12/31**: 98u00porD1U（am）・VYR62PHlvOE（pm）の関連動画（sfYP9_gL5Fk）・コメント固定・再生リスト追加など。2027-01-01 の夕方は Vq89Uj0YrTg・2_tmEoHJSkw（関連動画 sfYP9_gL5Fk、どちらも暮らし・雑学・考え方のリスト）。スタジオ操作は夕方ルーチンに任せる
-2. **2027-01-01（金）日次**: 2027-01-02 の am（2027-01-01T22:00:00Z）と pm（2027-01-02T03:00:00Z）。施策H の尺 22〜30秒（最大32秒）。12/28週（〜1/3）は C① 3本、お金/仕事枠 3本でどちらも上限。1/2〜1/3 はどちらでもない枠のみ。フルで見るの候補は sfYP9_gL5Fk（parent 2026-12-30-compactcity）
+1. **夕方ルーチン 2027-01-01**: Vq89Uj0YrTg・2_tmEoHJSkw（関連動画 sfYP9_gL5Fk、どちらも暮らし・雑学・考え方のリスト）。**2027-01-02 の夕方**: OSQ2aq95-NY・YpdboNSQ0z4（関連動画 sfYP9_gL5Fk、どちらも暮らし・雑学・考え方のリスト `PLJ_4FLVdS24U`）。スタジオ操作は夕方ルーチンに任せる
+2. **2027-01-02（土）日次**: 2027-01-03 の am（2027-01-02T22:00:00Z）と pm（2027-01-03T03:00:00Z）。施策H の尺 22〜30秒（最大32秒）。12/28週（〜1/3）は C① 3本、お金/仕事枠 3本でどちらも上限。1/3 もどちらでもない枠のみ。フルで見るの候補は sfYP9_gL5Fk（parent 2026-12-30-compactcity）
 3. **新しい週**: 2027-01-04(月) から1/4週が始まる。C①・お金/仕事枠・長尺の週ごとの本数はこの日から数え直す
-4. 長尺の予定: AIFQYlVwAYk 2027-01-04 18:30（1/4週1本目）。次の新しい昇格が出たら **2027-01-06(水) 18:30 JST**（2027-01-06T09:30:00Z）。1/4週は上限2本。次点 rrAV3aHjRgk（12/31 1,667回）
-5. 要確認: フィード配信。12/31 14:29 JST の API で 12/29 公開の rBhSJZcYO18 は9回、-3JjKH_eJeo は1回、12/30 公開の c_XU3aGfHIg は16回、26SAnooDnpE は8回、12/31 公開の 98u00porD1U は1回、VYR62PHlvOE は2回（12/28 公開分は1,000回超）。引き続き再生が少ない。削除・再アップはしない
-6. 不要な private 動画 QN24TFpO6jk の削除はユーザー確認後（12/31 の --status 一覧にも出ていなかった）
+4. 長尺の予定: AIFQYlVwAYk 2027-01-04 18:30（1/4週1本目）。次の新しい昇格が出たら **2027-01-06(水) 18:30 JST**（2027-01-06T09:30:00Z）。1/4週は上限2本。次点 rrAV3aHjRgk（2027-01-01 1,667回）
+5. 要確認: フィード配信。2027-01-01 の API で 12/29 公開の rBhSJZcYO18 は9回、-3JjKH_eJeo は1回。12/30 公開の c_XU3aGfHIg は966回、26SAnooDnpE は1,277回、12/31 公開の 98u00porD1U は1,038回、VYR62PHlvOE は933回に増加。2027-01-01 公開の Vq89Uj0YrTg は1回、2_tmEoHJSkw は0回。削除・再アップはしない
+6. 不要な private 動画 QN24TFpO6jk の削除はユーザー確認後（2027-01-01 の --status 一覧にも出ていなかった）
 7. 題材探し: work/tmp1227/cand.py '<検索語の正規表現>' <件数>、work/tmp1228/unused.py [正規表現]、work/tmp1228/scan.py '<言い回しの正規表現>'、work/tmp1229/topics.py '<題名の正規表現>'、work/_peek.py <動画ID> <開始> <終了>。隣接区間でも既存ショートと同じ疑問なら避ける。単語タイムスタンプは /workspace/wvenv/bin/python work/tmp1228/w2.py small <wav>（float32）。Sq1YChd0RqQ・_Qc2ZF3MLO0 は共演・他人の番組の話が多いので避ける
 
 ## 触ってはいけないところ
