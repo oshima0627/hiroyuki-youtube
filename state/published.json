@@ -1034,7 +1034,7 @@
       "publish_at": null,
       "published_at": "2026-10-08T22:00:30Z",
       "upload_status": "processed",
-      "view_count": 1930,
+      "view_count": 1932,
       "duration": "PT1M2S"
     },
     "2026-10-10-am": {
@@ -2344,7 +2344,7 @@
       "publish_at": null,
       "published_at": "2026-11-05T22:00:09Z",
       "upload_status": "processed",
-      "view_count": 2895,
+      "view_count": 2897,
       "duration": "PT39S"
     },
     "2026-11-07-am": {
@@ -3059,7 +3059,7 @@
       "publish_at": null,
       "published_at": "2026-12-03T09:00:19Z",
       "upload_status": "processed",
-      "view_count": 1183,
+      "view_count": 1185,
       "duration": "PT36S"
     },
     "2026-12-04-am": {
@@ -3110,7 +3110,7 @@
       "publish_at": null,
       "published_at": "2026-12-04T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 3995,
+      "view_count": 3996,
       "duration": "PT38S"
     },
     "2026-12-05-pm": {
@@ -3386,7 +3386,7 @@
       "publish_at": null,
       "published_at": "2026-12-10T22:00:36Z",
       "upload_status": "processed",
-      "view_count": 1722,
+      "view_count": 1723,
       "duration": "PT42S"
     },
     "2026-12-11-pm": {
@@ -3627,7 +3627,7 @@
       "publish_at": null,
       "published_at": "2026-12-28T09:30:30Z",
       "upload_status": "processed",
-      "view_count": 153,
+      "view_count": 154,
       "duration": "PT11M34S"
     },
     "2026-12-17-am": {
@@ -3746,7 +3746,7 @@
       "publish_at": null,
       "published_at": "2026-12-30T09:30:01Z",
       "upload_status": "processed",
-      "view_count": 461,
+      "view_count": 497,
       "duration": "PT9M20S"
     },
     "2026-12-20-am": {
@@ -4018,7 +4018,7 @@
       "publish_at": null,
       "published_at": "2026-12-27T03:00:00Z",
       "upload_status": "processed",
-      "view_count": 1365,
+      "view_count": 1368,
       "duration": "PT27S"
     },
     "2026-12-28-am": {
@@ -4052,7 +4052,7 @@
       "publish_at": null,
       "published_at": "2026-12-28T03:00:31Z",
       "upload_status": "processed",
-      "view_count": 1101,
+      "view_count": 1107,
       "duration": "PT23S"
     },
     "2026-12-29-am": {
@@ -4120,7 +4120,7 @@
       "publish_at": null,
       "published_at": "2026-12-30T03:00:12Z",
       "upload_status": "processed",
-      "view_count": 1318,
+      "view_count": 1322,
       "duration": "PT28S"
     },
     "2027-01-04-shinri": {
@@ -4157,7 +4157,7 @@
       "publish_at": null,
       "published_at": "2026-12-30T22:00:24Z",
       "upload_status": "processed",
-      "view_count": 1058,
+      "view_count": 1060,
       "duration": "PT32S"
     },
     "2026-12-31-pm": {
@@ -4174,7 +4174,7 @@
       "publish_at": null,
       "published_at": "2026-12-31T03:00:16Z",
       "upload_status": "processed",
-      "view_count": 941,
+      "view_count": 946,
       "duration": "PT30S"
     },
     "2027-01-01-am": {
@@ -4225,7 +4225,7 @@
       "publish_at": null,
       "published_at": "2027-01-01T22:00:38Z",
       "upload_status": "processed",
-      "view_count": 1288,
+      "view_count": 1399,
       "duration": "PT29S"
     },
     "2027-01-02-pm": {
@@ -4242,7 +4242,7 @@
       "publish_at": null,
       "published_at": "2027-01-02T03:00:15Z",
       "upload_status": "processed",
-      "view_count": 677,
+      "view_count": 1027,
       "duration": "PT24S"
     },
     "2027-01-03-am": {
@@ -4255,7 +4255,12 @@
       "thumbnail_set": false,
       "sources": [
         "2zED6c6zgx4"
-      ]
+      ],
+      "publish_at": "2027-01-02T22:00:00Z",
+      "published_at": "2027-01-02T05:26:32Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT32S"
     },
     "2027-01-03-pm": {
       "youtube_video_id": "blDPRJ6f8hA",
@@ -4267,7 +4272,12 @@
       "thumbnail_set": false,
       "sources": [
         "Fydc3YFumow"
-      ]
+      ],
+      "publish_at": "2027-01-03T03:00:00Z",
+      "published_at": "2027-01-02T05:26:35Z",
+      "upload_status": "processed",
+      "view_count": 0,
+      "duration": "PT30S"
     }
   }
 }
